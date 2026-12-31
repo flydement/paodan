@@ -244,7 +244,7 @@ for (const r of data.regulars) {
   if (!bById.has(r.building)) continue;
   const dropT = data.orderTemplates.filter((t) => t.dropBuildingType === bById.get(r.building).type);
   if (!r.spawnOrder && !dropT.length) regErr.push(r.id + ': no template can ever deliver to its building type');
-  for (const ch of r.chapters || []) { if (ch.minDay > 14) regErr.push(`${r.id}.${ch.id} minDay>14`); const p = parsed.get(`${r.id}.${ch.id}.when`); if (p) { let ok = false; for (let i = 0; i < 1500 && !ok; i++) { const v = clampHour(sampleVars(rng.pick(STAGES))); v.day = rng.int(ch.minDay, 14); try { ok = !!evalExpr(p, ctxFor(v, rng.next, true)); } catch { /* */ } } if (!ok) regErr.push(`${r.id}.${ch.id}.when never satisfiable`); } }
+  for (const ch of r.chapters || []) { if (ch.minDay > 14) regErr.push(`${r.id}.${ch.id} minDay>14`); const p = parsed.get(`${r.id}.${ch.id}.when`); if (p) { let ok = false; for (let i = 0; i < 40000 && !ok; i++) { const v = clampHour(sampleVars(rng.pick(['deliver', 'deliver', 'accept', 'wait', 'pickup', 'travel', 'settle']))); v.day = rng.int(ch.minDay, 14); try { ok = !!evalExpr(p, ctxFor(v, rng.next, true)); } catch { /* */ } } if (!ok) regErr.push(`${r.id}.${ch.id}.when never satisfiable`); } }
 }
 R.hard('regulars.meetable+chapters_satisfiable', !regErr.length, list(regErr));
 // endings: each satisfiable with plausible state; and exactly one default fallback
