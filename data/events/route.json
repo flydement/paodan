@@ -350,7 +350,7 @@
     "tone": "trouble",
     "interactive": true,
     "regularId": null,
-    "when": "travel && weather=='wx_typhoon' && random < 0.3",
+    "when": "travel && weather=='wx_typhoon_warn' && random < 0.3",
     "weight": 1,
     "cooldown": 3,
     "once": false,
@@ -528,70 +528,6 @@
         "result": {
           "zh": "等了一阵，路空了。",
           "en": "You wait. The path clears."
-        }
-      }
-    ]
-  },
-  {
-    "id": "evt_b_route_night_dark",
-    "category": "route",
-    "tone": "trouble",
-    "interactive": true,
-    "regularId": null,
-    "when": "travel && night && random < 0.2",
-    "weight": 1,
-    "cooldown": 4,
-    "once": false,
-    "title": {
-      "zh": "路灯坏了一段",
-      "en": "Dark Stretch"
-    },
-    "text": {
-      "zh": "前面一截路灯没亮，车灯照出来的路特别短。",
-      "en": "A stretch of road has no lights. Your headlight feels very short."
-    },
-    "effects": [],
-    "options": [
-      {
-        "id": "slow",
-        "label": {
-          "zh": "慢速通过",
-          "en": "Go slowly"
-        },
-        "effects": [
-          {
-            "k": "timeMin",
-            "d": -2
-          },
-          {
-            "k": "rating",
-            "d": 1
-          }
-        ],
-        "result": {
-          "zh": "慢慢走出了黑段，平安。",
-          "en": "You ease through the dark safely."
-        }
-      },
-      {
-        "id": "walk",
-        "label": {
-          "zh": "下车推一段",
-          "en": "Walk it through"
-        },
-        "effects": [
-          {
-            "k": "timeMin",
-            "d": -3
-          },
-          {
-            "k": "stamina",
-            "d": -3
-          }
-        ],
-        "result": {
-          "zh": "推着车稳稳走过，没出岔子。",
-          "en": "Pushing the bike, you pass without trouble."
         }
       }
     ]
@@ -898,74 +834,6 @@
         "result": {
           "zh": "被拦下罚款，还差点和对面的车撞上。",
           "en": "You are stopped, fined, and nearly meet a car head-on."
-        }
-      }
-    ]
-  },
-  {
-    "id": "evt_b_route_speed_limit",
-    "category": "route",
-    "tone": "choice",
-    "interactive": true,
-    "regularId": null,
-    "when": "travel && vehicle=='ebike' && route=='main' && random < 0.12",
-    "weight": 1,
-    "cooldown": 4,
-    "once": false,
-    "title": {
-      "zh": "限速提示牌",
-      "en": "Speed Limit Sign"
-    },
-    "text": {
-      "zh": "路边立着“电动车限速”的牌子。仪表盘上的数字比它大一点。",
-      "en": "A sign says e-bike speed limit. Your dashboard number is a bit bigger."
-    },
-    "effects": [],
-    "options": [
-      {
-        "id": "slow",
-        "label": {
-          "zh": "减速遵守",
-          "en": "Slow down"
-        },
-        "effects": [
-          {
-            "k": "timeMin",
-            "d": -1
-          },
-          {
-            "k": "battery",
-            "d": 2
-          }
-        ],
-        "result": {
-          "zh": "慢一点，还省了点电。",
-          "en": "A little slower, a little battery saved."
-        }
-      },
-      {
-        "id": "fast",
-        "label": {
-          "zh": "加速冲过去",
-          "en": "Speed through"
-        },
-        "effects": [
-          {
-            "k": "money",
-            "d": -1500
-          },
-          {
-            "k": "rating",
-            "d": -2
-          },
-          {
-            "k": "battery",
-            "d": -4
-          }
-        ],
-        "result": {
-          "zh": "超速被拍，还多耗了电。",
-          "en": "A speed camera flashes and the battery drains faster."
         }
       }
     ]
@@ -1680,186 +1548,6 @@
     ]
   },
   {
-    "id": "evt_b_route_poncho_tent",
-    "category": "route",
-    "tone": "comedy",
-    "interactive": true,
-    "regularId": null,
-    "when": "travel && raining && random < 0.2",
-    "weight": 1,
-    "cooldown": 4,
-    "once": false,
-    "title": {
-      "zh": "雨衣像帐篷",
-      "en": "Poncho Tent"
-    },
-    "text": {
-      "zh": "风把雨衣吹得鼓鼓的，你像一顶会走路的帐篷。路人回头看。",
-      "en": "The wind fills your poncho. You look like a walking tent. People turn to look."
-    },
-    "effects": [],
-    "options": [
-      {
-        "id": "tie",
-        "label": {
-          "zh": "停下系紧衣角",
-          "en": "Stop and tie it down"
-        },
-        "effects": [
-          {
-            "k": "timeMin",
-            "d": -1
-          },
-          {
-            "k": "stamina",
-            "d": -1
-          }
-        ],
-        "result": {
-          "zh": "系紧了，你又变回了人形。",
-          "en": "Tied tight, you are human-shaped again."
-        }
-      },
-      {
-        "id": "ride",
-        "label": {
-          "zh": "不管了，继续骑",
-          "en": "Ride on anyway"
-        },
-        "effects": [
-          {
-            "k": "rating",
-            "d": 1
-          },
-          {
-            "k": "stamina",
-            "d": -2
-          }
-        ],
-        "result": {
-          "zh": "小孩指着你喊“大蘑菇”，你憋着笑。",
-          "en": "A kid points and shouts \"big mushroom\". You hold in a laugh."
-        }
-      }
-    ]
-  },
-  {
-    "id": "evt_b_route_nav_pond",
-    "category": "route",
-    "tone": "comedy",
-    "interactive": true,
-    "regularId": null,
-    "when": "travel && random < 0.1",
-    "weight": 1,
-    "cooldown": 5,
-    "once": false,
-    "title": {
-      "zh": "导航说“您已到达”",
-      "en": "\"You Have Arrived\""
-    },
-    "text": {
-      "zh": "导航温柔地说“已到达目的地”。你面前是个池塘，里面有三只鸭子。",
-      "en": "The map says \"You have arrived\". You face a pond with three ducks."
-    },
-    "effects": [],
-    "options": [
-      {
-        "id": "recheck",
-        "label": {
-          "zh": "重看一下地址",
-          "en": "Recheck the address"
-        },
-        "effects": [
-          {
-            "k": "timeMin",
-            "d": -1
-          }
-        ],
-        "result": {
-          "zh": "原来是旁边那栋楼，哈哈。",
-          "en": "It was the building next door."
-        }
-      },
-      {
-        "id": "ask",
-        "label": {
-          "zh": "问路过的大叔",
-          "en": "Ask a passerby"
-        },
-        "effects": [
-          {
-            "k": "timeMin",
-            "d": -1
-          },
-          {
-            "k": "rating",
-            "d": 1
-          }
-        ],
-        "result": {
-          "zh": "大叔笑着一指：“绕过去就是。”",
-          "en": "He grins and points: \"just around the corner\"."
-        }
-      }
-    ]
-  },
-  {
-    "id": "evt_b_route_shout_waimai",
-    "category": "route",
-    "tone": "comedy",
-    "interactive": true,
-    "regularId": null,
-    "when": "travel && random < 0.1",
-    "weight": 1,
-    "cooldown": 3,
-    "once": false,
-    "title": {
-      "zh": "“外卖小哥！”",
-      "en": "\"Delivery Rider!\""
-    },
-    "text": {
-      "zh": "路边有人使劲招手：“这边！”你停下，他看看你的箱子：“哦，不是我的。”",
-      "en": "Someone waves you down. He glances at your box: \"Oh, not mine.\""
-    },
-    "effects": [],
-    "options": [
-      {
-        "id": "smile",
-        "label": {
-          "zh": "笑着摆摆手",
-          "en": "Smile and wave"
-        },
-        "effects": [
-          {
-            "k": "timeMin",
-            "d": -1
-          }
-        ],
-        "result": {
-          "zh": "他笑着道歉，说自己饿昏头了。",
-          "en": "He apologizes. He is just very hungry."
-        }
-      },
-      {
-        "id": "tip",
-        "label": {
-          "zh": "顺口推荐一家店",
-          "en": "Suggest a good place"
-        },
-        "effects": [
-          {
-            "k": "rating",
-            "d": 1
-          }
-        ],
-        "result": {
-          "zh": "他认真记下，说下次点。",
-          "en": "He writes it down for next time."
-        }
-      }
-    ]
-  },
-  {
     "id": "evt_b_route_umbrella_stranger",
     "category": "route",
     "tone": "comedy",
@@ -1920,47 +1608,204 @@
     ]
   },
   {
-    "id": "evt_b_route_pigeon_ride",
+    "id": "evt_b_reg_wu_1",
     "category": "route",
     "tone": "comedy",
     "interactive": true,
-    "regularId": null,
-    "when": "travel && random < 0.1",
-    "weight": 1,
-    "cooldown": 3,
-    "once": false,
+    "regularId": "reg_shop_wu",
+    "when": "deliver && district=='xincun' && building=='village' && random < 0.4",
+    "weight": 3,
+    "cooldown": 0,
+    "once": true,
     "title": {
-      "zh": "鸽子搭顺风车",
-      "en": "Pigeon Passenger"
+      "zh": "老吴指路",
+      "en": "Old Wu Points"
     },
     "text": {
-      "zh": "你一停车，一只鸽子飞上保温箱，神气地站着，像在值班。",
-      "en": "You stop and a pigeon lands on your box, standing proudly as if on duty."
+      "zh": "你问路，老吴从货架后探出头：“左拐，再右拐。”边说边塞给你一根冰棍。",
+      "en": "You ask for directions. Old Wu pops up behind the shelf: \"left, then right\", and hands you a popsicle."
     },
     "effects": [],
     "options": [
       {
-        "id": "shoo",
+        "id": "take",
         "label": {
-          "zh": "轻轻赶开",
-          "en": "Gently shoo it"
+          "zh": "道谢接过冰棍",
+          "en": "Thank him, take the popsicle"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": 5
+          },
+          {
+            "k": "rating",
+            "d": 1
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_shop_wu"
+          }
+        ],
+        "result": {
+          "zh": "冰凉的，路也记住了。",
+          "en": "Cold and sweet, and you remember the route."
+        }
+      },
+      {
+        "id": "pay",
+        "label": {
+          "zh": "坚持给钱",
+          "en": "Insist on paying"
+        },
+        "effects": [
+          {
+            "k": "money",
+            "d": -200
+          },
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_shop_wu"
+          }
+        ],
+        "result": {
+          "zh": "老吴摆手：“下次吧。”",
+          "en": "Wu waves it off: \"next time\"."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_reg_wu_2",
+    "category": "route",
+    "tone": "trouble",
+    "interactive": true,
+    "regularId": "reg_shop_wu",
+    "when": "deliver && district=='xincun' && building=='village' && random < 0.4",
+    "weight": 3,
+    "cooldown": 0,
+    "once": true,
+    "title": {
+      "zh": "导航和老吴吵架",
+      "en": "Map vs Old Wu"
+    },
+    "text": {
+      "zh": "导航说直走，老吴在门口喊：“那边封了，跟我说！”两个声音一起响。",
+      "en": "The map says straight. Old Wu shouts from his door: \"closed that way, listen to me!\""
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "wu",
+        "label": {
+          "zh": "听老吴的",
+          "en": "Listen to Old Wu"
         },
         "effects": [
           {
             "k": "timeMin",
-            "d": -1
+            "d": 2
+          },
+          {
+            "k": "rating",
+            "d": 1
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_shop_wu"
           }
         ],
         "result": {
-          "zh": "它扑棱棱飞走了，还回头看你。",
-          "en": "It flaps away and looks back."
+          "zh": "老吴的小路又近又安静。",
+          "en": "Wu's lane is quiet and short."
         }
       },
       {
-        "id": "wait",
+        "id": "map",
         "label": {
-          "zh": "等它自己走",
-          "en": "Let it ride a bit"
+          "zh": "相信导航",
+          "en": "Trust the map"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -3
+          },
+          {
+            "k": "stamina",
+            "d": -3
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_shop_wu"
+          }
+        ],
+        "result": {
+          "zh": "果然封了，你折回来，老吴只笑不说话。",
+          "en": "It is closed. You turn back. Wu just smiles."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_reg_hao_1",
+    "category": "route",
+    "tone": "comedy",
+    "interactive": true,
+    "regularId": "reg_vendor_hao",
+    "when": "deliver && district=='daxue' && building=='market' && random < 0.4",
+    "weight": 3,
+    "cooldown": 0,
+    "once": true,
+    "title": {
+      "zh": "阿豪喊你名字",
+      "en": "Aohao Shouts Your Name"
+    },
+    "text": {
+      "zh": "夜市里，阿豪隔着人群喊：“那个骑手！上次来过的！”半条街的人回头看你。",
+      "en": "Across the night market, Aohao yells: \"Hey rider, you were here before!\" Half the street turns."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "wave",
+        "label": {
+          "zh": "挥手回应",
+          "en": "Wave back"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "tip",
+            "d": 100
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_vendor_hao"
+          }
+        ],
+        "result": {
+          "zh": "人群笑起来，有人给你让了路。",
+          "en": "The crowd laughs and makes way."
+        }
+      },
+      {
+        "id": "nod",
+        "label": {
+          "zh": "点点头赶紧走",
+          "en": "Nod and hurry on"
         },
         "effects": [
           {
@@ -1970,11 +1815,260 @@
           {
             "k": "rating",
             "d": 1
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_vendor_hao"
           }
         ],
         "result": {
-          "zh": "它跟了半条街，才飞到电线上。",
-          "en": "It rides half a block, then hops to a wire."
+          "zh": "你的耳朵有点红。",
+          "en": "Your ears turn a little red."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_reg_hao_2",
+    "category": "route",
+    "tone": "trouble",
+    "interactive": true,
+    "regularId": "reg_vendor_hao",
+    "when": "deliver && district=='daxue' && building=='market' && random < 0.4",
+    "weight": 3,
+    "cooldown": 0,
+    "once": true,
+    "title": {
+      "zh": "夜市人挤人",
+      "en": "Night Market Crush"
+    },
+    "text": {
+      "zh": "夜市人多得像一锅粥，阿豪的摊位前排了长队，你的餐就在摊后。",
+      "en": "The market is packed like a pot of porridge. A long line stands before Aohao's stall."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "wait",
+        "label": {
+          "zh": "按队伍等",
+          "en": "Wait in line"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -3
+          },
+          {
+            "k": "rating",
+            "d": 1
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_vendor_hao"
+          }
+        ],
+        "result": {
+          "zh": "阿豪看到你，大喊：“快，这单先给！”",
+          "en": "Aohao spots you: \"Quick, this one first!\""
+        }
+      },
+      {
+        "id": "back",
+        "label": {
+          "zh": "从摊后小路绕过去",
+          "en": "Go around the back"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "stamina",
+            "d": -3
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_vendor_hao"
+          }
+        ],
+        "result": {
+          "zh": "小路窄，但很快到了。",
+          "en": "The path is narrow, but fast."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_reg_wang_1",
+    "category": "route",
+    "tone": "comedy",
+    "interactive": true,
+    "regularId": "reg_teacher_wang",
+    "when": "deliver && district=='cuihu' && building=='residence' && random < 0.4",
+    "weight": 3,
+    "cooldown": 0,
+    "once": true,
+    "title": {
+      "zh": "王老师的小诗",
+      "en": "Teacher Wang's Poem"
+    },
+    "text": {
+      "zh": "备注：“春风不识路，劳烦小哥来。饭热人也暖，慢些莫摔台。”你读了三遍。",
+      "en": "The note is a poem: \"Spring wind lost the road, rider kind comes along. Warm meal, warm heart, mind your step.\""
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "reply",
+        "label": {
+          "zh": "回一句“收到”",
+          "en": "Reply \"received\""
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_teacher_wang"
+          }
+        ],
+        "result": {
+          "zh": "她回：“押韵！”",
+          "en": "She replies: \"It rhymes!\""
+        }
+      },
+      {
+        "id": "read",
+        "label": {
+          "zh": "念给她听",
+          "en": "Read it aloud to her"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 3
+          },
+          {
+            "k": "tip",
+            "d": 100
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_teacher_wang"
+          }
+        ],
+        "result": {
+          "zh": "她开门说：“嗓子不错。”",
+          "en": "She opens the door: \"nice voice\"."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_reg_wang_2",
+    "category": "route",
+    "tone": "choice",
+    "interactive": true,
+    "regularId": "reg_teacher_wang",
+    "when": "deliver && district=='cuihu' && building=='residence' && random < 0.4",
+    "weight": 3,
+    "cooldown": 0,
+    "once": true,
+    "title": {
+      "zh": "“请你评一首诗”",
+      "en": "\"Review a Poem\""
+    },
+    "text": {
+      "zh": "备注：今日新作一首，等你来评。王老师站在门口，手里捏着一张纸。",
+      "en": "Note: a new poem today, waiting for your review. Teacher Wang stands at the door, paper in hand."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "read",
+        "label": {
+          "zh": "认真读完，夸一句",
+          "en": "Read it all and praise it"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "rating",
+            "d": 4
+          },
+          {
+            "k": "tip",
+            "d": 200
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_teacher_wang"
+          }
+        ],
+        "result": {
+          "zh": "她笑了：“有进步的小伙子。”",
+          "en": "She smiles: \"A promising reader.\""
+        }
+      },
+      {
+        "id": "later",
+        "label": {
+          "zh": "说下次细读",
+          "en": "Promise to read it next time"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_teacher_wang"
+          }
+        ],
+        "result": {
+          "zh": "她说：“好，我留着。”",
+          "en": "She says: \"Good. I'll save it.\""
+        }
+      },
+      {
+        "id": "busy",
+        "label": {
+          "zh": "说还要送单",
+          "en": "Say you have orders"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 1
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_teacher_wang"
+          }
+        ],
+        "result": {
+          "zh": "她点头：“快去吧，别误了。”",
+          "en": "She nods: \"go on, don't be late\"."
         }
       }
     ]

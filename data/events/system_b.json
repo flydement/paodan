@@ -69,7 +69,7 @@
     "tone": "trouble",
     "interactive": true,
     "regularId": null,
-    "when": "stage=='shiftStart' && weather=='wx_typhoon'",
+    "when": "stage=='shiftStart' && weather=='wx_typhoon_warn'",
     "weight": 1,
     "cooldown": 6,
     "once": false,
