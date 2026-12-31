@@ -1,1 +1,914 @@
-{ "district": "xincun", "tileSize": 16, "width": 8, "height": 6, "modes": ["ebike", "bike", "walk"], "legend": { ".": "ground" }, "tiles": ["........", "........", "........", "........", "........", "........"], "nodes": [], "edges": [], "_note": "placeholder; owner world+render replaces" }
+{
+ "district": "xincun",
+ "tileSize": 16,
+ "width": 40,
+ "height": 25,
+ "modes": [
+  "ebike",
+  "bike",
+  "walk"
+ ],
+ "legend": {
+  ".": "ground",
+  "=": "road",
+  "a": "alley",
+  "p": "plaza",
+  "g": "grass",
+  "~": "water",
+  "b": "building",
+  "s": "swapStation"
+ },
+ "tiles": [
+  "........................................",
+  "........................................",
+  "........................................",
+  "...==================================...",
+  "...=....a.....a....a.....a....a.....=...",
+  "...=....a.....a....a.....a....a.....=...",
+  "...=.bbbbbbb..a.bbbbbbb..a.bbbbbbb..=...",
+  "...=.bbbbbbb..a.bbbbbbb..a.bbbbbbb..=...",
+  "...=.bbbbbbb..a.bbbbbbb..a.bbbbbbb..=...",
+  "...=.bbbbbbb..a.bbbbbbb..a.bbbbbbb..=...",
+  "...=.bbb......a.bbb......a.bbb......=...",
+  "...=.bbb......a.bbb......a.bbb......=...",
+  "...=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa====",
+  "...=....a.....a....a.....a....a.....=...",
+  "...=....a.....a....a.....a....a.....=...",
+  "...=.bbbbbbb..a.bbbbbbb..a...sss....=...",
+  "...=.bbbbbbb..a.bbbbbbb..a...sss....=...",
+  "...=.bbbbbbb..a.bbbbbbb..a..........=...",
+  "...=.bbbbbbb..a.bbbbbbb..a..........=...",
+  "...=.bbb......a.bbb......a.bbb......=...",
+  "...=.bbb......a.bbb......a.bbb......=...",
+  "...==================================...",
+  "..............=.........................",
+  "..............=.........................",
+  "..............=........................."
+ ],
+ "nodes": [
+  {
+   "id": "n_xincun_gate",
+   "x": 3,
+   "y": 3,
+   "kind": "junction",
+   "parkSpot": true
+  },
+  {
+   "id": "n_xincun_j01",
+   "x": 14,
+   "y": 3,
+   "kind": "junction",
+   "parkSpot": true
+  },
+  {
+   "id": "n_xincun_j02",
+   "x": 25,
+   "y": 3,
+   "kind": "junction",
+   "parkSpot": true
+  },
+  {
+   "id": "n_xincun_j03",
+   "x": 36,
+   "y": 3,
+   "kind": "junction",
+   "parkSpot": true
+  },
+  {
+   "id": "n_xincun_j10",
+   "x": 3,
+   "y": 12,
+   "kind": "junction",
+   "parkSpot": true
+  },
+  {
+   "id": "n_xincun_j11",
+   "x": 14,
+   "y": 12,
+   "kind": "junction"
+  },
+  {
+   "id": "n_xincun_j12",
+   "x": 25,
+   "y": 12,
+   "kind": "junction"
+  },
+  {
+   "id": "n_xincun_j13",
+   "x": 36,
+   "y": 12,
+   "kind": "junction",
+   "parkSpot": true
+  },
+  {
+   "id": "n_xincun_j20",
+   "x": 3,
+   "y": 21,
+   "kind": "junction",
+   "parkSpot": true
+  },
+  {
+   "id": "n_xincun_j21",
+   "x": 14,
+   "y": 21,
+   "kind": "junction",
+   "parkSpot": true
+  },
+  {
+   "id": "n_xincun_j22",
+   "x": 25,
+   "y": 21,
+   "kind": "junction",
+   "parkSpot": true
+  },
+  {
+   "id": "n_xincun_j23",
+   "x": 36,
+   "y": 21,
+   "kind": "junction",
+   "parkSpot": true
+  },
+  {
+   "id": "n_xincun_b01",
+   "x": 8,
+   "y": 5,
+   "kind": "building",
+   "ref": "bld_xincun_01"
+  },
+  {
+   "id": "n_xincun_s01",
+   "x": 8,
+   "y": 3,
+   "kind": "junction"
+  },
+  {
+   "id": "n_xincun_m01",
+   "x": 6,
+   "y": 12,
+   "kind": "merchant",
+   "ref": "mch_xincun_01"
+  },
+  {
+   "id": "n_xincun_b02",
+   "x": 19,
+   "y": 5,
+   "kind": "building",
+   "ref": "bld_xincun_02"
+  },
+  {
+   "id": "n_xincun_s02",
+   "x": 19,
+   "y": 3,
+   "kind": "junction"
+  },
+  {
+   "id": "n_xincun_m02",
+   "x": 17,
+   "y": 12,
+   "kind": "merchant",
+   "ref": "mch_xincun_02"
+  },
+  {
+   "id": "n_xincun_b03",
+   "x": 30,
+   "y": 5,
+   "kind": "building",
+   "ref": "bld_xincun_03"
+  },
+  {
+   "id": "n_xincun_s03",
+   "x": 30,
+   "y": 3,
+   "kind": "junction"
+  },
+  {
+   "id": "n_xincun_m03",
+   "x": 28,
+   "y": 12,
+   "kind": "merchant",
+   "ref": "mch_xincun_03"
+  },
+  {
+   "id": "n_xincun_b04",
+   "x": 8,
+   "y": 14,
+   "kind": "building",
+   "ref": "bld_xincun_04"
+  },
+  {
+   "id": "n_xincun_s04",
+   "x": 8,
+   "y": 12,
+   "kind": "junction"
+  },
+  {
+   "id": "n_xincun_m04",
+   "x": 6,
+   "y": 21,
+   "kind": "merchant",
+   "ref": "mch_xincun_04"
+  },
+  {
+   "id": "n_xincun_b05",
+   "x": 19,
+   "y": 14,
+   "kind": "building",
+   "ref": "bld_xincun_05"
+  },
+  {
+   "id": "n_xincun_s05",
+   "x": 19,
+   "y": 12,
+   "kind": "junction"
+  },
+  {
+   "id": "n_xincun_m05",
+   "x": 17,
+   "y": 21,
+   "kind": "merchant",
+   "ref": "mch_xincun_05"
+  },
+  {
+   "id": "n_xincun_swap",
+   "x": 30,
+   "y": 14,
+   "kind": "swapStation",
+   "ref": "swap_xincun_01"
+  },
+  {
+   "id": "n_xincun_s06",
+   "x": 30,
+   "y": 12,
+   "kind": "junction"
+  },
+  {
+   "id": "n_xincun_m06",
+   "x": 28,
+   "y": 21,
+   "kind": "merchant",
+   "ref": "mch_xincun_06"
+  },
+  {
+   "id": "n_xincun_bike1",
+   "x": 17,
+   "y": 3,
+   "kind": "parkSpot",
+   "parkSpot": true,
+   "bikeRack": true
+  },
+  {
+   "id": "n_xincun_bike2",
+   "x": 11,
+   "y": 21,
+   "kind": "parkSpot",
+   "parkSpot": true,
+   "bikeRack": true
+  },
+  {
+   "id": "n_xincun_gate_laojie",
+   "x": 39,
+   "y": 12,
+   "kind": "junction",
+   "parkSpot": true,
+   "gate": "laojie"
+  },
+  {
+   "id": "n_xincun_gate_daxue",
+   "x": 14,
+   "y": 24,
+   "kind": "junction",
+   "parkSpot": true,
+   "gate": "daxue"
+  }
+ ],
+ "edges": [
+  {
+   "a": "n_xincun_gate",
+   "b": "n_xincun_s01",
+   "len": 5,
+   "modes": [
+    "ebike",
+    "bike",
+    "walk"
+   ],
+   "oneway": false,
+   "tags": []
+  },
+  {
+   "a": "n_xincun_s01",
+   "b": "n_xincun_j01",
+   "len": 6,
+   "modes": [
+    "ebike",
+    "bike",
+    "walk"
+   ],
+   "oneway": false,
+   "tags": []
+  },
+  {
+   "a": "n_xincun_j01",
+   "b": "n_xincun_bike1",
+   "len": 3,
+   "modes": [
+    "ebike",
+    "bike",
+    "walk"
+   ],
+   "oneway": false,
+   "tags": []
+  },
+  {
+   "a": "n_xincun_bike1",
+   "b": "n_xincun_s02",
+   "len": 2,
+   "modes": [
+    "ebike",
+    "bike",
+    "walk"
+   ],
+   "oneway": false,
+   "tags": []
+  },
+  {
+   "a": "n_xincun_s02",
+   "b": "n_xincun_j02",
+   "len": 6,
+   "modes": [
+    "ebike",
+    "bike",
+    "walk"
+   ],
+   "oneway": false,
+   "tags": []
+  },
+  {
+   "a": "n_xincun_j02",
+   "b": "n_xincun_s03",
+   "len": 5,
+   "modes": [
+    "ebike",
+    "bike",
+    "walk"
+   ],
+   "oneway": false,
+   "tags": []
+  },
+  {
+   "a": "n_xincun_s03",
+   "b": "n_xincun_j03",
+   "len": 6,
+   "modes": [
+    "ebike",
+    "bike",
+    "walk"
+   ],
+   "oneway": false,
+   "tags": []
+  },
+  {
+   "a": "n_xincun_j10",
+   "b": "n_xincun_m01",
+   "len": 3,
+   "modes": [
+    "walk"
+   ],
+   "oneway": false,
+   "tags": [
+    "alley"
+   ]
+  },
+  {
+   "a": "n_xincun_m01",
+   "b": "n_xincun_s04",
+   "len": 2,
+   "modes": [
+    "walk"
+   ],
+   "oneway": false,
+   "tags": [
+    "alley"
+   ]
+  },
+  {
+   "a": "n_xincun_s04",
+   "b": "n_xincun_j11",
+   "len": 6,
+   "modes": [
+    "walk"
+   ],
+   "oneway": false,
+   "tags": [
+    "alley"
+   ]
+  },
+  {
+   "a": "n_xincun_j11",
+   "b": "n_xincun_m02",
+   "len": 3,
+   "modes": [
+    "walk"
+   ],
+   "oneway": false,
+   "tags": [
+    "alley"
+   ]
+  },
+  {
+   "a": "n_xincun_m02",
+   "b": "n_xincun_s05",
+   "len": 2,
+   "modes": [
+    "walk"
+   ],
+   "oneway": false,
+   "tags": [
+    "alley"
+   ]
+  },
+  {
+   "a": "n_xincun_s05",
+   "b": "n_xincun_j12",
+   "len": 6,
+   "modes": [
+    "walk"
+   ],
+   "oneway": false,
+   "tags": [
+    "alley"
+   ]
+  },
+  {
+   "a": "n_xincun_j12",
+   "b": "n_xincun_m03",
+   "len": 3,
+   "modes": [
+    "walk"
+   ],
+   "oneway": false,
+   "tags": [
+    "alley"
+   ]
+  },
+  {
+   "a": "n_xincun_m03",
+   "b": "n_xincun_s06",
+   "len": 2,
+   "modes": [
+    "walk"
+   ],
+   "oneway": false,
+   "tags": [
+    "alley"
+   ]
+  },
+  {
+   "a": "n_xincun_s06",
+   "b": "n_xincun_j13",
+   "len": 6,
+   "modes": [
+    "walk"
+   ],
+   "oneway": false,
+   "tags": [
+    "alley"
+   ]
+  },
+  {
+   "a": "n_xincun_j20",
+   "b": "n_xincun_m04",
+   "len": 3,
+   "modes": [
+    "ebike",
+    "bike",
+    "walk"
+   ],
+   "oneway": false,
+   "tags": []
+  },
+  {
+   "a": "n_xincun_m04",
+   "b": "n_xincun_bike2",
+   "len": 5,
+   "modes": [
+    "ebike",
+    "bike",
+    "walk"
+   ],
+   "oneway": false,
+   "tags": []
+  },
+  {
+   "a": "n_xincun_bike2",
+   "b": "n_xincun_j21",
+   "len": 3,
+   "modes": [
+    "ebike",
+    "bike",
+    "walk"
+   ],
+   "oneway": false,
+   "tags": []
+  },
+  {
+   "a": "n_xincun_j21",
+   "b": "n_xincun_m05",
+   "len": 3,
+   "modes": [
+    "ebike",
+    "bike",
+    "walk"
+   ],
+   "oneway": false,
+   "tags": []
+  },
+  {
+   "a": "n_xincun_m05",
+   "b": "n_xincun_j22",
+   "len": 8,
+   "modes": [
+    "ebike",
+    "bike",
+    "walk"
+   ],
+   "oneway": false,
+   "tags": []
+  },
+  {
+   "a": "n_xincun_j22",
+   "b": "n_xincun_m06",
+   "len": 3,
+   "modes": [
+    "ebike",
+    "bike",
+    "walk"
+   ],
+   "oneway": false,
+   "tags": []
+  },
+  {
+   "a": "n_xincun_m06",
+   "b": "n_xincun_j23",
+   "len": 8,
+   "modes": [
+    "ebike",
+    "bike",
+    "walk"
+   ],
+   "oneway": false,
+   "tags": []
+  },
+  {
+   "a": "n_xincun_gate",
+   "b": "n_xincun_j10",
+   "len": 9,
+   "modes": [
+    "ebike",
+    "bike",
+    "walk"
+   ],
+   "oneway": false,
+   "tags": []
+  },
+  {
+   "a": "n_xincun_j10",
+   "b": "n_xincun_j20",
+   "len": 9,
+   "modes": [
+    "ebike",
+    "bike",
+    "walk"
+   ],
+   "oneway": false,
+   "tags": []
+  },
+  {
+   "a": "n_xincun_j01",
+   "b": "n_xincun_j11",
+   "len": 9,
+   "modes": [
+    "walk"
+   ],
+   "oneway": false,
+   "tags": [
+    "alley"
+   ]
+  },
+  {
+   "a": "n_xincun_j11",
+   "b": "n_xincun_j21",
+   "len": 9,
+   "modes": [
+    "walk"
+   ],
+   "oneway": false,
+   "tags": [
+    "alley"
+   ]
+  },
+  {
+   "a": "n_xincun_j02",
+   "b": "n_xincun_j12",
+   "len": 9,
+   "modes": [
+    "walk"
+   ],
+   "oneway": false,
+   "tags": [
+    "alley"
+   ]
+  },
+  {
+   "a": "n_xincun_j12",
+   "b": "n_xincun_j22",
+   "len": 9,
+   "modes": [
+    "walk"
+   ],
+   "oneway": false,
+   "tags": [
+    "alley"
+   ]
+  },
+  {
+   "a": "n_xincun_j03",
+   "b": "n_xincun_j13",
+   "len": 9,
+   "modes": [
+    "ebike",
+    "bike",
+    "walk"
+   ],
+   "oneway": false,
+   "tags": []
+  },
+  {
+   "a": "n_xincun_j13",
+   "b": "n_xincun_j23",
+   "len": 9,
+   "modes": [
+    "ebike",
+    "bike",
+    "walk"
+   ],
+   "oneway": false,
+   "tags": []
+  },
+  {
+   "a": "n_xincun_s01",
+   "b": "n_xincun_b01",
+   "len": 2,
+   "modes": [
+    "walk"
+   ],
+   "oneway": false,
+   "tags": [
+    "spur"
+   ]
+  },
+  {
+   "a": "n_xincun_s02",
+   "b": "n_xincun_b02",
+   "len": 2,
+   "modes": [
+    "walk"
+   ],
+   "oneway": false,
+   "tags": [
+    "spur"
+   ]
+  },
+  {
+   "a": "n_xincun_s03",
+   "b": "n_xincun_b03",
+   "len": 2,
+   "modes": [
+    "walk"
+   ],
+   "oneway": false,
+   "tags": [
+    "spur"
+   ]
+  },
+  {
+   "a": "n_xincun_s04",
+   "b": "n_xincun_b04",
+   "len": 2,
+   "modes": [
+    "walk"
+   ],
+   "oneway": false,
+   "tags": [
+    "spur"
+   ]
+  },
+  {
+   "a": "n_xincun_s05",
+   "b": "n_xincun_b05",
+   "len": 2,
+   "modes": [
+    "walk"
+   ],
+   "oneway": false,
+   "tags": [
+    "spur"
+   ]
+  },
+  {
+   "a": "n_xincun_s06",
+   "b": "n_xincun_swap",
+   "len": 2,
+   "modes": [
+    "walk"
+   ],
+   "oneway": false,
+   "tags": [
+    "spur"
+   ]
+  },
+  {
+   "a": "n_xincun_gate_laojie",
+   "b": "n_xincun_j13",
+   "len": 3,
+   "modes": [
+    "ebike",
+    "bike",
+    "walk"
+   ],
+   "oneway": false,
+   "tags": [
+    "gate"
+   ]
+  },
+  {
+   "a": "n_xincun_gate_daxue",
+   "b": "n_xincun_j21",
+   "len": 3,
+   "modes": [
+    "ebike",
+    "bike",
+    "walk"
+   ],
+   "oneway": false,
+   "tags": [
+    "gate"
+   ]
+  }
+ ],
+ "lots": [
+  {
+   "ref": "bld_xincun_01",
+   "type": "village",
+   "x": 5,
+   "y": 6,
+   "w": 7,
+   "h": 4,
+   "door": [
+    8,
+    5
+   ]
+  },
+  {
+   "ref": "bld_xincun_02",
+   "type": "village",
+   "x": 16,
+   "y": 6,
+   "w": 7,
+   "h": 4,
+   "door": [
+    19,
+    5
+   ]
+  },
+  {
+   "ref": "bld_xincun_03",
+   "type": "village",
+   "x": 27,
+   "y": 6,
+   "w": 7,
+   "h": 4,
+   "door": [
+    30,
+    5
+   ]
+  },
+  {
+   "ref": "bld_xincun_04",
+   "type": "village",
+   "x": 5,
+   "y": 15,
+   "w": 7,
+   "h": 4,
+   "door": [
+    8,
+    14
+   ]
+  },
+  {
+   "ref": "bld_xincun_05",
+   "type": "village",
+   "x": 16,
+   "y": 15,
+   "w": 7,
+   "h": 4,
+   "door": [
+    19,
+    14
+   ]
+  },
+  {
+   "ref": "swap_xincun_01",
+   "type": "swap",
+   "x": 29,
+   "y": 15,
+   "w": 3,
+   "h": 2,
+   "door": [
+    30,
+    14
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "ref": "mch_xincun_01",
+   "x": 5,
+   "y": 10,
+   "w": 3,
+   "h": 2
+  },
+  {
+   "ref": "mch_xincun_02",
+   "x": 16,
+   "y": 10,
+   "w": 3,
+   "h": 2
+  },
+  {
+   "ref": "mch_xincun_03",
+   "x": 27,
+   "y": 10,
+   "w": 3,
+   "h": 2
+  },
+  {
+   "ref": "mch_xincun_04",
+   "x": 5,
+   "y": 19,
+   "w": 3,
+   "h": 2
+  },
+  {
+   "ref": "mch_xincun_05",
+   "x": 16,
+   "y": 19,
+   "w": 3,
+   "h": 2
+  },
+  {
+   "ref": "mch_xincun_06",
+   "x": 27,
+   "y": 19,
+   "w": 3,
+   "h": 2
+  }
+ ],
+ "portals": [
+  {
+   "node": "n_xincun_gate_laojie",
+   "to": "laojie",
+   "toNode": "n_laojie_gate_xincun",
+   "len": 10,
+   "modes": [
+    "ebike",
+    "bike",
+    "walk"
+   ]
+  },
+  {
+   "node": "n_xincun_gate_daxue",
+   "to": "daxue",
+   "toNode": "n_daxue_gate_xincun",
+   "len": 12,
+   "modes": [
+    "ebike",
+    "bike",
+    "walk"
+   ]
+  }
+ ],
+ "rules": {
+  "ringOneway": false,
+  "ringModes": [
+   "ebike",
+   "bike",
+   "walk"
+  ],
+  "innerModes": [
+   "walk"
+  ],
+  "spurModes": [
+   "walk"
+  ]
+ }
+}
