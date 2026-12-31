@@ -27,6 +27,7 @@ export function createGame(seed, opts = {}) {
   const rng = createStreams(seed);
   const nav = makeNav(data, T);
   let state = initialState(seed, data, opts);
+  state.rider.equipment = data.equipment.filter((e) => e.starter).map((e) => e.id);
   state.rider.location = { kind: 'world', node: nav.startNode, ref: null };
   if (opts.save) { const s = migrate(opts.save); validateSave(s); state = s.state; restoreStreams(rng, s.rng); }
   const STEP_MS = T.time.stepMs;

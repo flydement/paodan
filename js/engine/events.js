@@ -45,9 +45,13 @@ export const evalEnding = (ctx, e) => {
 };
 
 /** Candidate cards for a stage (no `when` check yet except regular gating). Exposed for tests. */
+function blockedCategory(ctx) {
+  const E = ctx.T.events; const rc = ctx.state.eventLog.recentCategories;
+  return rc.length >= E.maxSameCategoryInRow && rc.slice(-E.maxSameCategoryInRow).every((c) => c === rc[rc.length - 1]) ? rc[rc.length - 1] : null;
+}
 export function eligibleCards(ctx, stage, order, force = false) {
   const s = ctx.state; const E = ctx.T.events; const el = s.eventLog; const vars = buildVars(ctx, stage, order);
-  const rc = el.recentCategories; const blockCat = rc.length >= E.maxSameCategoryInRow && rc.slice(-E.maxSameCategoryInRow).every((c) => c === rc[rc.length - 1]) ? rc[rc.length - 1] : null;
+  const blockCat = blockedCategory(ctx);
   const out = [];
   for (const c of ctx.data.events) {
     const n = el.perCard[c.id] || 0;
@@ -107,12 +111,12 @@ export function trigger(ctx, stage, order) {
   for (const reg of ctx.data.regulars) {
     const rs = s.regulars[reg.id]; if (!rs || !rs.met) continue;
     const ch = reg.chapters[rs.chapter]; if (!ch || s.clock.day < ch.minDay) continue;
-    const card = ctx.data.events.find((c) => c.id === ch.event); if (!card || (el.perCard[card.id] || 0) >= E.maxPerCardPerSeason) continue;
+    const card = ctx.data.events.find((c) => c.id === ch.event); if (!card || (el.perCard[card.id] || 0) >= E.maxPerCardPerSeason || card.category === blockedCategory(ctx)) continue;
     if (!test(ctx, ch, 'when', buildVars(ctx, stage, order), false)) continue;
     rs.chapter++; ctx.emit('regular:chapter', { regularId: reg.id, chapter: rs.chapter });
     return fire(ctx, card, order, stage);
   }
-  if (el.chain) { const card = ctx.data.events.find((c) => c.id === el.chain); el.chain = null; if (card) return fire(ctx, card, order, stage); }
+  if (el.chain) { const card = ctx.data.events.find((c) => c.id === el.chain); el.chain = null; if (card && card.category !== blockedCategory(ctx)) return fire(ctx, card, order, stage); }
   if (el.ordersSinceEvent < el.nextAt) return false;
   const force = el.ordersSinceEvent > el.nextAt || stage === 'settle';
   const cands = eligibleCards(ctx, stage, order, false);

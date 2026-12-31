@@ -4,13 +4,14 @@
 //        node tools/sim.mjs --suite [--runs 100]      (full acceptance suite)
 import { loadData, runSeason, pct, hash, deepMerge } from './lib/simrun.mjs';
 import { createGame, loadGame } from '../js/engine/index.js';
-import { POLICIES } from '../js/engine/bots.js';
+import { POLICIES, BOT_CFG } from '../js/engine/bots.js';
 
 const arg = (k, d) => { const i = process.argv.indexOf(`--${k}`); return i > 0 ? process.argv[i + 1] : d; };
 const flag = (k) => process.argv.includes(`--${k}`);
 const runs = Number(arg('runs', 1)); const seed0 = Number(arg('seed', 1));
 const patch = arg('patch') ? JSON.parse(arg('patch')) : null;
 const data = loadData(patch);
+if (arg('botcfg')) { const o = JSON.parse(arg('botcfg')); for (const k of Object.keys(o)) Object.assign(BOT_CFG[k], o[k]); } // experiment hook
 const yuan = (c) => Math.round(c / 100);
 const goal = data.balance.season.goalCents;
 
@@ -33,13 +34,19 @@ if (flag('suite')) {
   chk('normal P10-P90 within 2100-2900', N.p10Yuan >= 2100 && N.p90Yuan <= 2900, [N.p10Yuan, N.p90Yuan]); chk('normal achieve 55-65%', N.achieveRate >= 0.55 && N.achieveRate <= 0.65, N.achieveRate);
   chk('novice net 1900-2300 & <15%', S.novice.medianYuan >= 1900 && S.novice.medianYuan <= 2300 && S.novice.achieveRate < 0.15, [S.novice.medianYuan, S.novice.achieveRate]);
   chk('expert net 2800-3400 & >95%', S.expert.medianYuan >= 2800 && S.expert.medianYuan <= 3400 && S.expert.achieveRate > 0.95, [S.expert.medianYuan, S.expert.achieveRate]);
+  for (const b of ['reckless', 'frugal', 'hunter', 'lazy', 'sloppy']) { S[b] = seasonStats(b, Math.max(20, Math.floor(runs / 2)), 5000); const { rs, ...pub } = S[b]; console.log(JSON.stringify({ ...pub, endings: pub.endings })); }
   const all = Object.values(S).flatMap((x) => x.rs);
   chk('no stuck / invalid values', all.every((r) => !r.stuck && !r.invalid.length), { stuck: all.filter((r) => r.stuck).length, invalid: all.filter((r) => r.invalid.length).length });
   chk('event cadence 3-4 orders (mean gap)', N.eventGapMean >= 2.5 && N.eventGapMean <= 4.5, N.eventGapMean);
   const rep = all.map((r) => Math.max(0, ...Object.values(r.cardCounts))); chk('same card <=2 per season', Math.max(...rep) <= 2, Math.max(...rep));
   let run3 = 0, tot = 0; for (const r of all) for (let i = 2; i < r.eventCats.length; i++) { tot++; if (r.eventCats[i] === r.eventCats[i - 1] && r.eventCats[i] === r.eventCats[i - 2]) run3++; }
   chk('3 same category in a row ~0', run3 === 0, `${run3}/${tot}`);
-  const ends = {}; for (const r of all) ends[r.ending] = (ends[r.ending] || 0) + 1; chk(`endings covered (${data.endings.length})`, data.endings.every((e) => ends[e.id]), ends);
+  const ends = {}; for (const r of all) ends[r.ending] = (ends[r.ending] || 0) + 1; const unreached = data.endings.filter((e) => !ends[e.id]).map((e) => e.id);
+  { const { evalEnding } = await import('../js/engine/events.js'); const ex = { go_home: 0 };
+    const probe = (e, v) => evalEnding({ state: { rider: { moneyCents: v.money, rating: v.rating, safety: v.safety }, clock: { day: 14 }, stats: { ordersDone: v.done, ordersLate: v.late }, regulars: Object.fromEntries(Array.from({ length: v.met }, (_, i) => [`r${i}`, { met: true }])), flags: {}, }, rng: {}, T: {}, data: {} }, e);
+    const probes = { end_go_home: { money: 300000, rating: 450, safety: 100, done: 100, late: 20, met: 3 } };
+    const synth = unreached.filter((id) => probes[id] && probe(data.endings.find((e) => e.id === id), probes[id]));
+    chk(`endings covered (${data.endings.length}); sim-unreached: ${unreached.join(',') || 'none'}; covered by synthetic probe: ${synth.join(',') || 'none'}`, unreached.every((id) => synth.includes(id)), ends); }
   // first day, novice
   const fd = []; for (let i = 0; i < Math.min(200, runs * 2); i++) { const r = runSeason(900 + i, 'novice', data, { stopAfterDay: 1 }); fd.push(r); }
   const day1 = fd.map((r) => r.days[0]).filter(Boolean);

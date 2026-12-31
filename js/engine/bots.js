@@ -4,15 +4,22 @@
 import { tuning } from './tuning.js';
 import { makeNav } from './nav.js';
 
-const CFG = {
-  novice: { idleSkip: 0.5, acceptP: 0.35, maxActive: 1, multiP: 0, check: false, urge: false, report: false, swapAt: 5, deliver: 'handover', contact: 'none', smartEvents: false, alleyP: 0.25, appeal: false, equip: false, pickBest: false, slackSort: false, batchMin: 0, reserveCents: 0 },
-  normal: { idleSkip: 0.1, acceptP: 1, maxActive: 2, multiP: 0.3, check: true, urge: true, report: false, swapAt: 22, deliver: 'handover', contact: 'call', smartEvents: true, alleyP: 0, appeal: true, equip: true, pickBest: true, slackSort: false, batchMin: 4, reserveCents: 4000, budgetCents: 40000 },
-  expert: { idleSkip: 0, acceptP: 1, maxActive: 3, multiP: 1, check: true, urge: true, report: true, swapAt: 25, deliver: 'handover', contact: 'call', smartEvents: true, alleyP: 0, appeal: true, equip: true, pickBest: true, slackSort: true, batchMin: 7, reserveCents: 3000, budgetCents: 42000 },
+export const BOT_CFG = {
+  novice: { idleSkip: 0.9, acceptP: 0.35, maxActive: 1, multiP: 0, check: false, urge: false, report: false, swapAt: 5, deliver: 'handover', contact: 'none', smartEvents: false, alleyP: 0.25, appeal: false, equip: false, pickBest: false, slackSort: false, batchMin: 0, margin: 0, reserveCents: 0 },
+  normal: { idleSkip: 0.8, acceptP: 1, maxActive: 1, multiP: 0, check: true, urge: true, report: false, swapAt: 22, deliver: 'handover', contact: 'call', smartEvents: true, alleyP: 0, appeal: true, equip: true, pickBest: true, slackSort: false, batchMin: 4, margin: 2, reserveCents: 4000, budgetCents: 40000 },
+  expert: { idleSkip: 0, acceptP: 1, maxActive: 3, multiP: 1, check: true, urge: true, report: true, swapAt: 25, deliver: 'handover', contact: 'call', smartEvents: true, alleyP: 0, appeal: true, equip: true, pickBest: true, slackSort: true, batchMin: 6, margin: 6, reserveCents: 3000, budgetCents: 42000 },
 };
+// Variants used by tools/sim.mjs to cover every ending: reckless (alley shortcuts, no gear), frugal (never buys), hunter (chases regulars), lazy (slow).
+BOT_CFG.reckless = { ...BOT_CFG.expert, alleyP: 1, equip: false, maxActive: 1, idleSkip: 0.87 };
+BOT_CFG.frugal = { ...BOT_CFG.expert, equip: false, regularBoost: -1 };
+BOT_CFG.sloppy = { ...BOT_CFG.expert, check: false, urge: false, report: false, contact: 'none', equip: false, idleSkip: 0.3 };
+BOT_CFG.hunter = { ...BOT_CFG.expert, regularBoost: 3 };
+BOT_CFG.lazy = { ...BOT_CFG.novice, idleSkip: 0.97 };
 const ctxCache = new WeakMap();
 function env(data) { let e = ctxCache.get(data); if (!e) { const T = tuning(data.balance); e = { T, nav: makeNav(data, T) }; ctxCache.set(data, e); } return e; }
-const EQ_PRIORITY = ['eq_ebike_swap', 'eq_helmet', 'eq_rain_gear', 'eq_box', 'eq_box_2', 'eq_phone_mount', 'eq_power_bank', 'eq_lock'];
+const EQ_PRIORITY = ['eq_box_insulated', 'eq_helmet', 'eq_ebike_swap', 'eq_raincoat', 'eq_navmount', 'eq_powerbank', 'eq_earbuds', 'eq_box_large', 'eq_rainboots', 'eq_kneepads', 'eq_ebike_gb'];
 
+function gearCarry(s, data, T) { let c = 0; for (const id of s.rider.equipment) { const e = data.equipment.find((x) => x.id === id); if (e && e.stats && e.stats.capacity) c = Math.max(c, e.stats.capacity); } return c || T.orders.maxCarry; }
 function minutes(nav, data, from, ref, state) {
   const p = nav.plan(from, nav.toNode(ref), { vehicle: state.rider.vehicle, parked: state.rider.parked }, env(data).T);
   return p ? p.min : 99;
@@ -21,8 +28,8 @@ const here = (s) => (s.rider.travel ? s.rider.travel.to : s.rider.location.node)
 const effScore = (e) => { let v = 0; for (const x of e.effects || []) v += x.k === 'rating' ? x.d * 1.2 : x.k === 'tip' ? x.d / 25 : x.k === 'money' ? x.d / 25 : x.k === 'timeMin' ? x.d * 1.5 : x.k === 'stamina' ? x.d * 0.2 : x.k === 'battery' ? x.d * 0.2 : 0; return v; };
 
 function make(name) {
-  const C = CFG[name];
   return function policy(s, data, rnd) {
+    const C = BOT_CFG[name];
     const { T, nav } = env(data); const r = s.rider; const now = s.clock.minute;
     if (s.phase === 'ended') return null;
     if (s.phase === 'event') {
@@ -60,16 +67,22 @@ function make(name) {
       if (ref === o.merchantId && o.status === 'ready') return C.check && !o.checked ? { type: 'checkTicket', orderId: o.id } : { type: 'pickup', orderId: o.id };
     }
     // 2. accept
-    const room = act.length < Math.min(C.maxActive, T.orders.maxCarry);
+    const room = act.length < Math.min(C.maxActive, gearCarry(s, data, T));
     if (room && s.orders.offers.length && rnd() < C.acceptP) {
       let pick = null;
       const score = (o) => {
         const toM = minutes(nav, data, node, o.merchantId, s); const total = toM + o.estMin + 3;
         let near = act.length === 0 ? 1 : 0; // batching: close to an active order's merchant/drop
         for (const a of act) near = Math.max(near, (nav.toNode(a.merchantId) === nav.toNode(o.merchantId) || minutes(nav, data, nav.toNode(a.dropBuildingId), o.merchantId, s) <= C.batchMin || a.merchantId === o.merchantId) ? 1 : 0);
-        return { o, total, near, v: (o.feeCents + (act.length ? T.fee.multiBonusCents : 0)) / total };
+        const reg = C.regularBoost && data.regulars.some((g) => g.building === o.dropBuildingId);
+        return { o, total, near, v: ((o.feeCents + (act.length ? T.fee.multiBonusCents : 0)) / total) * (reg ? 1 + C.regularBoost : 1) };
       };
-      const cands = s.orders.offers.map(score).filter((c) => (act.length === 0 || (c.near && rnd() < C.multiP)) && c.total < 40);
+      // queue work already promised (minutes): merchant leg (if not picked up) + delivery leg per active order
+      let queue = 0;
+      for (const a of act) queue += (a.status === 'carrying' ? 0 : minutes(nav, data, node, a.merchantId, s)) + a.estMin + 2;
+      const feasible = (c) => act.length === 0 || (queue + c.total) <= (Math.ceil(c.total * T.orders.deadlineTravelMul) + T.orders.deadlineExtraMin - C.margin);
+      const cands = s.orders.offers.map(score).filter((c) => (act.length === 0 || (c.near && rnd() < C.multiP)) && c.total < 40 && feasible(c));
+      if (C.regularBoost === -1) { const nr = cands.filter((c) => c.v > 0); if (nr.length) cands.splice(0, cands.length, ...nr); }
       if (cands.length) pick = C.pickBest ? cands.sort((a, b) => b.v - a.v)[0].o : cands[Math.floor(rnd() * cands.length)].o;
       if (pick) return { type: 'acceptOrder', orderId: pick.id };
     }
@@ -100,7 +113,7 @@ function make(name) {
     const carrying = targets.filter((t) => t.kind === 'building');
     const pool = C.slackSort ? targets : (carrying.length ? carrying : targets);
     pool.sort(C.slackSort ? (a, b) => a.slack - b.slack : (a, b) => a.min - b.min);
-    if (C.alleyP && pool[0].kind === 'building' && rnd() < C.alleyP) return { type: 'chooseRoute', orderId: pool[0].o.id, route: 'alley' };
+    if (C.alleyP && pool[0].kind === 'building' && pool[0].o.route !== 'alley' && rnd() < C.alleyP) return { type: 'chooseRoute', orderId: pool[0].o.id, route: 'alley' };
     // do not leave a merchant whose food is almost ready when nothing else is urgent (cheap lookahead)
     const waiting = act.find((o) => ref === o.merchantId && (o.status === 'cooking' || o.status === 'accepted'));
     if (waiting && waiting.readyMin !== null && waiting.readyMin - now <= 4 && !carrying.length) return null;
@@ -108,4 +121,4 @@ function make(name) {
     return { type: 'moveTo', target: { kind: pool[0].kind, id: pool[0].id } };
   };
 }
-export const POLICIES = { novice: make('novice'), normal: make('normal'), expert: make('expert') };
+export const POLICIES = Object.fromEntries(Object.keys(BOT_CFG).map((k) => [k, make(k)]));

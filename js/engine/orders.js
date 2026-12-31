@@ -5,7 +5,7 @@ import { trigger, regularMet } from './events.js';
 
 const DISTRICTS = ['laojie', 'jinrong', 'cuihu', 'xincun', 'daxue'];
 export const availDistricts = (ctx) => (ctx.state.clock.day === 1 ? ctx.T.firstDay.districts : DISTRICTS);
-export const maxCarry = (ctx) => ctx.T.orders.maxCarry;
+export const maxCarry = (ctx) => gear(ctx.state, ctx.data).carry || ctx.T.orders.maxCarry;
 const merchantOf = (ctx, id) => ctx.nav.mById.get(id);
 const buildingOf = (ctx, id) => ctx.nav.bById.get(id);
 
@@ -123,7 +123,7 @@ export function startTravel(ctx, target) {
   const carried = toRef && s.orders.active.find((o) => o.dropBuildingId === toRef && o.status === 'carrying');
   const route = carried ? carried.route : 'main';
   let mul = 1; let violation = false;
-  if (route === 'alley' && pl.rideMin > 0) { mul = T.routes.alleyTimeMul; if (pl.legs.some((l) => l.mode === 'ebike')) violation = true; }
+  if (route === 'alley') { mul = T.routes.alleyTimeMul; violation = true; } // 'alley' = wrong-way / shortcut riding: faster, never rewarded (safety loss, fine chance)
   if (g.navHint) mul *= Math.max(0.5, 1 - 0.05 * g.navHint);
   const emptyMul = r.battery <= 0 ? T.battery.emptySpeedMul : 1;
   const walkStaminaMul = r.stamina <= 0 ? T.stamina.emptySpeedMul : 1;
@@ -272,13 +272,13 @@ export function settle(ctx, o) {
   tip += o.tipCents || 0;
   // reviews
   let delta = 0; let why = null;
-  const carriedMin = o.pickedMin === null ? 0 : now - o.pickedMin; const cold = T.review.coldMin + 2 * g.capacity + 3 * g.heatKeep;
+  const carriedMin = o.pickedMin === null ? 0 : now - o.pickedMin; const cold = T.review.coldMin + 3 * g.heatKeep;
   if (o.wrongItem && !o.checked) { delta = T.rating.bad; why = 'wrong'; }
   else if (T.deliver[o.method] && T.deliver[o.method].missingChance && rng.next() < T.deliver[o.method].missingChance) { delta = T.rating.bad; why = 'missing'; tip = 0; }
   else if (late && rng.next() < T.review.lateBadChance * (o.reported ? 0.5 : 1)) { delta = T.rating.bad; why = 'late'; }
   else if (carriedMin > cold && rng.next() < T.review.coldBadChance) { delta = T.rating.bad; why = 'cold'; }
   if (delta === 0) { // food spill (rain / rough route make it likelier; a box (heatKeep/capacity) steadies the bag)
-    const sp = T.spill; const pc = sp.baseChance * (weatherOf(ctx).rain ? sp.rainMul : 1) * (o.route === 'alley' ? sp.roughRouteMul : 1) * g.rainSlipMul / (1 + 0.5 * g.capacity);
+    const sp = T.spill; const pc = sp.baseChance * (weatherOf(ctx).rain ? sp.rainMul : 1) * (o.route === 'alley' ? sp.roughRouteMul : 1) * g.rainSlipMul / (1 + 0.3 * g.heatKeep);
     if (rng.next() < pc) { delta = sp.ratingDelta; why = 'spill'; tip = Math.max(0, tip - sp.tipLossCents); }
   }
   if (delta < 0 && forgive > 0 && rng.next() < forgive) { delta = 0; why = null; }

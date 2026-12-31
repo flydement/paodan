@@ -20,7 +20,7 @@ export function invariants(s) {
   for (const [k, v] of [['money', r.moneyCents], ['rating', r.rating], ['battery', r.battery], ['stamina', r.stamina], ['safety', r.safety], ['minute', s.clock.minute]]) if (!finite(v)) bad.push(`${k} not finite`);
   if (r.battery < 0 || r.battery > 100) bad.push('battery range'); if (r.stamina < 0 || r.stamina > 100) bad.push('stamina range');
   if (r.rating < 400 || r.rating > 500) bad.push('rating range'); if (s.clock.minute < 0) bad.push('minute<0');
-  if (s.orders.active.length > 3) bad.push('active>3');
+  if (s.orders.active.length > 4) bad.push("active>4");
   for (const o of [...s.orders.offers, ...s.orders.active]) for (const k of ['feeCents', 'tipCents', 'estMin']) if (!finite(o[k]) || o[k] < 0) bad.push(`order.${k}`);
   for (const o of s.orders.active) if (!finite(o.deadlineMin) || !(o.readyMin === null || finite(o.readyMin))) bad.push('order time');
   return bad;
