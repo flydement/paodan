@@ -1,0 +1,390 @@
+{
+ "args": {
+  "mock": false,
+  "speed": 60,
+  "seed": "7",
+  "days": null
+ },
+ "results": [
+  {
+   "label": "desktop",
+   "viewport": "1280x720",
+   "mock": false,
+   "speed": 60,
+   "wallSec": 355,
+   "finished": true,
+   "ending": "end_safe_sound",
+   "errors": [],
+   "stuckPoints": [],
+   "shots": [
+    "desktop-01-title.png",
+    "desktop-05-offers.png",
+    "desktop-06-deliver.png",
+    "desktop-10-event.png",
+    "desktop-20-dayend.png",
+    "desktop-07-day2.png",
+    "desktop-21-shop.png",
+    "desktop-99-ending.png"
+   ],
+   "bootSec": 0.305,
+   "metrics": {
+    "clicks": 1686,
+    "finalDay": 14,
+    "finalPhase": "ended",
+    "finalMoneyYuan": 1584.51,
+    "ordersDone": 139,
+    "ordersLate": 194,
+    "eventsSeen": 78,
+    "ordersAccepted": 253,
+    "day1": {
+     "engineMinutes": 24,
+     "moneyYuan": 236.12,
+     "done": 16,
+     "late": 10,
+     "accepted": 18,
+     "eventsSeen": 6
+    },
+    "firstOrderAcceptedAtEngineSec": 14.9,
+    "firstEventAtEngineSec": 176.7,
+    "eventWithinFirst10Min": true,
+    "firstOrderDelivered": true,
+    "day1CompletionRate": 0.89,
+    "avgSecPerOrder": 167,
+    "avgMinPerOrder": 2.79,
+    "ordersMeasured": 139,
+    "perDay": [
+     {
+      "day": 1,
+      "engineMinAtEnd": 24,
+      "money": 23612
+     },
+     {
+      "day": 2,
+      "engineMinAtEnd": 48,
+      "money": 33693
+     },
+     {
+      "day": 3,
+      "engineMinAtEnd": 72,
+      "money": 41658
+     },
+     {
+      "day": 4,
+      "engineMinAtEnd": 96,
+      "money": 52122
+     },
+     {
+      "day": 5,
+      "engineMinAtEnd": 120,
+      "money": 63927
+     },
+     {
+      "day": 6,
+      "engineMinAtEnd": 144,
+      "money": 76832
+     },
+     {
+      "day": 7,
+      "engineMinAtEnd": 168,
+      "money": 90774
+     },
+     {
+      "day": 8,
+      "engineMinAtEnd": 192,
+      "money": 97966
+     },
+     {
+      "day": 9,
+      "engineMinAtEnd": 216,
+      "money": 104472
+     },
+     {
+      "day": 10,
+      "engineMinAtEnd": 240,
+      "money": 114325
+     },
+     {
+      "day": 11,
+      "engineMinAtEnd": 264,
+      "money": 125338
+     },
+     {
+      "day": 12,
+      "engineMinAtEnd": 288,
+      "money": 137303
+     },
+     {
+      "day": 13,
+      "engineMinAtEnd": 312,
+      "money": 147352
+     }
+    ]
+   },
+   "issues": [],
+   "consoleErrors": []
+  },
+  {
+   "label": "phone",
+   "viewport": "844x390",
+   "mock": false,
+   "speed": 60,
+   "wallSec": 375,
+   "finished": true,
+   "ending": "end_safe_sound",
+   "errors": [],
+   "stuckPoints": [],
+   "shots": [
+    "phone-01-title.png",
+    "phone-05-offers.png",
+    "phone-06-deliver.png",
+    "phone-10-event.png",
+    "phone-20-dayend.png",
+    "phone-07-day2.png",
+    "phone-21-shop.png",
+    "phone-99-ending.png"
+   ],
+   "bootSec": 0.208,
+   "metrics": {
+    "clicks": 1490,
+    "finalDay": 14,
+    "finalPhase": "ended",
+    "finalMoneyYuan": 1447.75,
+    "ordersDone": 126,
+    "ordersLate": 192,
+    "eventsSeen": 77,
+    "ordersAccepted": 250,
+    "day1": {
+     "engineMinutes": 21.6,
+     "moneyYuan": 223.47,
+     "done": 15,
+     "late": 9,
+     "accepted": 17,
+     "eventsSeen": 5
+    },
+    "firstOrderAcceptedAtEngineSec": 15,
+    "firstEventAtEngineSec": 135.3,
+    "eventWithinFirst10Min": true,
+    "firstOrderDelivered": true,
+    "day1CompletionRate": 0.88,
+    "avgSecPerOrder": 171,
+    "avgMinPerOrder": 2.86,
+    "ordersMeasured": 126,
+    "perDay": [
+     {
+      "day": 1,
+      "engineMinAtEnd": 21.6,
+      "money": 22347
+     },
+     {
+      "day": 2,
+      "engineMinAtEnd": 43.2,
+      "money": 33969
+     },
+     {
+      "day": 3,
+      "engineMinAtEnd": 64.8,
+      "money": 42543
+     },
+     {
+      "day": 4,
+      "engineMinAtEnd": 86.4,
+      "money": 52153
+     },
+     {
+      "day": 5,
+      "engineMinAtEnd": 108,
+      "money": 62740
+     },
+     {
+      "day": 6,
+      "engineMinAtEnd": 129.6,
+      "money": 70666
+     },
+     {
+      "day": 7,
+      "engineMinAtEnd": 151.2,
+      "money": 80634
+     },
+     {
+      "day": 8,
+      "engineMinAtEnd": 172.8,
+      "money": 87736
+     },
+     {
+      "day": 9,
+      "engineMinAtEnd": 194.4,
+      "money": 94878
+     },
+     {
+      "day": 10,
+      "engineMinAtEnd": 216,
+      "money": 104901
+     },
+     {
+      "day": 11,
+      "engineMinAtEnd": 237.6,
+      "money": 113274
+     },
+     {
+      "day": 12,
+      "engineMinAtEnd": 259.2,
+      "money": 123664
+     },
+     {
+      "day": 13,
+      "engineMinAtEnd": 280.8,
+      "money": 133410
+     }
+    ]
+   },
+   "issues": [],
+   "consoleErrors": []
+  }
+ ],
+ "checks": [
+  {
+   "hard": true,
+   "id": "e2e.desktop.played_to_season_ending",
+   "ok": true,
+   "detail": "finished=true wall=355s day=14 phase=ended ending=end_safe_sound"
+  },
+  {
+   "hard": true,
+   "id": "e2e.desktop.no_console_errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "hard": true,
+   "id": "e2e.desktop.no_stuck_point",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "hard": true,
+   "id": "e2e.desktop.no_script_issues",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "hard": false,
+   "id": "e2e.desktop.day1_real_duration<=22min(engine time)",
+   "ok": false,
+   "detail": "24 min"
+  },
+  {
+   "hard": true,
+   "id": "e2e.desktop.day1_real_duration<=30min(sanity)",
+   "ok": true,
+   "detail": "24 min"
+  },
+  {
+   "hard": true,
+   "id": "e2e.desktop.first_order_accepted_within_90s",
+   "ok": true,
+   "detail": "14.9s (90s offer rule + 60s bot slack)"
+  },
+  {
+   "hard": true,
+   "id": "e2e.desktop.first_order_delivered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "hard": false,
+   "id": "e2e.desktop.day1_completion_rate>=0.6",
+   "ok": true,
+   "detail": "0.89"
+  },
+  {
+   "hard": true,
+   "id": "e2e.desktop.event_within_first_10_min",
+   "ok": true,
+   "detail": "first event at 176.7s"
+  },
+  {
+   "hard": false,
+   "id": "e2e.desktop.first_event_within_180s(contract first-day rule)",
+   "ok": true,
+   "detail": "176.7s"
+  },
+  {
+   "hard": true,
+   "id": "e2e.desktop.avg_real_time_per_order<=4min",
+   "ok": true,
+   "detail": "2.79 min over 139 orders"
+  },
+  {
+   "hard": true,
+   "id": "e2e.phone.played_to_season_ending",
+   "ok": true,
+   "detail": "finished=true wall=375s day=14 phase=ended ending=end_safe_sound"
+  },
+  {
+   "hard": true,
+   "id": "e2e.phone.no_console_errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "hard": true,
+   "id": "e2e.phone.no_stuck_point",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "hard": true,
+   "id": "e2e.phone.no_script_issues",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "hard": false,
+   "id": "e2e.phone.day1_real_duration<=22min(engine time)",
+   "ok": true,
+   "detail": "21.6 min"
+  },
+  {
+   "hard": true,
+   "id": "e2e.phone.day1_real_duration<=30min(sanity)",
+   "ok": true,
+   "detail": "21.6 min"
+  },
+  {
+   "hard": true,
+   "id": "e2e.phone.first_order_accepted_within_90s",
+   "ok": true,
+   "detail": "15s (90s offer rule + 60s bot slack)"
+  },
+  {
+   "hard": true,
+   "id": "e2e.phone.first_order_delivered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "hard": false,
+   "id": "e2e.phone.day1_completion_rate>=0.6",
+   "ok": true,
+   "detail": "0.88"
+  },
+  {
+   "hard": true,
+   "id": "e2e.phone.event_within_first_10_min",
+   "ok": true,
+   "detail": "first event at 135.3s"
+  },
+  {
+   "hard": false,
+   "id": "e2e.phone.first_event_within_180s(contract first-day rule)",
+   "ok": true,
+   "detail": "135.3s"
+  },
+  {
+   "hard": true,
+   "id": "e2e.phone.avg_real_time_per_order<=4min",
+   "ok": true,
+   "detail": "2.86 min over 126 orders"
+  }
+ ]
+}

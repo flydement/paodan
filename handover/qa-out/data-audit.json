@@ -1,0 +1,389 @@
+{
+ "name": "data-audit",
+ "rows": [
+  {
+   "level": "hard",
+   "id": "count.districts=5",
+   "ok": true,
+   "detail": "actual 5"
+  },
+  {
+   "level": "hard",
+   "id": "count.buildings=25",
+   "ok": true,
+   "detail": "actual 25"
+  },
+  {
+   "level": "hard",
+   "id": "count.merchants=30",
+   "ok": true,
+   "detail": "actual 30"
+  },
+  {
+   "level": "hard",
+   "id": "count.dishes=60",
+   "ok": true,
+   "detail": "actual 60"
+  },
+  {
+   "level": "hard",
+   "id": "count.orderTemplates=20",
+   "ok": true,
+   "detail": "actual 20"
+  },
+  {
+   "level": "hard",
+   "id": "count.regulars=12",
+   "ok": true,
+   "detail": "actual 12"
+  },
+  {
+   "level": "hard",
+   "id": "count.equipment=14",
+   "ok": true,
+   "detail": "actual 14"
+  },
+  {
+   "level": "hard",
+   "id": "count.endings=8",
+   "ok": true,
+   "detail": "actual 8"
+  },
+  {
+   "level": "hard",
+   "id": "count.weather=5",
+   "ok": true,
+   "detail": "actual 5"
+  },
+  {
+   "level": "hard",
+   "id": "count.events=120",
+   "ok": true,
+   "detail": "actual 120"
+  },
+  {
+   "level": "hard",
+   "id": "ids.unique+format.districts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "ids.unique+format.buildings",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "ids.unique+format.merchants",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "ids.unique+format.dishes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "ids.unique+format.orderTemplates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "ids.unique+format.regulars",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "ids.unique+format.equipment",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "ids.unique+format.endings",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "ids.unique+format.weather",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "ids.unique+format.events",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "merchants.6_per_district",
+   "ok": true,
+   "detail": "{\"laojie\":6,\"jinrong\":6,\"cuihu\":6,\"xincun\":6,\"daxue\":6}"
+  },
+  {
+   "level": "hard",
+   "id": "streets.total=12",
+   "ok": true,
+   "detail": "12"
+  },
+  {
+   "level": "hard",
+   "id": "i18n.bilingual_nonempty_all_data",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "soft",
+   "id": "i18n.no_language_leak",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "refs.all_ids_resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "soft",
+   "id": "refs.every_dish_used_by_a_merchant",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "info",
+   "id": "buildings.types",
+   "ok": true,
+   "detail": "{\"qilou\":4,\"residence\":6,\"office\":5,\"village\":8,\"campus\":1,\"market\":1}"
+  },
+  {
+   "level": "soft",
+   "id": "buildings.every_type_is_a_drop_target",
+   "ok": true,
+   "detail": "types never targeted: "
+  },
+  {
+   "level": "hard",
+   "id": "buildings.deliveries_nonempty+floors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "buildings.dupeDoors_floor_in_range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "equipment.requires_no_cycle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "soft",
+   "id": "equipment.total_price_~1600yuan",
+   "ok": true,
+   "detail": "total 1600 yuan"
+  },
+  {
+   "level": "hard",
+   "id": "dishes.prep_range_valid",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "templates.fee_range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "events.options_2to3",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "events.effects_legal_and_in_range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "soft",
+   "id": "events.text_length_limits",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "soft",
+   "id": "events.tone_mix_~40/30/30",
+   "ok": true,
+   "detail": "{\"comedy\":49,\"trouble\":35,\"choice\":36}"
+  },
+  {
+   "level": "hard",
+   "id": "events.A65_B55",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "info",
+   "id": "events.options_with_zero_effect",
+   "ok": true,
+   "detail": "5 (allowed as \"neutral\" choice) evt_a_barefoot_open/ignore; evt_a_elder_phone/skip; evt_a_sold_out/swap; evt_a_system_bad_review_unfair/reply (+1 more)"
+  },
+  {
+   "level": "soft",
+   "id": "events.no_card_with_all_options_neutral",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "soft",
+   "id": "events.no_strictly_dominant_option(fake choice)",
+   "ok": false,
+   "detail": "30 cards have a dominant option: evt_a_video_call/wave; evt_a_cookie_gift/eat; evt_a_guard_register/chat; evt_a_exam_student/tell; evt_a_ex_colleague/hello; evt_a_dorm_aunt/chat; evt_a_downstairs_call/wait_here; evt_a_smiley_bag/show (+22 more)"
+  },
+  {
+   "level": "hard",
+   "id": "expr.all_when_parse",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "expr.endings_only_use_state_vars(engine supplies only those)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "expr.flag('x')_always_has_a_setter",
+   "ok": true,
+   "detail": "flags read but never set: "
+  },
+  {
+   "level": "hard",
+   "id": "expr.has('eq')_exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "expr.met('reg')_exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "info",
+   "id": "flags.set_but_never_read",
+   "ok": true,
+   "detail": "kicked_slippers; dog_evidence; photo_proof; guard_proof; lent_chopsticks; reported_slow; checked_order; appeal_prepared; bike_parked; helmet_tip; photo_taken; checked_dish (+1 more)"
+  },
+  {
+   "level": "hard",
+   "id": "expr.string_compares_use_legal_enum_values(never-true bug)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "info",
+   "id": "expr.cards_using_building",
+   "ok": true,
+   "detail": "64"
+  },
+  {
+   "level": "hard",
+   "id": "events.every_card_can_trigger_in_some_state(not unreachable)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "events.never_a_state_with_no_selectable_option(soft-lock)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "events.every_option_selectable_in_some_state(random=0 rule)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "info",
+   "id": "events.regular_or_chain_only_cards",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "level": "info",
+   "id": "events.very_rare_conditions",
+   "ok": true,
+   "detail": "evt_a_kid_opens(6); evt_a_in_shower(7); evt_a_guard_register(1); evt_a_exam_student(5); evt_a_neighbor_takes(3); evt_a_dorm_aunt(7); evt_a_reg_chen_2(5); evt_b_route_alley_laundry(2); evt_b_reg_hao_1(4); evt_b_reg_lin_2(6); evt_b_reg_mi_1(8); evt_b_reg_mi_2(6) (+2 more)"
+  },
+  {
+   "level": "info",
+   "id": "events.cards_by_stage",
+   "ok": true,
+   "detail": "{\"deliver\":58,\"wait\":9,\"pickup\":9,\"settle\":9,\"accept\":2,\"travel\":27,\"shiftStart\":6}"
+  },
+  {
+   "level": "soft",
+   "id": "events.every_triggered_stage_has_>=10_cards",
+   "ok": false,
+   "detail": "{\"deliver\":58,\"wait\":9,\"pickup\":9,\"settle\":9,\"accept\":2,\"travel\":27,\"shiftStart\":6}"
+  },
+  {
+   "level": "info",
+   "id": "events.cards_in_no_eventPool",
+   "ok": true,
+   "detail": "95/120"
+  },
+  {
+   "level": "hard",
+   "id": "events.no_forced_chain_cycle(infinite event loop)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "info",
+   "id": "events.optional_chain_cycles",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "regulars.meetable+chapters_satisfiable",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "endings.each_satisfiable_by_some_state",
+   "ok": true,
+   "detail": "{\"end_order_king\":669,\"end_open_shop\":4410,\"end_go_home\":6591,\"end_stay_on\":3947,\"end_on_time\":17879,\"end_moonlight\":6173,\"end_safe_sound\":3187,\"end_change_career\":22255}"
+  },
+  {
+   "level": "hard",
+   "id": "endings.priorities_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "endings.fallback_covers_every_state",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

@@ -1,0 +1,287 @@
+{
+ "name": "sim-gates",
+ "rows": [
+  {
+   "level": "hard",
+   "id": "reach.edges_reference_existing_nodes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "reach.30_merchants+25_buildings_have_map_node",
+   "ok": true,
+   "detail": "nodes 55/55, unmapped: "
+  },
+  {
+   "level": "hard",
+   "id": "reach.all_targets_walk_connected_both_ways",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "reach.no_isolated_nodes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "reach.all_55x55_pairs_reachable_with_return",
+   "ok": true,
+   "detail": "2970 pairs, 0 fail "
+  },
+  {
+   "level": "info",
+   "id": "reach.pairs_needing_walk",
+   "ok": true,
+   "detail": "2760/2970"
+  },
+  {
+   "level": "hard",
+   "id": "reach.building_units_and_dupe_doors_wellformed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "reach.engine_moveTo_chain_all_55_targets_x3_orders",
+   "ok": true,
+   "detail": "165 legs; "
+  },
+  {
+   "level": "soft",
+   "id": "reach.no_leg_over_60_game_min",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "fuzz.500_orders_x3_seeds_no_throw/no_stuck/no_NaN/negative",
+   "ok": true,
+   "detail": "1500 orders accepted over 9 seasons; "
+  },
+  {
+   "level": "hard",
+   "id": "fuzz.event_every_3-4_orders(mean gap in [2.5,4.5])",
+   "ok": true,
+   "detail": "mean gap 3.23 accepted orders over 481 events; min 1 max 5"
+  },
+  {
+   "level": "soft",
+   "id": "fuzz.event_gap_p90<=6",
+   "ok": true,
+   "detail": "p90 4"
+  },
+  {
+   "level": "info",
+   "id": "season.normal",
+   "ok": true,
+   "detail": "n=20 money med=2846 p10=2746 p90=2965 done=212.5 late=5 safety=100 reg=12 endings={\"end_order_king\":19,\"end_stay_on\":1}"
+  },
+  {
+   "level": "info",
+   "id": "season.novice",
+   "ok": true,
+   "detail": "n=20 money med=2447 p10=2320 p90=2532 done=167.5 late=21.5 safety=100 reg=12 endings={\"end_safe_sound\":16,\"end_on_time\":4}"
+  },
+  {
+   "level": "info",
+   "id": "season.expert",
+   "ok": true,
+   "detail": "n=20 money med=2438 p10=2263 p90=2674 done=210.5 late=67.5 safety=100 reg=12 endings={\"end_safe_sound\":12,\"end_stay_on\":7,\"end_on_time\":1}"
+  },
+  {
+   "level": "info",
+   "id": "season.reckless",
+   "ok": true,
+   "detail": "n=20 money med=2785 p10=2721 p90=2852 done=204 late=8 safety=0.5 reg=12 endings={\"end_order_king\":14,\"end_stay_on\":5,\"end_on_time\":1}"
+  },
+  {
+   "level": "info",
+   "id": "season.frugal",
+   "ok": true,
+   "detail": "n=20 money med=3061 p10=2976 p90=3178 done=206.5 late=7 safety=100 reg=12 endings={\"end_order_king\":17,\"end_stay_on\":3}"
+  },
+  {
+   "level": "info",
+   "id": "season.lazy",
+   "ok": true,
+   "detail": "n=20 money med=464 p10=399 p90=510 done=46 late=71 safety=100 reg=10 endings={\"end_change_career\":20}"
+  },
+  {
+   "level": "info",
+   "id": "season.rookieAlley",
+   "ok": true,
+   "detail": "n=20 money med=2290 p10=2173 p90=2362 done=168.5 late=21.5 safety=0.5 reg=12 endings={\"end_moonlight\":20}"
+  },
+  {
+   "level": "info",
+   "id": "season.hermit",
+   "ok": true,
+   "detail": "n=20 money med=1697 p10=1542 p90=1827 done=131.5 late=13 safety=100 reg=0 endings={\"end_safe_sound\":20}"
+  },
+  {
+   "level": "info",
+   "id": "season.ghost7",
+   "ok": true,
+   "detail": "n=20 money med=2705 p10=2584 p90=2800 done=176 late=3.5 safety=100 reg=5 endings={\"end_order_king\":14,\"end_on_time\":6}"
+  },
+  {
+   "level": "info",
+   "id": "season.frugalBurn",
+   "ok": true,
+   "detail": "n=20 money med=2839 p10=2748 p90=2942 done=191 late=18 safety=100 reg=12 endings={\"end_stay_on\":20}"
+  },
+  {
+   "level": "info",
+   "id": "season.grinder2",
+   "ok": true,
+   "detail": "n=20 money med=2695 p10=2604 p90=2785 done=201 late=71 safety=100 reg=12 endings={\"end_stay_on\":5,\"end_on_time\":15}"
+  },
+  {
+   "level": "info",
+   "id": "season.hunter",
+   "ok": true,
+   "detail": "n=20 money med=2440 p10=2318 p90=2590 done=207.5 late=67.5 safety=100 reg=12 endings={\"end_safe_sound\":14,\"end_stay_on\":4,\"end_on_time\":2}"
+  },
+  {
+   "level": "info",
+   "id": "season.pickyRich",
+   "ok": true,
+   "detail": "n=20 money med=2091 p10=1771 p90=2207 done=101.5 late=4.5 safety=100 reg=10.5 endings={\"end_safe_sound\":20}"
+  },
+  {
+   "level": "hard",
+   "id": "season.no_stuck_no_invariant_violation_no_failed_actions",
+   "ok": true,
+   "detail": "stuck=0 bad=0 failedActions=0 ()"
+  },
+  {
+   "level": "hard",
+   "id": "season.normal_100_runs_income_in_2000-3000_yuan(median)",
+   "ok": true,
+   "detail": "median 2846 p10 2746 p90 2965 (min 2742 max 2972)"
+  },
+  {
+   "level": "hard",
+   "id": "season.normal_>=90%_of_runs_inside_2000-3000",
+   "ok": true,
+   "detail": "100%"
+  },
+  {
+   "level": "hard",
+   "id": "season.novice_and_expert_medians_inside_2000-3000",
+   "ok": true,
+   "detail": "novice 2447 expert 2438"
+  },
+  {
+   "level": "info",
+   "id": "season.goal_2500_achieve_rate",
+   "ok": true,
+   "detail": "novice 20% normal 100% expert 40%"
+  },
+  {
+   "level": "soft",
+   "id": "season.skill_ordering(normal_not_better_than_expert_by_much; novice<normal)",
+   "ok": true,
+   "detail": "novice 2447 normal 2846 expert 2438"
+  },
+  {
+   "level": "soft",
+   "id": "balance.buying_equipment_pays_back(normal >= frugal)",
+   "ok": false,
+   "detail": "normal(buys ~10 items) 2846 vs frugal(buys none) 3061"
+  },
+  {
+   "level": "soft",
+   "id": "balance.novice_does_not_nearly_match_normal(skill matters >= 8%)",
+   "ok": true,
+   "detail": "novice/normal = 0.86"
+  },
+  {
+   "level": "hard",
+   "id": "season.all_8_endings_triggered",
+   "ok": false,
+   "detail": "triggered {\"end_order_king\":64,\"end_stay_on\":45,\"end_safe_sound\":82,\"end_on_time\":29,\"end_change_career\":20,\"end_moonlight\":20}; NEVER reached: end_open_shop,end_go_home"
+  },
+  {
+   "level": "info",
+   "id": "season.closest_for_open_shop(need>=320000 & regs>=8) / go_home(need>=290000 & regs<=5)",
+   "ok": true,
+   "detail": "{\"open_shop\":320948,\"go_home\":282029}"
+  },
+  {
+   "level": "soft",
+   "id": "day1.real_duration<=22min(plan)",
+   "ok": false,
+   "detail": "median day-1 shift time 24.0 min real (2 shifts x 180 game-min x 4s)"
+  },
+  {
+   "level": "soft",
+   "id": "day1.novice_net>=100yuan",
+   "ok": true,
+   "detail": "p10 193"
+  },
+  {
+   "level": "hard",
+   "id": "events.orders_per_event_in_[3,4.5]_over_all_season_sims",
+   "ok": true,
+   "detail": "3.16 accepted orders/event"
+  },
+  {
+   "level": "hard",
+   "id": "events.no_card_more_than_2x_per_season",
+   "ok": true,
+   "detail": "max 2"
+  },
+  {
+   "level": "hard",
+   "id": "events.same_category_3_in_a_row_~0",
+   "ok": true,
+   "detail": "max ratio 0.000"
+  },
+  {
+   "level": "soft",
+   "id": "events.every_card_seen_in_some_season_sim",
+   "ok": false,
+   "detail": "108/120 seen; unseen: evt_a_stairs_six; evt_a_door_opens_photo; evt_a_neighbor_takes; evt_b_route_battery_dead; evt_b_route_flat_tire; evt_b_route_helmet_check; evt_b_route_red_light; evt_b_route_wrong_way; evt_b_route_bike_scan_fail; evt_b_sys_swap_queue (+2)"
+  },
+  {
+   "level": "soft",
+   "id": "events.played_tone_mix_~40/30/30(+-8pt)",
+   "ok": false,
+   "detail": "{\"trouble\":0.26,\"comedy\":0.48,\"choice\":0.26}"
+  },
+  {
+   "level": "hard",
+   "id": "determinism.same_seed_same_actions_same_state_hash",
+   "ok": true,
+   "detail": "27fb83e1 vs 27fb83e1"
+  },
+  {
+   "level": "hard",
+   "id": "determinism.different_seed_differs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "save.roundtrip_any_tick_continue_identical",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "save.v1_migration_keeps_progress_no_undefined_playable",
+   "ok": true,
+   "detail": "day 4, money 67123, 50 history orders preserved"
+  },
+  {
+   "level": "hard",
+   "id": "save.hostile_saves_rejected_with_error(not silently accepted)",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

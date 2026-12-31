@@ -1,0 +1,133 @@
+{
+ "args": {
+  "mock": true,
+  "speed": 40,
+  "seed": "7",
+  "days": "2"
+ },
+ "results": [
+  {
+   "label": "desktop",
+   "viewport": "1280x720",
+   "mock": true,
+   "speed": 40,
+   "wallSec": 3,
+   "finished": true,
+   "ending": "end_order_king",
+   "errors": [],
+   "stuckPoints": [],
+   "shots": [
+    "desktop-01-title.png",
+    "desktop-05-offers.png",
+    "desktop-20-dayend.png",
+    "desktop-06-deliver.png",
+    "desktop-21-shop.png",
+    "desktop-99-ending.png"
+   ],
+   "bootSec": 0.312,
+   "metrics": {
+    "clicks": 21,
+    "finalDay": 2,
+    "finalPhase": "ended",
+    "finalMoneyYuan": 2.9,
+    "ordersDone": 1,
+    "ordersLate": 3,
+    "eventsSeen": 0,
+    "ordersAccepted": null,
+    "day1": {
+     "engineMinutes": 0.1,
+     "moneyYuan": 0,
+     "done": 0,
+     "late": 1,
+     "accepted": null,
+     "eventsSeen": 0
+    },
+    "firstOrderAcceptedAtEngineSec": 3.4,
+    "firstEventAtEngineSec": null,
+    "eventWithinFirst10Min": false,
+    "firstOrderDelivered": true,
+    "day1CompletionRate": null,
+    "avgSecPerOrder": null,
+    "avgMinPerOrder": null,
+    "ordersMeasured": 0,
+    "perDay": [
+     {
+      "day": 1,
+      "engineMinAtEnd": 0.08333333333333333,
+      "money": 0
+     }
+    ]
+   },
+   "issues": [],
+   "consoleErrors": []
+  }
+ ],
+ "checks": [
+  {
+   "hard": true,
+   "id": "e2e.desktop.played_to_season_ending",
+   "ok": true,
+   "detail": "finished=true wall=3s day=2 phase=ended ending=end_order_king"
+  },
+  {
+   "hard": true,
+   "id": "e2e.desktop.no_console_errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "hard": true,
+   "id": "e2e.desktop.no_stuck_point",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "hard": true,
+   "id": "e2e.desktop.no_script_issues",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "hard": false,
+   "id": "e2e.desktop.day1_real_duration<=22min(engine time)",
+   "ok": true,
+   "detail": "0.1 min"
+  },
+  {
+   "hard": true,
+   "id": "e2e.desktop.day1_real_duration<=30min(sanity)",
+   "ok": true,
+   "detail": "0.1 min"
+  },
+  {
+   "hard": true,
+   "id": "e2e.desktop.first_order_accepted_within_90s",
+   "ok": true,
+   "detail": "3.4s (90s offer rule + 60s bot slack)"
+  },
+  {
+   "hard": true,
+   "id": "e2e.desktop.first_order_delivered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "hard": false,
+   "id": "e2e.desktop.day1_completion_rate>=0.6",
+   "ok": false,
+   "detail": "null"
+  },
+  {
+   "hard": true,
+   "id": "e2e.desktop.event_within_first_10_min",
+   "ok": false,
+   "detail": "first event at nulls"
+  },
+  {
+   "hard": true,
+   "id": "e2e.desktop.avg_real_time_per_order<=4min",
+   "ok": false,
+   "detail": "null min over 0 orders"
+  }
+ ]
+}

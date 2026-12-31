@@ -1,0 +1,65 @@
+{
+ "name": "safety",
+ "rows": [
+  {
+   "level": "info",
+   "id": "violation_options_found",
+   "ok": true,
+   "detail": "4: evt_b_route_helmet_check/rush[rating-3,money-2000] | evt_b_route_red_light/run[rating-3,money-2000,stamina-3] | evt_b_route_wrong_way/wrong[rating-4,money-3000,stamina-5] | evt_b_note_wrong_address/dash[timeMin-2,stamina-5]"
+  },
+  {
+   "level": "hard",
+   "id": "events.no_violation_option_is_net_positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "hard",
+   "id": "events.at_least_one_violation_option_exists(test is not vacuous)",
+   "ok": true,
+   "detail": "4 found"
+  },
+  {
+   "level": "soft",
+   "id": "events.violation_options_have_some_consequence",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "level": "info",
+   "id": "alley_vs_main",
+   "ok": true,
+   "detail": "normal 2801 yuan safety 100 | alley 2765 yuan safety 0.5 | reckless also skips gear purchases and ticket checks"
+  },
+  {
+   "level": "info",
+   "id": "control_alley_minus_main_income_yuan",
+   "ok": true,
+   "detail": "-91.5 yuan/season (alley safety median 0.5)"
+  },
+  {
+   "level": "hard",
+   "id": "engine.alley_shortcut_not_profitable(income gain <= 0 or safety cost)",
+   "ok": true,
+   "detail": "income gain -91.5 yuan with safety ending at 0.5"
+  },
+  {
+   "level": "hard",
+   "id": "engine.alley_shortcut_must_cost_income(no free lunch: gain <= 30 yuan/season)",
+   "ok": true,
+   "detail": "gain -91.5"
+  },
+  {
+   "level": "info",
+   "id": "endings_main_vs_alley",
+   "ok": true,
+   "detail": "{\"main\":{\"end_order_king\":28,\"end_stay_on\":2},\"alley\":{\"end_order_king\":29,\"end_stay_on\":1}}"
+  },
+  {
+   "level": "soft",
+   "id": "safety.low_safety_changes_ending_for_best_players",
+   "ok": true,
+   "detail": "if identical, safety score has no visible consequence for strong players"
+  }
+ ]
+}
