@@ -3,6 +3,8 @@
     "id": "evt_b_route_sudden_rain",
     "category": "route",
     "tone": "trouble",
+    "interactive": true,
+    "regularId": null,
     "when": "travel && raining && random < 0.2",
     "weight": 1,
     "cooldown": 4,
@@ -15,6 +17,7 @@
       "zh": "雨点砸下来，保温箱盖得严严实实，你的袜子没有。",
       "en": "Rain hammers down. The delivery box is sealed tight. Your socks are not."
     },
+    "effects": [],
     "options": [
       {
         "id": "push",
@@ -58,9 +61,1922 @@
           "en": "The rain eases. So does your time."
         }
       }
-    ],
-    "effects": [],
+    ]
+  },
+  {
+    "id": "evt_b_route_jam",
+    "category": "route",
+    "tone": "trouble",
     "interactive": true,
-    "regularId": null
+    "regularId": null,
+    "when": "travel && route=='main' && (lunch || dinner) && random < 0.18",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "大路堵成停车场",
+      "en": "Gridlock"
+    },
+    "text": {
+      "zh": "前面的车排成长龙，喇叭声此起彼伏，像在开一场很烂的演唱会。",
+      "en": "The road ahead is a parking lot. The horns sound like a very bad concert."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "wait",
+        "label": {
+          "zh": "耐心排队",
+          "en": "Queue patiently"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -3
+          },
+          {
+            "k": "stamina",
+            "d": -2
+          }
+        ],
+        "result": {
+          "zh": "慢慢挪出来了，时间少了一截。",
+          "en": "You inch through. Minutes lost, nerves intact."
+        }
+      },
+      {
+        "id": "text",
+        "label": {
+          "zh": "先给顾客发个消息",
+          "en": "Text the customer first"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "rating",
+            "d": 2
+          }
+        ],
+        "result": {
+          "zh": "顾客回了个“不急”，你松了口气。",
+          "en": "The customer replies \"no rush\". You breathe again."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_battery_dead",
+    "category": "route",
+    "tone": "trouble",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && vehicle=='ebike' && battery < 20",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "电量见底了",
+      "en": "Running on Fumes"
+    },
+    "text": {
+      "zh": "仪表盘闪了三下，电动车安静地停了。四周很安静，你也是。",
+      "en": "The dash blinks three times and the e-bike goes quiet. So do you."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "push",
+        "label": {
+          "zh": "推车走到换电柜",
+          "en": "Push it to a swap station"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": -12
+          },
+          {
+            "k": "timeMin",
+            "d": -3
+          }
+        ],
+        "result": {
+          "zh": "推了一路，腿比车先累。",
+          "en": "You push all the way. Your legs tire before the bike does."
+        }
+      },
+      {
+        "id": "swap",
+        "label": {
+          "zh": "问同行最近的电柜",
+          "en": "Ask a rider for the nearest swap"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "battery",
+            "d": 10
+          },
+          {
+            "k": "money",
+            "d": -300
+          }
+        ],
+        "result": {
+          "zh": "有人指路，你付了换电费，电回来了一点。",
+          "en": "A rider points the way. You pay the swap fee and get some charge back."
+        }
+      },
+      {
+        "id": "park",
+        "label": {
+          "zh": "停车改步行",
+          "en": "Park it and walk"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": -8
+          },
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "flag",
+            "v": "bike_parked"
+          }
+        ],
+        "result": {
+          "zh": "锁好车，小跑着送。",
+          "en": "You lock the bike and jog the rest."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_flat_tire",
+    "category": "route",
+    "tone": "trouble",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && (vehicle=='ebike' || vehicle=='bike') && random < 0.1",
+    "weight": 1,
+    "cooldown": 5,
+    "once": false,
+    "title": {
+      "zh": "车胎没气了",
+      "en": "Flat Tire"
+    },
+    "text": {
+      "zh": "后轮越来越软，像泄了气的皮球。路边正好有个修车摊。",
+      "en": "The rear tire goes soft like a sad balloon. A repair stall sits by the road."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "fix",
+        "label": {
+          "zh": "让师傅补一下",
+          "en": "Get it patched"
+        },
+        "effects": [
+          {
+            "k": "money",
+            "d": -500
+          },
+          {
+            "k": "timeMin",
+            "d": -3
+          }
+        ],
+        "result": {
+          "zh": "师傅三分钟补好，说“下次早点来”。",
+          "en": "The mechanic patches it in three minutes: \"come sooner next time\"."
+        }
+      },
+      {
+        "id": "walk",
+        "label": {
+          "zh": "推车走一段",
+          "en": "Walk it along"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": -10
+          },
+          {
+            "k": "timeMin",
+            "d": -4
+          }
+        ],
+        "result": {
+          "zh": "推着车一路小跑，出了一身汗。",
+          "en": "You trot along pushing, sweating through your shirt."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_heat_wave",
+    "category": "route",
+    "tone": "trouble",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && weather=='wx_heat' && random < 0.25",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "路面冒热气",
+      "en": "Shimmering Heat"
+    },
+    "text": {
+      "zh": "太阳把柏油路烤得发亮，头盔里像个小蒸笼。",
+      "en": "The sun bakes the asphalt. Your helmet is a tiny steamer."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "shade",
+        "label": {
+          "zh": "找树荫喝口水",
+          "en": "Rest in the shade"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "stamina",
+            "d": 5
+          }
+        ],
+        "result": {
+          "zh": "凉了一点，缓过来了。",
+          "en": "A bit cooler. You come back to life."
+        }
+      },
+      {
+        "id": "go",
+        "label": {
+          "zh": "咬牙继续",
+          "en": "Keep going"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": -8
+          }
+        ],
+        "result": {
+          "zh": "到了，人像刚出锅的包子。",
+          "en": "You arrive looking like a fresh steamed bun."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_typhoon_gust",
+    "category": "route",
+    "tone": "trouble",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && weather=='wx_typhoon' && random < 0.3",
+    "weight": 1,
+    "cooldown": 3,
+    "once": false,
+    "title": {
+      "zh": "阵风把箱子吹歪",
+      "en": "Gusting Wind"
+    },
+    "text": {
+      "zh": "大风一阵一阵，保温箱像要起飞，你得把它抱稳。",
+      "en": "Gusts shove the box like a kite. You hold on tight."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "hold",
+        "label": {
+          "zh": "放慢速度压稳",
+          "en": "Slow down and steady it"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -3
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "箱子稳住了，餐也没洒。",
+          "en": "The box stays put and nothing spills."
+        }
+      },
+      {
+        "id": "shelter",
+        "label": {
+          "zh": "躲进门洞等风小",
+          "en": "Duck into a doorway"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "stamina",
+            "d": 2
+          }
+        ],
+        "result": {
+          "zh": "等风小了再走，慢但安全。",
+          "en": "You wait for the wind to ease. Slower but safe."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_walk_blister",
+    "category": "route",
+    "tone": "trouble",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && vehicle=='walk' && stamina < 60",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "脚后跟磨出泡",
+      "en": "Blister Alert"
+    },
+    "text": {
+      "zh": "走了一路，鞋里像有颗小石子在跳舞。",
+      "en": "After a long walk, a pebble seems to be dancing in your shoe."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "rest",
+        "label": {
+          "zh": "坐下歇两分钟",
+          "en": "Sit for a minute"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "stamina",
+            "d": 6
+          }
+        ],
+        "result": {
+          "zh": "缓过来了，继续走。",
+          "en": "You recover and carry on."
+        }
+      },
+      {
+        "id": "tape",
+        "label": {
+          "zh": "贴个创可贴继续",
+          "en": "Tape it and go"
+        },
+        "effects": [
+          {
+            "k": "money",
+            "d": -100
+          },
+          {
+            "k": "stamina",
+            "d": -2
+          }
+        ],
+        "result": {
+          "zh": "小创可贴帮了大忙。",
+          "en": "A tiny bandage does a big job."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_campus_rush",
+    "category": "route",
+    "tone": "trouble",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && district=='daxue' && lunch && random < 0.3",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "下课人潮来了",
+      "en": "Class Just Ended"
+    },
+    "text": {
+      "zh": "教学楼一开闸，学生像潮水涌过来，你成了河里的石头。",
+      "en": "The lecture hall opens and students flow past. You are the rock in the river."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "weave",
+        "label": {
+          "zh": "侧身慢慢穿过",
+          "en": "Weave through slowly"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          }
+        ],
+        "result": {
+          "zh": "有同学给你让路，还说“加油”。",
+          "en": "A student makes room and says \"good luck\"."
+        }
+      },
+      {
+        "id": "wait",
+        "label": {
+          "zh": "靠墙等人流散",
+          "en": "Wait by the wall"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -3
+          },
+          {
+            "k": "stamina",
+            "d": 2
+          }
+        ],
+        "result": {
+          "zh": "等了一阵，路空了。",
+          "en": "You wait. The path clears."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_night_dark",
+    "category": "route",
+    "tone": "trouble",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && night && random < 0.2",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "路灯坏了一段",
+      "en": "Dark Stretch"
+    },
+    "text": {
+      "zh": "前面一截路灯没亮，车灯照出来的路特别短。",
+      "en": "A stretch of road has no lights. Your headlight feels very short."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "slow",
+        "label": {
+          "zh": "慢速通过",
+          "en": "Go slowly"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "慢慢走出了黑段，平安。",
+          "en": "You ease through the dark safely."
+        }
+      },
+      {
+        "id": "walk",
+        "label": {
+          "zh": "下车推一段",
+          "en": "Walk it through"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -3
+          },
+          {
+            "k": "stamina",
+            "d": -3
+          }
+        ],
+        "result": {
+          "zh": "推着车稳稳走过，没出岔子。",
+          "en": "Pushing the bike, you pass without trouble."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_roadwork_detour",
+    "category": "route",
+    "tone": "choice",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && route=='main' && random < 0.15",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "修路绕行",
+      "en": "Road Closed"
+    },
+    "text": {
+      "zh": "前面围起蓝色挡板，写着“施工，请绕行”。旁边有条小巷。",
+      "en": "Blue barriers say \"Road Work, Detour\". A narrow lane runs beside it."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "detour",
+        "label": {
+          "zh": "按标识绕大圈",
+          "en": "Follow the signed detour"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -3
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "多绕几分钟，但路很稳。",
+          "en": "A few extra minutes, but a steady route."
+        }
+      },
+      {
+        "id": "lane",
+        "label": {
+          "zh": "问施工师傅能否走小巷",
+          "en": "Ask the crew about the lane"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "stamina",
+            "d": -2
+          }
+        ],
+        "result": {
+          "zh": "师傅点头：慢点走，注意脚下。",
+          "en": "The worker nods: go slowly and watch your step."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_helmet_check",
+    "category": "route",
+    "tone": "choice",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && vehicle=='ebike' && random < 0.12",
+    "weight": 1,
+    "cooldown": 5,
+    "once": false,
+    "title": {
+      "zh": "交警查头盔",
+      "en": "Helmet Check"
+    },
+    "text": {
+      "zh": "路口交警抬手示意。你的头盔扣子，好像还松着。",
+      "en": "A traffic officer waves you over. Your helmet strap is a little loose."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "fix",
+        "label": {
+          "zh": "当场扣好，谢谢提醒",
+          "en": "Buckle up and thank them"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 1
+          },
+          {
+            "k": "timeMin",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "交警笑了：“安全第一，去吧。”",
+          "en": "The officer smiles: \"Safety first. Off you go.\""
+        }
+      },
+      {
+        "id": "lesson",
+        "label": {
+          "zh": "听两分钟安全小提示",
+          "en": "Hear a quick safety tip"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "flag",
+            "v": "helmet_tip"
+          }
+        ],
+        "result": {
+          "zh": "学会了更稳的扣法，下次更踏实。",
+          "en": "You learn a steadier way to buckle up."
+        }
+      },
+      {
+        "id": "rush",
+        "label": {
+          "zh": "说赶时间想走",
+          "en": "Say you are in a hurry"
+        },
+        "effects": [
+          {
+            "k": "money",
+            "d": -2000
+          },
+          {
+            "k": "rating",
+            "d": -3
+          }
+        ],
+        "result": {
+          "zh": "被开了罚单，还被唠叨了一路。",
+          "en": "You get a fine and a long lecture."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_red_light",
+    "category": "route",
+    "tone": "choice",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && (vehicle=='ebike' || vehicle=='bike') && random < 0.15",
+    "weight": 1,
+    "cooldown": 3,
+    "once": false,
+    "title": {
+      "zh": "红灯还剩四十秒",
+      "en": "Forty Seconds of Red"
+    },
+    "text": {
+      "zh": "路口一辆车也没有，红灯却很长。订单的倒计时在手机里闪。",
+      "en": "The crossing is empty, but the red light is long. Your order clock flashes."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "wait",
+        "label": {
+          "zh": "老老实实等灯",
+          "en": "Wait for green"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "绿灯一亮，你安稳起步。",
+          "en": "Green. You roll off calm."
+        }
+      },
+      {
+        "id": "run",
+        "label": {
+          "zh": "闯过去",
+          "en": "Run the light"
+        },
+        "effects": [
+          {
+            "k": "money",
+            "d": -2000
+          },
+          {
+            "k": "rating",
+            "d": -3
+          },
+          {
+            "k": "stamina",
+            "d": -3
+          }
+        ],
+        "result": {
+          "zh": "被摄像头拍到，罚款加惊吓。",
+          "en": "A camera catches you. A fine and a fright."
+        }
+      },
+      {
+        "id": "text",
+        "label": {
+          "zh": "趁等灯给顾客报个信",
+          "en": "Text the customer while waiting"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          }
+        ],
+        "result": {
+          "zh": "顾客回了个笑脸，心里踏实。",
+          "en": "The customer sends a smiley. You feel settled."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_wrong_way",
+    "category": "route",
+    "tone": "choice",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && (vehicle=='ebike' || vehicle=='bike') && route=='alley' && random < 0.12",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "逆行近道的诱惑",
+      "en": "Tempting Shortcut"
+    },
+    "text": {
+      "zh": "前面是单行道，逆着走能省三分钟。远处有车灯晃过来。",
+      "en": "A one-way street ahead. Going against it saves three minutes. Headlights glow far off."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "around",
+        "label": {
+          "zh": "正向绕一圈",
+          "en": "Go the legal way around"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "多花两分钟，但顺顺当当。",
+          "en": "Two extra minutes, but smooth."
+        }
+      },
+      {
+        "id": "wrong",
+        "label": {
+          "zh": "逆行抄近路",
+          "en": "Go the wrong way"
+        },
+        "effects": [
+          {
+            "k": "money",
+            "d": -3000
+          },
+          {
+            "k": "rating",
+            "d": -4
+          },
+          {
+            "k": "stamina",
+            "d": -5
+          }
+        ],
+        "result": {
+          "zh": "被拦下罚款，还差点和对面的车撞上。",
+          "en": "You are stopped, fined, and nearly meet a car head-on."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_speed_limit",
+    "category": "route",
+    "tone": "choice",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && vehicle=='ebike' && route=='main' && random < 0.12",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "限速提示牌",
+      "en": "Speed Limit Sign"
+    },
+    "text": {
+      "zh": "路边立着“电动车限速”的牌子。仪表盘上的数字比它大一点。",
+      "en": "A sign says e-bike speed limit. Your dashboard number is a bit bigger."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "slow",
+        "label": {
+          "zh": "减速遵守",
+          "en": "Slow down"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "battery",
+            "d": 2
+          }
+        ],
+        "result": {
+          "zh": "慢一点，还省了点电。",
+          "en": "A little slower, a little battery saved."
+        }
+      },
+      {
+        "id": "fast",
+        "label": {
+          "zh": "加速冲过去",
+          "en": "Speed through"
+        },
+        "effects": [
+          {
+            "k": "money",
+            "d": -1500
+          },
+          {
+            "k": "rating",
+            "d": -2
+          },
+          {
+            "k": "battery",
+            "d": -4
+          }
+        ],
+        "result": {
+          "zh": "超速被拍，还多耗了电。",
+          "en": "A speed camera flashes and the battery drains faster."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_lost_tourist",
+    "category": "route",
+    "tone": "choice",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && (district=='laojie' || district=='cuihu') && random < 0.15",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "外地游客问路",
+      "en": "Lost Visitor"
+    },
+    "text": {
+      "zh": "拎着相机的游客拦住你：“请问古楼怎么走？”他的手机没电了。",
+      "en": "A traveler with a camera stops you. His phone is dead. \"Where is the old tower?\""
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "help",
+        "label": {
+          "zh": "停下来指路",
+          "en": "Stop and point"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "tip",
+            "d": 100
+          }
+        ],
+        "result": {
+          "zh": "他连声道谢，塞给你一点茶钱。",
+          "en": "He thanks you warmly and tucks a small tip in your hand."
+        }
+      },
+      {
+        "id": "map",
+        "label": {
+          "zh": "给他看手机地图",
+          "en": "Show him your map"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "你们对着屏幕看了半天，他笑着走了。",
+          "en": "You study the screen together. He waves goodbye."
+        }
+      },
+      {
+        "id": "sorry",
+        "label": {
+          "zh": "抱歉，订单要紧",
+          "en": "Say sorry, you are on a run"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "他点点头说“你忙”，你有点不好意思。",
+          "en": "He nods \"go ahead\". You feel a bit sheepish."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_elder_crossing",
+    "category": "route",
+    "tone": "choice",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && random < 0.12",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "慢慢过马路的奶奶",
+      "en": "A Slow Crossing"
+    },
+    "text": {
+      "zh": "斑马线上，奶奶拎着菜，一步一步。绿灯快数完了。",
+      "en": "On the crosswalk, Grandma walks with her groceries, step by step. The green is nearly gone."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "wait",
+        "label": {
+          "zh": "停车等她走完",
+          "en": "Stop and wait"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "rating",
+            "d": 2
+          }
+        ],
+        "result": {
+          "zh": "奶奶笑着点点头：“慢慢来，孩子。”",
+          "en": "Grandma smiles: \"Take your time, dear.\""
+        }
+      },
+      {
+        "id": "help",
+        "label": {
+          "zh": "下车扶她过去",
+          "en": "Walk her across"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -3
+          },
+          {
+            "k": "rating",
+            "d": 3
+          },
+          {
+            "k": "stamina",
+            "d": -2
+          }
+        ],
+        "result": {
+          "zh": "送她到路边，心里暖暖的。",
+          "en": "You see her to the curb. Your heart is warm."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_chestnut_stand",
+    "category": "route",
+    "tone": "choice",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && district=='laojie' && random < 0.2",
+    "weight": 1,
+    "cooldown": 3,
+    "once": false,
+    "title": {
+      "zh": "糖炒栗子的香味",
+      "en": "Chestnut Scent"
+    },
+    "text": {
+      "zh": "街角的炒栗子摊冒着热气，香味追着你跑了半条街。",
+      "en": "A chestnut cart steams at the corner. The smell chases you half the street."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "buy",
+        "label": {
+          "zh": "买一小包",
+          "en": "Buy a small bag"
+        },
+        "effects": [
+          {
+            "k": "money",
+            "d": -500
+          },
+          {
+            "k": "stamina",
+            "d": 6
+          },
+          {
+            "k": "timeMin",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "热乎乎的，力气回来了。",
+          "en": "Hot and sweet. Your energy is back."
+        }
+      },
+      {
+        "id": "skip",
+        "label": {
+          "zh": "忍住继续送",
+          "en": "Resist and move on"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "肚子叫了一声，你笑着跑开。",
+          "en": "Your stomach grumbles. You laugh and run on."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_cat_follows",
+    "category": "route",
+    "tone": "comedy",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && random < 0.12",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "一只猫一路跟着",
+      "en": "The Cat Escort"
+    },
+    "text": {
+      "zh": "不知从何时起，一只橘猫一直跟在车后。它大概知道餐里有鱼。",
+      "en": "An orange cat has been trotting behind you. It seems to know there is fish in the box."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "pet",
+        "label": {
+          "zh": "停下来摸摸它",
+          "en": "Stop for a pet"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "它蹭了蹭你的腿，满意地走开了。",
+          "en": "It rubs your leg and wanders off, satisfied."
+        }
+      },
+      {
+        "id": "go",
+        "label": {
+          "zh": "不理它继续走",
+          "en": "Keep riding"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "它跟到路口才停下，像在目送。",
+          "en": "It follows to the corner, then watches you go."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_peer_water",
+    "category": "route",
+    "tone": "comedy",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && (weather=='wx_heat' || stamina < 70)",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "同行递来一瓶水",
+      "en": "A Rider Shares Water"
+    },
+    "text": {
+      "zh": "红灯前，另一位骑手递来一瓶水：“看你跑得急，喝一口。”",
+      "en": "At a red light, another rider hands you a bottle of water. \"You look like you need it.\""
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "take",
+        "label": {
+          "zh": "道谢接过",
+          "en": "Accept with thanks"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": 8
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "冰水下肚，脚下又有劲了。",
+          "en": "Cold water. New energy."
+        }
+      },
+      {
+        "id": "share",
+        "label": {
+          "zh": "笑着回递一块糖",
+          "en": "Pass back a candy"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": 5
+          },
+          {
+            "k": "rating",
+            "d": 2
+          }
+        ],
+        "result": {
+          "zh": "你们碰了碰头盔，各奔东西。",
+          "en": "You tap helmets and part ways."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_puddle_splash",
+    "category": "route",
+    "tone": "comedy",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && raining && random < 0.2",
+    "weight": 1,
+    "cooldown": 3,
+    "once": false,
+    "title": {
+      "zh": "水花溅了一身",
+      "en": "Puddle Splash"
+    },
+    "text": {
+      "zh": "一辆车路过，水花像小瀑布，把你从头浇到脚。",
+      "en": "A car passes and a wave of puddle water hits you head to toe."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "laugh",
+        "label": {
+          "zh": "抹把脸笑一笑",
+          "en": "Wipe your face and laugh"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "旁边路人递来一包纸巾。",
+          "en": "A passerby offers a pack of tissues."
+        }
+      },
+      {
+        "id": "dry",
+        "label": {
+          "zh": "躲屋檐下拧拧衣角",
+          "en": "Wring out under an eave"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "stamina",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "拧出半杯水，继续赶路。",
+          "en": "You wring out half a cup and carry on."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_bike_scan_fail",
+    "category": "route",
+    "tone": "comedy",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && vehicle=='bike' && random < 0.15",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "共享单车不认你",
+      "en": "Bike Won't Scan"
+    },
+    "text": {
+      "zh": "你扫了三遍二维码，车锁“嘀”了又“嘀”，就是不开。",
+      "en": "You scan the code three times. The lock beeps and beeps but won't open."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "again",
+        "label": {
+          "zh": "再扫一次",
+          "en": "Scan once more"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "第四次，咔哒，开了。",
+          "en": "Fourth try. Click. It opens."
+        }
+      },
+      {
+        "id": "next",
+        "label": {
+          "zh": "换旁边那辆",
+          "en": "Try the next bike"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "stamina",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "隔壁那辆一扫就开。",
+          "en": "The bike next door opens at once."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_alley_laundry",
+    "category": "route",
+    "tone": "comedy",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && district=='xincun' && route=='alley' && random < 0.2",
+    "weight": 1,
+    "cooldown": 3,
+    "once": false,
+    "title": {
+      "zh": "巷子里的衣服阵",
+      "en": "Laundry Alley"
+    },
+    "text": {
+      "zh": "巷子上空挂满衣服，像一排彩色小旗。你钻过去，头顶飘过一条花裤衩。",
+      "en": "Clothes line the alley like bright flags. A pair of floral shorts brushes your head."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "duck",
+        "label": {
+          "zh": "低头钻过去",
+          "en": "Duck under"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "头发被毛巾扫了一下，香香的。",
+          "en": "A towel sweeps your hair. It smells nice."
+        }
+      },
+      {
+        "id": "hello",
+        "label": {
+          "zh": "跟阳台阿姨点头",
+          "en": "Nod to the aunt on the balcony"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 1
+          },
+          {
+            "k": "tip",
+            "d": 100
+          }
+        ],
+        "result": {
+          "zh": "阿姨喊：“慢点！”还丢下一小包糖。",
+          "en": "The aunt calls \"slow down!\" and tosses a small candy."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_goose_block",
+    "category": "route",
+    "tone": "comedy",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && district=='cuihu' && random < 0.2",
+    "weight": 1,
+    "cooldown": 3,
+    "once": false,
+    "title": {
+      "zh": "大白鹅拦路",
+      "en": "Goose Roadblock"
+    },
+    "text": {
+      "zh": "湖边小路上，一只大白鹅昂着头，把路挡得严严实实。",
+      "en": "On the lakeside path, a white goose stands tall and blocks the way."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "wait",
+        "label": {
+          "zh": "等它自己让开",
+          "en": "Wait politely"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "它慢悠悠走开，像个门卫。",
+          "en": "It waddles off like a doorman."
+        }
+      },
+      {
+        "id": "around",
+        "label": {
+          "zh": "推车绕过去",
+          "en": "Walk around it"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "stamina",
+            "d": -2
+          }
+        ],
+        "result": {
+          "zh": "它回头看你，像在说“不客气”。",
+          "en": "It glances back as if to say \"you're welcome\"."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_kite_dog",
+    "category": "route",
+    "tone": "comedy",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && district=='xincun' && random < 0.15",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "小狗追着车跑",
+      "en": "Dog on a Mission"
+    },
+    "text": {
+      "zh": "一只小黄狗追着你的车轮，尾巴摇成了螺旋桨。",
+      "en": "A small yellow dog chases your wheels, tail spinning like a propeller."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "slow",
+        "label": {
+          "zh": "放慢让它玩够",
+          "en": "Slow down for it"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "它跑累了，坐在路边看你走。",
+          "en": "It tires out and sits to watch you go."
+        }
+      },
+      {
+        "id": "call",
+        "label": {
+          "zh": "喊它主人",
+          "en": "Call for the owner"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "tip",
+            "d": 100
+          }
+        ],
+        "result": {
+          "zh": "主人跑来道谢，塞给你一颗橘子。",
+          "en": "The owner runs up, thanks you, and hands you an orange."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_glass_glare",
+    "category": "route",
+    "tone": "comedy",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && district=='jinrong' && !raining && random < 0.2",
+    "weight": 1,
+    "cooldown": 3,
+    "once": false,
+    "title": {
+      "zh": "玻璃楼反光",
+      "en": "Glass Tower Glare"
+    },
+    "text": {
+      "zh": "玻璃幕墙把阳光折到你脸上，像整栋楼给你拍了张闪光灯照。",
+      "en": "A glass tower bounces sunlight into your eyes like a giant camera flash."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "shade",
+        "label": {
+          "zh": "压低头盔帽檐",
+          "en": "Tilt your visor"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "眼前清楚多了。",
+          "en": "Everything is clear again."
+        }
+      },
+      {
+        "id": "laugh",
+        "label": {
+          "zh": "笑着眯眼冲过去",
+          "en": "Squint and grin"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": -1
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "旁边的白领也在眯眼，你们相视一笑。",
+          "en": "A worker nearby is squinting too. You share a smile."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_poncho_tent",
+    "category": "route",
+    "tone": "comedy",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && raining && random < 0.2",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "雨衣像帐篷",
+      "en": "Poncho Tent"
+    },
+    "text": {
+      "zh": "风把雨衣吹得鼓鼓的，你像一顶会走路的帐篷。路人回头看。",
+      "en": "The wind fills your poncho. You look like a walking tent. People turn to look."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "tie",
+        "label": {
+          "zh": "停下系紧衣角",
+          "en": "Stop and tie it down"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "stamina",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "系紧了，你又变回了人形。",
+          "en": "Tied tight, you are human-shaped again."
+        }
+      },
+      {
+        "id": "ride",
+        "label": {
+          "zh": "不管了，继续骑",
+          "en": "Ride on anyway"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 1
+          },
+          {
+            "k": "stamina",
+            "d": -2
+          }
+        ],
+        "result": {
+          "zh": "小孩指着你喊“大蘑菇”，你憋着笑。",
+          "en": "A kid points and shouts \"big mushroom\". You hold in a laugh."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_nav_pond",
+    "category": "route",
+    "tone": "comedy",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && random < 0.1",
+    "weight": 1,
+    "cooldown": 5,
+    "once": false,
+    "title": {
+      "zh": "导航说“您已到达”",
+      "en": "\"You Have Arrived\""
+    },
+    "text": {
+      "zh": "导航温柔地说“已到达目的地”。你面前是个池塘，里面有三只鸭子。",
+      "en": "The map says \"You have arrived\". You face a pond with three ducks."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "recheck",
+        "label": {
+          "zh": "重看一下地址",
+          "en": "Recheck the address"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "原来是旁边那栋楼，哈哈。",
+          "en": "It was the building next door."
+        }
+      },
+      {
+        "id": "ask",
+        "label": {
+          "zh": "问路过的大叔",
+          "en": "Ask a passerby"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "大叔笑着一指：“绕过去就是。”",
+          "en": "He grins and points: \"just around the corner\"."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_shout_waimai",
+    "category": "route",
+    "tone": "comedy",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && random < 0.1",
+    "weight": 1,
+    "cooldown": 3,
+    "once": false,
+    "title": {
+      "zh": "“外卖小哥！”",
+      "en": "\"Delivery Rider!\""
+    },
+    "text": {
+      "zh": "路边有人使劲招手：“这边！”你停下，他看看你的箱子：“哦，不是我的。”",
+      "en": "Someone waves you down. He glances at your box: \"Oh, not mine.\""
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "smile",
+        "label": {
+          "zh": "笑着摆摆手",
+          "en": "Smile and wave"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "他笑着道歉，说自己饿昏头了。",
+          "en": "He apologizes. He is just very hungry."
+        }
+      },
+      {
+        "id": "tip",
+        "label": {
+          "zh": "顺口推荐一家店",
+          "en": "Suggest a good place"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "他认真记下，说下次点。",
+          "en": "He writes it down for next time."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_umbrella_stranger",
+    "category": "route",
+    "tone": "comedy",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && raining && random < 0.15",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "陌生人的雨伞",
+      "en": "A Stranger's Umbrella"
+    },
+    "text": {
+      "zh": "屋檐下的大姐见你淋雨，把伞递过来：“先用着。”",
+      "en": "A woman under an eave sees you in the rain and offers her umbrella."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "thanks",
+        "label": {
+          "zh": "道谢，不拿了",
+          "en": "Thank her, but decline"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          }
+        ],
+        "result": {
+          "zh": "她笑了：“那你快点送吧。”",
+          "en": "She smiles: \"Then hurry along.\""
+        }
+      },
+      {
+        "id": "take",
+        "label": {
+          "zh": "借用到下个路口",
+          "en": "Borrow it to the corner"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": 3
+          },
+          {
+            "k": "timeMin",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "你把伞放回她门口，留了张便条。",
+          "en": "You leave it at her door with a thank-you note."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_route_pigeon_ride",
+    "category": "route",
+    "tone": "comedy",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && random < 0.1",
+    "weight": 1,
+    "cooldown": 3,
+    "once": false,
+    "title": {
+      "zh": "鸽子搭顺风车",
+      "en": "Pigeon Passenger"
+    },
+    "text": {
+      "zh": "你一停车，一只鸽子飞上保温箱，神气地站着，像在值班。",
+      "en": "You stop and a pigeon lands on your box, standing proudly as if on duty."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "shoo",
+        "label": {
+          "zh": "轻轻赶开",
+          "en": "Gently shoo it"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "它扑棱棱飞走了，还回头看你。",
+          "en": "It flaps away and looks back."
+        }
+      },
+      {
+        "id": "wait",
+        "label": {
+          "zh": "等它自己走",
+          "en": "Let it ride a bit"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "它跟了半条街，才飞到电线上。",
+          "en": "It rides half a block, then hops to a wire."
+        }
+      }
+    ]
   }
 ]

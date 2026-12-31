@@ -1,70 +1,713 @@
 [
   {
-    "id": "evt_b_swap_queue",
+    "id": "evt_b_sys_storm_alert",
     "category": "system",
     "tone": "trouble",
     "interactive": true,
     "regularId": null,
-    "when": "travel && battery < 30 && random < 0.3",
+    "when": "stage=='shiftStart' && (weather=='wx_rain_heavy' || raining) && random < 0.5",
     "weight": 1,
-    "cooldown": 4,
+    "cooldown": 5,
     "once": false,
     "title": {
-      "zh": "换电柜排队",
-      "en": "Battery Swap Queue"
+      "zh": "暴雨预警",
+      "en": "Heavy Rain Alert"
     },
     "text": {
-      "zh": "换电柜前排着三辆车，屏幕上写着“预计等待 4 分钟”。",
-      "en": "Three bikes are queued at the swap station. The screen says \"Estimated wait: 4 min\"."
+      "zh": "手机“叮”地一响：暴雨预警。路面开始反光，街上的人一下子少了。",
+      "en": "Your phone dings: a heavy rain warning. The streets are shining and emptying."
     },
+    "effects": [],
     "options": [
       {
-        "id": "wait",
+        "id": "go",
         "label": {
-          "zh": "老实排队",
-          "en": "Wait in line"
+          "zh": "穿好雨衣出发",
+          "en": "Gear up and go"
         },
         "effects": [
           {
-            "k": "timeMin",
-            "d": 4
+            "k": "stamina",
+            "d": -6
           },
           {
-            "k": "battery",
-            "d": 30
+            "k": "tip",
+            "d": 100
           }
         ],
         "result": {
-          "zh": "终于轮到你，电满了。",
-          "en": "Your turn at last. Fully charged."
+          "zh": "雨中的订单，顾客多给了一点小费。",
+          "en": "Rain orders get a slightly bigger tip."
         }
       },
       {
-        "id": "push",
+        "id": "slow",
         "label": {
-          "zh": "推车去下一个柜",
-          "en": "Walk to the next station"
+          "zh": "放慢速度，谨慎接单",
+          "en": "Go slow and careful"
         },
         "effects": [
           {
             "k": "timeMin",
-            "d": 3
+            "d": -2
           },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "走得慢但安全，心里踏实。",
+          "en": "Slower, safer, calmer."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_sys_typhoon_alert",
+    "category": "system",
+    "tone": "trouble",
+    "interactive": true,
+    "regularId": null,
+    "when": "stage=='shiftStart' && weather=='wx_typhoon'",
+    "weight": 1,
+    "cooldown": 6,
+    "once": false,
+    "title": {
+      "zh": "台风预警",
+      "en": "Typhoon Warning"
+    },
+    "text": {
+      "zh": "广播说台风要来了。街边招牌被风吹得叮当响，你抱紧保温箱。",
+      "en": "The radio warns of a typhoon. Shop signs clang. You hold the box tight."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "short",
+        "label": {
+          "zh": "只接近的单",
+          "en": "Take only close orders"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "今天少跑一点，平安回家。",
+          "en": "A shorter day, a safer one."
+        }
+      },
+      {
+        "id": "brave",
+        "label": {
+          "zh": "照常跑，加倍小心",
+          "en": "Go as usual, extra careful"
+        },
+        "effects": [
           {
             "k": "stamina",
             "d": -8
           },
           {
-            "k": "battery",
-            "d": 30
+            "k": "tip",
+            "d": 200
           }
         ],
         "result": {
-          "zh": "累，但没排队。",
-          "en": "Tiring, but no queue."
+          "zh": "风很大，好在有人说“辛苦了”。",
+          "en": "Strong winds, but someone says \"thanks for the hard work\"."
         }
       }
-    ],
-    "effects": []
+    ]
+  },
+  {
+    "id": "evt_b_sys_swap_queue",
+    "category": "system",
+    "tone": "choice",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && vehicle=='ebike' && battery < 40 && random < 0.4",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "换电柜排队",
+      "en": "Swap Queue"
+    },
+    "text": {
+      "zh": "换电柜前排了四个人，都低头看手机，像一排小企鹅。",
+      "en": "Four people queue at the swap station, all looking at their phones like penguins."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "wait",
+        "label": {
+          "zh": "老老实实排队",
+          "en": "Wait your turn"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -3
+          },
+          {
+            "k": "battery",
+            "d": 25
+          },
+          {
+            "k": "money",
+            "d": -300
+          }
+        ],
+        "result": {
+          "zh": "换好电，心里踏实。",
+          "en": "Fresh battery, steady heart."
+        }
+      },
+      {
+        "id": "chat",
+        "label": {
+          "zh": "和旁边的骑手聊两句",
+          "en": "Chat with the rider beside you"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -3
+          },
+          {
+            "k": "battery",
+            "d": 25
+          },
+          {
+            "k": "money",
+            "d": -300
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "他说：“前面还有个更近的电柜。”",
+          "en": "He says: \"There's a closer one down the road.\""
+        }
+      },
+      {
+        "id": "skip",
+        "label": {
+          "zh": "不排了，省着骑",
+          "en": "Skip it and ride gently"
+        },
+        "effects": [
+          {
+            "k": "battery",
+            "d": -3
+          },
+          {
+            "k": "timeMin",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "省着电骑，不过心里没底。",
+          "en": "You ride economically, but uneasy."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_sys_restricted_street",
+    "category": "system",
+    "tone": "choice",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && vehicle=='ebike' && random < 0.15",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "步行街不让骑车",
+      "en": "Pedestrian Zone"
+    },
+    "text": {
+      "zh": "前面是步行街，“禁止电动车通行”的牌子立得端端正正。",
+      "en": "Ahead is a pedestrian street. A sign says no e-bikes."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "park",
+        "label": {
+          "zh": "停车，步行进去",
+          "en": "Park and walk in"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "stamina",
+            "d": -4
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "走了一段，路上的人都很友善。",
+          "en": "You walk in. The crowd is friendly."
+        }
+      },
+      {
+        "id": "around",
+        "label": {
+          "zh": "绕路走",
+          "en": "Go around"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -3
+          },
+          {
+            "k": "battery",
+            "d": -2
+          }
+        ],
+        "result": {
+          "zh": "绕了一圈，慢，但守规矩。",
+          "en": "A long way around, but by the rules."
+        }
+      },
+      {
+        "id": "ride",
+        "label": {
+          "zh": "硬骑进去",
+          "en": "Ride in anyway"
+        },
+        "effects": [
+          {
+            "k": "money",
+            "d": -2000
+          },
+          {
+            "k": "rating",
+            "d": -3
+          },
+          {
+            "k": "stamina",
+            "d": -3
+          }
+        ],
+        "result": {
+          "zh": "被劝退，还被罚了款。",
+          "en": "You are stopped and fined."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_sys_heat_advisory",
+    "category": "system",
+    "tone": "trouble",
+    "interactive": true,
+    "regularId": null,
+    "when": "stage=='shiftStart' && weather=='wx_heat'",
+    "weight": 1,
+    "cooldown": 6,
+    "once": false,
+    "title": {
+      "zh": "高温提示",
+      "en": "Heat Advisory"
+    },
+    "text": {
+      "zh": "手机弹出提醒：今天高温，注意防暑。保温箱里的餐在冒热气，你也是。",
+      "en": "A heat advisory pops up. The food steams, and so do you."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "water",
+        "label": {
+          "zh": "多带两瓶水",
+          "en": "Carry extra water"
+        },
+        "effects": [
+          {
+            "k": "money",
+            "d": -300
+          },
+          {
+            "k": "stamina",
+            "d": 5
+          }
+        ],
+        "result": {
+          "zh": "补水之后，精神好多了。",
+          "en": "Hydrated, and much better."
+        }
+      },
+      {
+        "id": "rest",
+        "label": {
+          "zh": "每单后歇一会儿",
+          "en": "Rest between orders"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "stamina",
+            "d": 8
+          }
+        ],
+        "result": {
+          "zh": "慢一点，但稳。",
+          "en": "Slower, but steady."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_sys_sunny_mood",
+    "category": "system",
+    "tone": "comedy",
+    "interactive": true,
+    "regularId": null,
+    "when": "stage=='shiftStart' && weather=='wx_sunny' && random < 0.3",
+    "weight": 1,
+    "cooldown": 3,
+    "once": false,
+    "title": {
+      "zh": "天气好得过分",
+      "en": "Too Nice a Day"
+    },
+    "text": {
+      "zh": "天蓝得像刚洗过，风也刚好。你忍不住吹起了口哨。",
+      "en": "The sky is freshly washed and the breeze is perfect. You start whistling."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "whistle",
+        "label": {
+          "zh": "吹着口哨出发",
+          "en": "Whistle and go"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": 4
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "心情和蓝天一样。",
+          "en": "Your mood matches the sky."
+        }
+      },
+      {
+        "id": "photo",
+        "label": {
+          "zh": "拍张天空发朋友圈",
+          "en": "Snap a picture of the sky"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "朋友们回：“羡慕，上班还有风景。”",
+          "en": "Friends reply: \"A job with a view!\""
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_sys_light_rain_mist",
+    "category": "system",
+    "tone": "comedy",
+    "interactive": true,
+    "regularId": null,
+    "when": "stage=='shiftStart' && weather=='wx_rain_light' && random < 0.4",
+    "weight": 1,
+    "cooldown": 3,
+    "once": false,
+    "title": {
+      "zh": "小雨像雾一样",
+      "en": "Misty Drizzle"
+    },
+    "text": {
+      "zh": "小雨细得像一层纱，头盔上挂满小水珠，像一串小灯笼。",
+      "en": "A fine drizzle coats your helmet in tiny beads, like little lanterns."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "enjoy",
+        "label": {
+          "zh": "享受这一小段",
+          "en": "Enjoy it"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": 2
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "雨很轻，路也很安静。",
+          "en": "The rain is light and the road is calm."
+        }
+      },
+      {
+        "id": "poncho",
+        "label": {
+          "zh": "赶紧套上雨衣",
+          "en": "Put on a poncho"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "雨衣沙沙响，你像一只小海龟。",
+          "en": "The poncho rustles. You look like a small turtle."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_sys_rest_station",
+    "category": "system",
+    "tone": "comedy",
+    "interactive": true,
+    "regularId": null,
+    "when": "stage=='shiftStart' && random < 0.15",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "骑手之家补给",
+      "en": "Rider Rest Stop"
+    },
+    "text": {
+      "zh": "路边多了个“骑手之家”小棚，阿姨在分西瓜，写着“免费，请随意”。",
+      "en": "A little \"Riders' Rest\" stall by the road hands out free watermelon."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "eat",
+        "label": {
+          "zh": "坐下来吃一块",
+          "en": "Sit and eat a slice"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "stamina",
+            "d": 8
+          }
+        ],
+        "result": {
+          "zh": "清甜的西瓜，一下子活过来了。",
+          "en": "Sweet watermelon, instant revival."
+        }
+      },
+      {
+        "id": "thanks",
+        "label": {
+          "zh": "道谢，拿一块边走边吃",
+          "en": "Thank them, grab one to go"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": 4
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "阿姨说：“慢点哦！”",
+          "en": "The aunt calls \"take care out there!\""
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_sys_app_duck",
+    "category": "system",
+    "tone": "comedy",
+    "interactive": true,
+    "regularId": null,
+    "when": "accept && random < 0.1",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "派单铃声变成鸭叫",
+      "en": "Quacking Dispatch"
+    },
+    "text": {
+      "zh": "新单提示音突然变成“嘎嘎嘎”，旁边的人都在偷笑。",
+      "en": "Your new-order chime becomes a loud \"quack\", and people nearby snicker."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "laugh",
+        "label": {
+          "zh": "哈哈，随它去",
+          "en": "Laugh it off"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "这铃声，今天特别难忘。",
+          "en": "A very memorable chime."
+        }
+      },
+      {
+        "id": "mute",
+        "label": {
+          "zh": "赶紧调成震动",
+          "en": "Switch to vibrate"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "世界安静了。",
+          "en": "Peace returns."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_sys_swap_broken",
+    "category": "system",
+    "tone": "choice",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && vehicle=='ebike' && battery < 50 && random < 0.25",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "换电柜暂停服务",
+      "en": "Swap Station Down"
+    },
+    "text": {
+      "zh": "换电柜屏幕写着“暂停服务”，旁边贴了张字条：“修理中，抱歉。”",
+      "en": "The swap screen reads \"Out of Service\". A note says \"Under repair, sorry.\""
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "next",
+        "label": {
+          "zh": "去下一个电柜",
+          "en": "Go to the next station"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -3
+          },
+          {
+            "k": "battery",
+            "d": -4
+          }
+        ],
+        "result": {
+          "zh": "路不算远，换好了电。",
+          "en": "Not far. You swap there."
+        }
+      },
+      {
+        "id": "ride",
+        "label": {
+          "zh": "继续骑，省着点电",
+          "en": "Ride on gently"
+        },
+        "effects": [
+          {
+            "k": "battery",
+            "d": -5
+          },
+          {
+            "k": "timeMin",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "电量吃紧，但你一路小心。",
+          "en": "Battery is tight, but you take care."
+        }
+      },
+      {
+        "id": "walk",
+        "label": {
+          "zh": "停车改步行送",
+          "en": "Park and walk"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": -6
+          },
+          {
+            "k": "timeMin",
+            "d": -2
+          }
+        ],
+        "result": {
+          "zh": "走了一段，很快到了。",
+          "en": "A short walk, and you arrive."
+        }
+      }
+    ]
   }
 ]

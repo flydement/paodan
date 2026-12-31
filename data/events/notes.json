@@ -3,6 +3,8 @@
     "id": "evt_b_note_dont_knock",
     "category": "note",
     "tone": "choice",
+    "interactive": true,
+    "regularId": null,
     "when": "deliver && random < 0.2",
     "weight": 1,
     "cooldown": 4,
@@ -15,6 +17,7 @@
       "zh": "备注写着：孩子睡了，别敲门。门铃上还贴着一张手写的“轻”。",
       "en": "The note says the baby is asleep, don't knock. A handwritten \"gently\" is taped by the bell."
     },
+    "effects": [],
     "options": [
       {
         "id": "text",
@@ -54,9 +57,939 @@
           "en": "A baby's cry comes from inside."
         }
       }
-    ],
-    "effects": [],
+    ]
+  },
+  {
+    "id": "evt_b_note_no_cilantro",
+    "category": "note",
+    "tone": "comedy",
     "interactive": true,
-    "regularId": null
+    "regularId": null,
+    "when": "deliver && random < 0.2",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "“不要香菜”",
+      "en": "\"No Cilantro\""
+    },
+    "text": {
+      "zh": "备注：绝对不要香菜！你把餐盒翻了一遍，只见一片绿叶，像个小小的谜。",
+      "en": "Note: absolutely no cilantro! You find one green leaf. A tiny mystery."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "pick",
+        "label": {
+          "zh": "认真挑出来",
+          "en": "Pick it out"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "rating",
+            "d": 3
+          }
+        ],
+        "result": {
+          "zh": "你一片片夹走，顾客发来一个大拇指。",
+          "en": "You pick it out leaf by leaf. The customer sends a thumbs-up."
+        }
+      },
+      {
+        "id": "ask",
+        "label": {
+          "zh": "拍给顾客确认",
+          "en": "Send a photo to confirm"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "flag",
+            "v": "checked_dish"
+          }
+        ],
+        "result": {
+          "zh": "顾客回：“是葱！对不起！”",
+          "en": "The customer replies: \"It's scallion! Sorry!\""
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_note_quiet_doorstep",
+    "category": "note",
+    "tone": "choice",
+    "interactive": true,
+    "regularId": null,
+    "when": "deliver && building=='residence' && random < 0.2",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "“放门口，轻点”",
+      "en": "\"Leave It Quietly\""
+    },
+    "text": {
+      "zh": "备注：放门口，轻点，孩子睡了。门口有双小鞋，摆得整整齐齐。",
+      "en": "Note: leave at the door, quietly, baby asleep. A tiny pair of shoes sits neatly by the mat."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "soft",
+        "label": {
+          "zh": "轻放，发个消息",
+          "en": "Set it down, text them"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 4
+          },
+          {
+            "k": "flag",
+            "v": "photo_taken"
+          }
+        ],
+        "result": {
+          "zh": "顾客回了句“谢谢，辛苦”。",
+          "en": "The customer replies: \"Thanks, you are the best.\""
+        }
+      },
+      {
+        "id": "call",
+        "label": {
+          "zh": "打电话提醒",
+          "en": "Call to notify"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": -3
+          }
+        ],
+        "result": {
+          "zh": "电话一响，里面隐约传来哭声。",
+          "en": "The ring echoes. A faint cry comes from inside."
+        }
+      },
+      {
+        "id": "knock",
+        "label": {
+          "zh": "敲一下门",
+          "en": "Knock on the door"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": -5
+          },
+          {
+            "k": "money",
+            "d": -200
+          }
+        ],
+        "result": {
+          "zh": "孩子醒了，你有点愧疚。",
+          "en": "The baby wakes. You feel a little guilty."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_note_call_first",
+    "category": "note",
+    "tone": "choice",
+    "interactive": true,
+    "regularId": null,
+    "when": "deliver && random < 0.2",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "“到了打电话”",
+      "en": "\"Call When You Arrive\""
+    },
+    "text": {
+      "zh": "备注：到了打电话，别敲门别按铃。你站在门口，手指悬在拨号键上。",
+      "en": "Note: call when you arrive, no knocking or ringing. Your finger hovers over the call button."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "call",
+        "label": {
+          "zh": "拨电话",
+          "en": "Make the call"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "callback",
+            "name": "chain",
+            "arg": "evt_b_note_no_answer"
+          }
+        ],
+        "result": {
+          "zh": "电话响了，没人接。",
+          "en": "It rings. Nobody picks up."
+        }
+      },
+      {
+        "id": "text",
+        "label": {
+          "zh": "先发条消息",
+          "en": "Send a text first"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 1
+          },
+          {
+            "k": "timeMin",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "顾客回：“稍等，马上来。”",
+          "en": "The customer replies: \"One moment, coming!\""
+        }
+      },
+      {
+        "id": "bell",
+        "label": {
+          "zh": "直接按门铃",
+          "en": "Ring the bell"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": -4
+          }
+        ],
+        "result": {
+          "zh": "屋里狗叫起来，你吓一跳。",
+          "en": "A dog barks inside. You jump."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_note_no_answer",
+    "category": "note",
+    "tone": "trouble",
+    "interactive": true,
+    "regularId": null,
+    "when": "deliver && random < 0.1",
+    "weight": 1,
+    "cooldown": 6,
+    "once": false,
+    "title": {
+      "zh": "电话没人接",
+      "en": "Nobody Picks Up"
+    },
+    "text": {
+      "zh": "电话响了十声，没人接。门缝里透出电视的声音。",
+      "en": "Ten rings, no answer. A TV murmurs behind the door."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "wait",
+        "label": {
+          "zh": "再等两分钟",
+          "en": "Wait two more minutes"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "终于有人接起：“不好意思，在洗澡！”",
+          "en": "Someone answers: \"Sorry, I was in the shower!\""
+        }
+      },
+      {
+        "id": "guard",
+        "label": {
+          "zh": "放到保安室并告知",
+          "en": "Leave with security and notify"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "timeMin",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "保安大叔帮你登记了，说“放心”。",
+          "en": "The guard logs it and says \"don't worry\"."
+        }
+      },
+      {
+        "id": "report",
+        "label": {
+          "zh": "联系客服",
+          "en": "Contact support"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": 2
+          }
+        ],
+        "result": {
+          "zh": "客服延长了一点时间。",
+          "en": "Support extends your time a little."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_note_wrong_address",
+    "category": "note",
+    "tone": "trouble",
+    "interactive": true,
+    "regularId": null,
+    "when": "deliver && random < 0.1",
+    "weight": 1,
+    "cooldown": 5,
+    "once": false,
+    "title": {
+      "zh": "地址写错了",
+      "en": "Wrong Address"
+    },
+    "text": {
+      "zh": "顾客写的是3栋。你敲了门，对方说：“不是我，是隔壁小区的3栋。”",
+      "en": "The note says Block 3. The door opens: \"Wrong place, try the next compound.\""
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "call",
+        "label": {
+          "zh": "打电话确认地址",
+          "en": "Call to confirm"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -3
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "确认后你跑过去，顾客连声道歉。",
+          "en": "You confirm and hurry over. The customer apologizes."
+        }
+      },
+      {
+        "id": "dash",
+        "label": {
+          "zh": "按定位直接跑",
+          "en": "Follow the pin"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "stamina",
+            "d": -5
+          }
+        ],
+        "result": {
+          "zh": "绕了两圈，终于对上了。",
+          "en": "Two laps later, you finally match it."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_note_extra_spicy",
+    "category": "note",
+    "tone": "comedy",
+    "interactive": true,
+    "regularId": null,
+    "when": "deliver && random < 0.15",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "“多辣，我能吃”",
+      "en": "\"Extra Spicy, I Can Take It\""
+    },
+    "text": {
+      "zh": "备注：多辣，我能吃。商家在纸条上回了一句：“真的吗？”",
+      "en": "Note: extra spicy, I can take it. The kitchen wrote back: \"Really?\""
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "grin",
+        "label": {
+          "zh": "带着笑意送上",
+          "en": "Deliver with a grin"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "顾客吃了一口，眼泪出来了，还竖大拇指。",
+          "en": "One bite, tears, but a firm thumbs-up."
+        }
+      },
+      {
+        "id": "milk",
+        "label": {
+          "zh": "顺手附一瓶酸奶",
+          "en": "Add a yogurt"
+        },
+        "effects": [
+          {
+            "k": "money",
+            "d": -300
+          },
+          {
+            "k": "rating",
+            "d": 3
+          }
+        ],
+        "result": {
+          "zh": "顾客喊：“救命酸奶！”",
+          "en": "The customer calls \"yogurt, my hero!\""
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_note_no_cutlery",
+    "category": "note",
+    "tone": "choice",
+    "interactive": true,
+    "regularId": null,
+    "when": "deliver && random < 0.15",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "“不要餐具”",
+      "en": "\"No Cutlery\""
+    },
+    "text": {
+      "zh": "备注：自带餐具，不用筷子。你拆开袋子，商家还是放了一双筷子。",
+      "en": "Note: bringing my own cutlery. The kitchen still packed chopsticks."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "remove",
+        "label": {
+          "zh": "抽出筷子再送",
+          "en": "Take them out"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "timeMin",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "顾客说：“谢谢，细心。”",
+          "en": "The customer says \"thanks, so careful.\""
+        }
+      },
+      {
+        "id": "leave",
+        "label": {
+          "zh": "原样送到",
+          "en": "Deliver as is"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "顾客笑着说：“算了，留着吧。”",
+          "en": "The customer laughs: \"Fine, keep them.\""
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_note_thanks_rider",
+    "category": "note",
+    "tone": "comedy",
+    "interactive": true,
+    "regularId": null,
+    "when": "deliver && random < 0.15",
+    "weight": 1,
+    "cooldown": 3,
+    "once": false,
+    "title": {
+      "zh": "“骑手辛苦了”",
+      "en": "\"Thanks, Rider\""
+    },
+    "text": {
+      "zh": "备注：外面热，骑手慢点，不急。你读了两遍，才继续往楼上走。",
+      "en": "Note: it's hot outside, take it slow. You read it twice before climbing."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "smile",
+        "label": {
+          "zh": "回一个笑脸",
+          "en": "Send a smile back"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 1
+          },
+          {
+            "k": "tip",
+            "d": 100
+          }
+        ],
+        "result": {
+          "zh": "顾客开门递来一瓶冰水。",
+          "en": "The customer opens the door with a cold water."
+        }
+      },
+      {
+        "id": "quick",
+        "label": {
+          "zh": "加快脚步送",
+          "en": "Hurry up"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "stamina",
+            "d": -2
+          }
+        ],
+        "result": {
+          "zh": "你满头大汗地送到，顾客说“慢点”。",
+          "en": "You arrive sweaty. The customer says \"slow down\"."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_note_gate_code",
+    "category": "note",
+    "tone": "choice",
+    "interactive": true,
+    "regularId": null,
+    "when": "deliver && (building=='residence' || building=='village') && random < 0.15",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "门禁密码",
+      "en": "Gate Code"
+    },
+    "text": {
+      "zh": "备注：门禁密码在楼栋墙上。你找了一圈，只看到一堆小广告。",
+      "en": "Note: the gate code is on the wall. You only find a pile of flyers."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "call",
+        "label": {
+          "zh": "打电话问",
+          "en": "Call and ask"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "顾客下楼接你，还说了句“对不起”。",
+          "en": "The customer comes down and apologizes."
+        }
+      },
+      {
+        "id": "wait",
+        "label": {
+          "zh": "等住户出来顺势进",
+          "en": "Wait for a resident"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -3
+          }
+        ],
+        "result": {
+          "zh": "有位大爷出来，笑眯眯帮你扶着门。",
+          "en": "An elder walks out and holds the door."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_note_big_dog",
+    "category": "note",
+    "tone": "comedy",
+    "interactive": true,
+    "regularId": null,
+    "when": "deliver && random < 0.15",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "“家有大狗，不咬人”",
+      "en": "\"Big Dog, Doesn't Bite\""
+    },
+    "text": {
+      "zh": "备注：门口有只大狗，别怕，它不咬人。门一开，它先舔了你的手。",
+      "en": "Note: big dog at the door, he doesn't bite. The door opens and he licks your hand."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "pet",
+        "label": {
+          "zh": "摸摸狗头",
+          "en": "Pat his head"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          }
+        ],
+        "result": {
+          "zh": "它摇着尾巴，把你的手套舔得发亮。",
+          "en": "His tail wags, and your glove shines."
+        }
+      },
+      {
+        "id": "quick",
+        "label": {
+          "zh": "快速交接",
+          "en": "Hand over fast"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "你保持镇定，狗狗只是想要个抱抱。",
+          "en": "You stay calm. He only wanted a hug."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_note_soup_careful",
+    "category": "note",
+    "tone": "trouble",
+    "interactive": true,
+    "regularId": null,
+    "when": "deliver && random < 0.12",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "“汤别洒了”",
+      "en": "\"Careful, Soup\""
+    },
+    "text": {
+      "zh": "备注：汤特别重要，一滴都不要洒。你低头一看，汤在袋里轻轻晃。",
+      "en": "Note: the soup is very important, not a drop. You look down and it sways in the bag."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "hold",
+        "label": {
+          "zh": "平端着走上去",
+          "en": "Carry it level"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "stamina",
+            "d": -3
+          }
+        ],
+        "result": {
+          "zh": "稳稳送到，顾客说：“好家伙，满的！”",
+          "en": "Steady all the way. \"Wow, still full!\""
+        }
+      },
+      {
+        "id": "check",
+        "label": {
+          "zh": "先检查盖子",
+          "en": "Check the lid"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "rating",
+            "d": 1
+          },
+          {
+            "k": "flag",
+            "v": "checked_dish"
+          }
+        ],
+        "result": {
+          "zh": "发现盖子松了，你拧紧后再送。",
+          "en": "You find a loose lid and tighten it."
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_note_fake_floor",
+    "category": "note",
+    "tone": "trouble",
+    "interactive": true,
+    "regularId": null,
+    "when": "deliver && floor > 5 && !hasElevator && random < 0.15",
+    "weight": 1,
+    "cooldown": 5,
+    "once": false,
+    "title": {
+      "zh": "楼层写错了",
+      "en": "Floor Mix-Up"
+    },
+    "text": {
+      "zh": "备注写“二楼”，到了二楼，门牌却是“602”。原来你只走了一半。",
+      "en": "The note says 2nd floor. At the 2nd floor, the plate reads \"602\". You are halfway there."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "climb",
+        "label": {
+          "zh": "继续往上爬",
+          "en": "Keep climbing"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "stamina",
+            "d": -8
+          }
+        ],
+        "result": {
+          "zh": "爬到六楼，腿在抖，顾客不好意思。",
+          "en": "You reach the sixth floor, legs shaking. The customer is sorry."
+        }
+      },
+      {
+        "id": "call",
+        "label": {
+          "zh": "先打电话问问",
+          "en": "Call first"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "顾客说：“是六楼，抱歉抱歉！”",
+          "en": "\"It's the sixth, so sorry!\""
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_note_birthday",
+    "category": "note",
+    "tone": "comedy",
+    "interactive": true,
+    "regularId": null,
+    "when": "deliver && random < 0.12",
+    "weight": 1,
+    "cooldown": 5,
+    "once": false,
+    "title": {
+      "zh": "“今天我生日”",
+      "en": "\"It's My Birthday\""
+    },
+    "text": {
+      "zh": "备注：今天我生日，一个人吃饭，能说声生日快乐吗？你清了清嗓子。",
+      "en": "Note: it's my birthday and I'm eating alone. Could you say happy birthday? You clear your throat."
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "sing",
+        "label": {
+          "zh": "小声唱两句",
+          "en": "Sing two lines"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 3
+          },
+          {
+            "k": "tip",
+            "d": 200
+          }
+        ],
+        "result": {
+          "zh": "门后传来笑声：“谢谢你！”",
+          "en": "Laughter behind the door: \"Thank you!\""
+        }
+      },
+      {
+        "id": "say",
+        "label": {
+          "zh": "认真说声生日快乐",
+          "en": "Say it sincerely"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "tip",
+            "d": 100
+          }
+        ],
+        "result": {
+          "zh": "顾客说：“收到，这是今天最好的礼物。”",
+          "en": "\"Received. Best gift today.\""
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_b_note_guardroom",
+    "category": "note",
+    "tone": "choice",
+    "interactive": true,
+    "regularId": "reg_uncle_zhang",
+    "when": "deliver && district=='laojie' && random < 0.2",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "“放保安室”",
+      "en": "\"Leave It With Security\""
+    },
+    "text": {
+      "zh": "备注：不在家，请放保安室。保安老张探出头：“登记，登记。”",
+      "en": "Note: not home, please leave with security. Guard Zhang looks up: \"Sign in, please.\""
+    },
+    "effects": [],
+    "options": [
+      {
+        "id": "sign",
+        "label": {
+          "zh": "登记，放下，拍照",
+          "en": "Sign in and take a photo"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 3
+          },
+          {
+            "k": "flag",
+            "v": "photo_taken"
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_uncle_zhang"
+          }
+        ],
+        "result": {
+          "zh": "老张点头：“规矩人。”",
+          "en": "Zhang nods: \"A proper rider.\""
+        }
+      },
+      {
+        "id": "skip",
+        "label": {
+          "zh": "不登记，直接放",
+          "en": "Skip the sign-in"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": -2
+          }
+        ],
+        "result": {
+          "zh": "老张皱眉，说下次要登记。",
+          "en": "Zhang frowns: next time, sign in."
+        }
+      }
+    ]
   }
 ]
