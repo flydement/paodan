@@ -2,6 +2,8 @@
 // Pipeline: scene.js composes an index-colour Pix (pure) -> palette lookup -> one putImageData at 1:1. No AA possible.
 import { expandPalette } from './palette.js';
 import { createScene } from './scene.js';
+import { Pix } from './pix.js';
+import { ILLUSTRATIONS, ILL_W, ILL_H, drawIllustration } from './illustrations.js';
 export const LOGICAL_W = 480;
 export const LOGICAL_H = 270;
 const hex = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
@@ -29,6 +31,14 @@ export function createRenderer(canvas, assets) {
       for (let i = 0, j = 0; i < d.length; i++, j += 4) { const c = P[d[i]] || P[20]; o[j] = c[0]; o[j + 1] = c[1]; o[j + 2] = c[2]; o[j + 3] = 255; }
       ctx.putImageData(img, 0, 0); return pal;
     },
+    /** Paint an event illustration (320x180) at integer logical (x,y) using its suggested slot palette (or `slot`). Returns the palette used. */
+    drawIllustration(id, x = 80, y = 0, slot) {
+      const meta = ILLUSTRATIONS.find((i) => i.id === id); if (!meta) return null; const pal = colors(slot || meta.slot);
+      const p = new Pix(ILL_W, ILL_H, 0); drawIllustration(p, id); const im = ctx.createImageData(ILL_W, ILL_H); const P = pal.map(hex);
+      for (let i = 0, j = 0; i < p.d.length; i++, j += 4) { const c = P[p.d[i]] || P[20]; im.data[j] = c[0]; im.data[j + 1] = c[1]; im.data[j + 2] = c[2]; im.data[j + 3] = 255; }
+      ctx.putImageData(im, Math.round(x), Math.round(y)); return pal;
+    },
+    illustrationIds: () => ILLUSTRATIONS.map((i) => i.id),
     ctx, scene,
     toLogical(cx, cy) { const r = canvas.getBoundingClientRect(); return { x: Math.floor((cx - r.left) * LOGICAL_W / r.width), y: Math.floor((cy - r.top) * LOGICAL_H / r.height) }; },
     resize,

@@ -1,12 +1,11 @@
 // Real-browser screenshots via headless Chrome (random port, own PIDs only). Usage: node tests/render/chrome-shots.mjs
 import { spawn, spawnSync } from 'node:child_process';
-import { createServer } from 'node:http';
-import { readFileSync, existsSync, mkdirSync } from 'node:fs';
-import { join, extname } from 'node:path';
+import { existsSync, mkdirSync } from 'node:fs';
+import { join } from 'node:path';
 import { ROOT } from './lib/png.mjs';
-const types = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json' };
-const srv = createServer((req, res) => { const p = join(ROOT, decodeURIComponent(req.url.split('?')[0])); if (!existsSync(p) || p.endsWith('/')) { res.writeHead(404); return res.end(); } res.writeHead(200, { 'content-type': types[extname(p)] || 'application/octet-stream' }); res.end(readFileSync(p)); });
-await new Promise((r) => srv.listen(0, '127.0.0.1', r)); const port = srv.address().port;
+const port = 20000 + Math.floor(Math.random() * 20000);
+const srv0 = spawn('python3', ['-m', 'http.server', String(port), '--bind', '127.0.0.1', '--directory', ROOT], { stdio: 'ignore' });
+const srv = { close: () => srv0.kill() }; await new Promise((r) => setTimeout(r, 1200));
 const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 mkdirSync(join(ROOT, 'handover/shots'), { recursive: true });
 const shots = [
