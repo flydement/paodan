@@ -102,7 +102,7 @@ export function doAccept(ctx, order) {
   const est = reach + wait + (mToD ? mToD.min : order.estMin);
   let dl = Math.ceil(est * T.orders.deadlineTravelMul) + T.orders.deadlineExtraMin;
   if (s.clock.day === 1) dl = Math.ceil(dl * T.firstDay.deadlineMul);
-  order.deadlineMin = rnd2(now + dl); order.acceptedMin = rnd2(now); order.status = 'accepted';
+  order.totalMin = dl; order.deadlineMin = rnd2(now + dl); order.acceptedMin = rnd2(now); order.status = 'accepted';
   if (s.orders.active.length > 0) order.feeCents += T.fee.multiBonusCents;
   s.orders.active.push(order); s.stats.ordersAccepted++;
   s.eventLog.ordersSinceEvent++; s.eventLog.orderSeq++;

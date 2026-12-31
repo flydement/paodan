@@ -72,9 +72,8 @@ function orderCard(u, s, o, x, y, w, mode, idx) {
     k.btn(`btn.accept.${idx}`, t('btn.accept'), x + 3, y + 68, 66, 16, () => u.act({ type: 'acceptOrder', orderId: o.id }), { kind: 'primary', enabled: !full, hot: idx === 0 ? 'KeyA' : undefined });
     k.btn(`btn.skip.${idx}`, t('btn.skip'), x + 73, y + 68, 66, 16, () => u.act({ type: 'skipOrder', orderId: o.id }), { hot: idx === 0 ? 'KeyS' : undefined });
   } else {
-    k.btn(`btn.focus.${idx}`, t('btn.select'), x + 3, y + 68, 44, 16, () => { u.st.focus = o.id; }, { on: focus });
-    k.btn(`btn.nav.${idx}`, t('btn.nav'), x + 51, y + 68, 44, 16, () => u.navTo(o), {});
-    k.btn(`btn.call.${idx}`, t('btn.call'), x + 99, y + 68, 44, 16, () => { u.st.contact = 'call'; u.toast(t('toast.call')); }, { on: u.st.contact === 'call' });
+    k.btn(`btn.focus.${idx}`, t('btn.select'), x + 3, y + 68, 66, 16, () => { u.st.focus = o.id; }, { on: focus });
+    k.btn(`btn.nav.${idx}`, t('btn.nav'), x + 73, y + 68, 66, 16, () => u.navTo(o), {}); // phone call lives in the deliver panel (deliver.call = handover + contact 'call')
   }
 }
 
@@ -241,8 +240,8 @@ export function drawEvent(u, s) {
   k.rect(0, 0, W, 270, c.bg); // opaque backdrop: no alpha allowed
   k.panel(16, 8, 448, 254, { title: card ? tr(card.title) : ev.cardId });
   k.blocker(0, 0, W, 270, true);
-  drawIllustration(k, card ? card.illustration || card.id : ev.cardId, 24, 28, 128, 96);
-  const h = k.para(card ? tr(card.text) : '', 160, 26, 296, { scalable: true, maxH: 100 });
+  drawIllustration(k, card ? card.illustration || card.id : ev.cardId, 24, 28, 160, 90, u.illust);
+  const h = k.para(card ? tr(card.text) : '', 192, 26, 264, { scalable: true, maxH: 100 });
   const opts = (card && card.options) || [{ id: 'x', label: { zh: t('btn.continue'), en: t('btn.continue') }, effects: [] }];
   const top = 130; const oh = opts.length > 2 ? 40 : 46;
   opts.forEach((op, i) => {
@@ -259,10 +258,10 @@ export function drawEventResult(u, res) {
   k.rect(0, 0, W, 270, c.bg);
   k.panel(60, 40, 360, 190, { title: res.card ? tr(res.card.title) : '' });
   k.blocker(0, 0, W, 270, true);
-  drawIllustration(k, res.card ? res.card.illustration || res.card.id : 'x', 68, 60, 96, 72);
-  k.text(tr(res.opt.label), 172, 60, { color: c.accent });
-  k.para(res.opt.result ? tr(res.opt.result) : '', 172, 76, 240, { scalable: true, maxH: 70 });
+  drawIllustration(k, res.card ? res.card.illustration || res.card.id : 'x', 68, 60, 160, 90, u.illust);
+  k.text(tr(res.opt.label), 236, 60, { color: c.accent });
+  k.para(res.opt.result ? tr(res.opt.result) : '', 236, 76, 176, { scalable: true, maxH: 70 });
   const hints = effectHints(res.opt.effects).join('  ');
-  k.text(fit(hints || t('fx.none'), 340), 68, 150, { color: c.accent });
+  k.text(fit(hints || t('fx.none'), 340), 68, 156, { color: c.accent });
   k.btn('event.continue', t('btn.continue'), 170, 198, 140, 22, () => u.dismissResult(), { kind: 'primary', hot: 'Enter' });
 }

@@ -3,7 +3,9 @@
 // (seam: swap the body of drawIllustration for renderer.drawIllustration(id, x, y)).
 import { hashStr } from './kit.js';
 
-export function drawIllustration(k, id, x, y, w, h) {
+/** Real art (renderer.drawIllustration, half size 160x90) when the id exists, else the placeholder below. */
+export function drawIllustration(k, id, x, y, w, h, real) {
+  if (real && real(id, x, y, undefined, true)) { k.frame(x, y, 160, 90, k.c.line); return; }
   const p = k.pal; let seed = hashStr(String(id));
   const rnd = () => { seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0; return seed / 4294967296; };
   const px = 4; // chunky pixels

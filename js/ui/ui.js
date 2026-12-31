@@ -26,7 +26,7 @@ export function createUI(game, assets) {
   };
   let unsub = [];
 
-  const u = { k: null, M, data, balance, settings, st };
+  const u = { k: null, M, data, balance, settings, st, illust: assets.drawIllustration };
   const hooks = { settings: () => settings, onClick: () => { if (audio) audio.play('click'); } };
   const k = createKit(hooks); u.k = k;
 
@@ -152,6 +152,7 @@ export function createUI(game, assets) {
       autosave(s); bgm(s); drawToasts();
     },
     pointer(x, y, kind) { return k.onPointer(x, y, kind); },
+    setTouchMin(n) { k.touchMin = n; }, // logical px; main sets it from the CSS scale on touch input
     key(code) { if (code === 'KeyM') { u.toggleMute(); return true; } return k.onKey(code); },
     wheel(dy) {
       const d = dy > 0 ? 1 : -1; const s = game.getState();

@@ -27,13 +27,14 @@ async function boot() {
   const canvas = document.getElementById('game');
   const renderer = createRenderer(canvas, { data, maps, palettes });
   const audio = createAudio(game, { volume: settings.volume, muted: settings.muted });
-  const ui = createUI(game, { data, palettes, maps, audio, factory, startAtTitle: q.get('nomenu') !== '1' });
+  const ui = createUI(game, { data, palettes, maps, audio, factory, drawIllustration: renderer.drawIllustration, startAtTitle: q.get('nomenu') !== '1' });
   addEventListener('resize', renderer.resize);
   canvas.style.touchAction = 'none';
   for (const kind of ['down', 'up', 'move']) {
     canvas.addEventListener(`pointer${kind}`, (e) => {
       if (kind === 'down') audio.unlock();
       const p = renderer.toLogical(e.clientX, e.clientY);
+      ui.setTouchMin(e.pointerType === 'touch' ? Math.ceil(32 / renderer.cssScale()) : 0); // >= 32 CSS px touch targets
       ui.pointer(p.x, p.y, kind); e.preventDefault();
     });
   }

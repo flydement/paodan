@@ -1,6 +1,7 @@
 [
   {
     "id": "evt_a_system_tip_bonus",
+    "illustration": "ill_tip_bonus",
     "category": "system",
     "tone": "comedy",
     "when": "settle && rating >= 480 && random < 0.1",
@@ -65,6 +66,7 @@
   },
   {
     "id": "evt_a_system_order_king",
+    "illustration": "ill_tip_bonus",
     "category": "system",
     "tone": "comedy",
     "when": "settle && ordersToday >= 5 && random < 0.15",
@@ -129,6 +131,7 @@
   },
   {
     "id": "evt_a_system_smile_badge",
+    "illustration": "ill_tip_bonus",
     "category": "system",
     "tone": "comedy",
     "when": "settle && day >= 2 && random < 0.1",
@@ -189,6 +192,7 @@
   },
   {
     "id": "evt_a_system_praise_review",
+    "illustration": "ill_tip_bonus",
     "category": "system",
     "tone": "comedy",
     "when": "settle && rating >= 450 && random < 0.12",
@@ -249,6 +253,7 @@
   },
   {
     "id": "evt_a_system_bad_review_late",
+    "illustration": "ill_late_review",
     "category": "system",
     "tone": "trouble",
     "when": "settle && late && random < 0.4",
@@ -313,6 +318,7 @@
   },
   {
     "id": "evt_a_system_bad_review_unfair",
+    "illustration": "ill_late_review",
     "category": "system",
     "tone": "trouble",
     "when": "settle && !late && random < 0.08",
@@ -454,6 +460,7 @@
   },
   {
     "id": "evt_a_system_appeal_offer",
+    "illustration": "ill_late_review",
     "category": "system",
     "tone": "choice",
     "when": "settle && rating <= 450 && random < 0.15",
@@ -612,6 +619,7 @@
   },
   {
     "id": "evt_a_system_rest_reminder",
+    "illustration": "ill_shift_end",
     "category": "system",
     "tone": "choice",
     "when": "settle && stamina <= 40 && random < 0.3",

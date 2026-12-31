@@ -82,6 +82,7 @@
   },
   {
     "id": "evt_a_owner_remembers",
+    "illustration": "ill_regular_chat",
     "category": "merchant",
     "tone": "comedy",
     "when": "wait && day >= 2 && random < 0.12",
@@ -330,6 +331,7 @@
   },
   {
     "id": "evt_a_rain_awning",
+    "illustration": "ill_rain_delivery",
     "category": "merchant",
     "tone": "comedy",
     "when": "wait && raining && random < 0.2",
@@ -394,6 +396,7 @@
   },
   {
     "id": "evt_a_owner_kid",
+    "illustration": "ill_regular_chat",
     "category": "merchant",
     "tone": "comedy",
     "when": "pickup && random < 0.08",
@@ -539,6 +542,7 @@
   },
   {
     "id": "evt_a_wrong_dish",
+    "illustration": "ill_late_review",
     "category": "merchant",
     "tone": "trouble",
     "when": "deliver && random < 0.1",
@@ -802,6 +806,7 @@
   },
   {
     "id": "evt_a_bag_torn",
+    "illustration": "ill_rain_delivery",
     "category": "merchant",
     "tone": "trouble",
     "when": "pickup && raining && random < 0.2",
@@ -1299,6 +1304,7 @@
   },
   {
     "id": "evt_a_reg_gui_1",
+    "illustration": "ill_regular_chat",
     "category": "merchant",
     "tone": "comedy",
     "when": "wait && district == 'laojie' && day >= 2",
@@ -1395,6 +1401,7 @@
   },
   {
     "id": "evt_a_reg_gui_2",
+    "illustration": "ill_rain_delivery",
     "category": "merchant",
     "tone": "choice",
     "when": "pickup && district == 'laojie' && day >= 7",
@@ -1402,8 +1409,8 @@
     "cooldown": 5,
     "once": true,
     "title": {
-      "zh": "桂姨的伞",
-      "en": "Auntie Gui's Umbrella"
+      "zh": "桂姨的雨披",
+      "en": "Auntie Gui's Poncho"
     },
     "text": {
       "zh": "天阴得厉害，桂姨把一件旧雨披塞给你，自己去收门口的小板凳：“糖水怕潮，人更怕冷。”",
@@ -1495,6 +1502,7 @@
   },
   {
     "id": "evt_a_reg_qiang_2",
+    "illustration": "ill_regular_chat",
     "category": "merchant",
     "tone": "choice",
     "when": "wait && district == 'xincun' && day >= 7",

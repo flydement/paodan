@@ -91,6 +91,7 @@
   },
   {
     "id": "evt_a_kid_opens",
+    "illustration": "ill_regular_chat",
     "category": "delivery",
     "tone": "comedy",
     "when": "deliver && building == 'residence' && lunch && random < 0.12",
@@ -172,6 +173,7 @@
   },
   {
     "id": "evt_a_in_shower",
+    "illustration": "ill_doorstep_photo",
     "category": "delivery",
     "tone": "comedy",
     "when": "deliver && building == 'residence' && random < 0.1",
@@ -240,6 +242,7 @@
   },
   {
     "id": "evt_a_video_call",
+    "illustration": "ill_regular_chat",
     "category": "delivery",
     "tone": "comedy",
     "when": "deliver && random < 0.08",
@@ -300,6 +303,7 @@
   },
   {
     "id": "evt_a_sleepy_open",
+    "illustration": "ill_barefoot_open",
     "category": "delivery",
     "tone": "comedy",
     "when": "deliver && lunch && random < 0.1",
@@ -356,6 +360,7 @@
   },
   {
     "id": "evt_a_dorm_basket",
+    "illustration": "ill_campus_locker",
     "category": "delivery",
     "tone": "comedy",
     "when": "deliver && building == 'campus' && random < 0.14",
@@ -420,6 +425,7 @@
   },
   {
     "id": "evt_a_cookie_gift",
+    "illustration": "ill_regular_chat",
     "category": "delivery",
     "tone": "comedy",
     "when": "deliver && building == 'village' && random < 0.1",
@@ -484,6 +490,7 @@
   },
   {
     "id": "evt_a_guard_register",
+    "illustration": "ill_gate_guard",
     "category": "delivery",
     "tone": "comedy",
     "when": "deliver && building == 'residence' && district == 'cuihu' && random < 0.2",
@@ -553,6 +560,7 @@
   },
   {
     "id": "evt_a_stairs_six",
+    "illustration": "ill_stairs_climb",
     "category": "delivery",
     "tone": "comedy",
     "when": "deliver && building == 'qilou' && floor >= 5 && random < 0.2",
@@ -617,6 +625,7 @@
   },
   {
     "id": "evt_a_door_opens_photo",
+    "illustration": "ill_doorstep_photo",
     "category": "delivery",
     "tone": "comedy",
     "when": "deliver && method == 'doorstep' && random < 0.12",
@@ -677,6 +686,7 @@
   },
   {
     "id": "evt_a_exam_student",
+    "illustration": "ill_campus_locker",
     "category": "delivery",
     "tone": "comedy",
     "when": "deliver && building == 'campus' && lunch && random < 0.12",
@@ -737,6 +747,7 @@
   },
   {
     "id": "evt_a_dog_snatch",
+    "illustration": "ill_dog_steals",
     "category": "delivery",
     "tone": "trouble",
     "when": "deliver && building == 'village' && random < 0.15",
@@ -822,6 +833,7 @@
   },
   {
     "id": "evt_a_neighbor_takes",
+    "illustration": "ill_doorstep_photo",
     "category": "delivery",
     "tone": "trouble",
     "when": "deliver && method == 'doorstep' && building == 'residence' && random < 0.15",
@@ -907,6 +919,7 @@
   },
   {
     "id": "evt_a_door_number_dupe",
+    "illustration": "ill_wrong_address",
     "category": "delivery",
     "tone": "trouble",
     "when": "deliver && building == 'village' && random < 0.15",
@@ -996,6 +1009,7 @@
   },
   {
     "id": "evt_a_no_signal",
+    "illustration": "ill_village_maze",
     "category": "delivery",
     "tone": "trouble",
     "when": "deliver && building == 'village' && random < 0.12",
@@ -1060,6 +1074,7 @@
   },
   {
     "id": "evt_a_tea_tower",
+    "illustration": "ill_elevator_queue",
     "category": "delivery",
     "tone": "trouble",
     "when": "deliver && building == 'office' && lunch && random < 0.12",
@@ -1149,6 +1164,7 @@
   },
   {
     "id": "evt_a_nobody_home",
+    "illustration": "ill_doorstep_photo",
     "category": "delivery",
     "tone": "trouble",
     "when": "deliver && building == 'residence' && random < 0.1",
@@ -1234,6 +1250,7 @@
   },
   {
     "id": "evt_a_reception_block",
+    "illustration": "ill_front_desk",
     "category": "delivery",
     "tone": "trouble",
     "when": "deliver && building == 'office' && random < 0.15",
@@ -1302,6 +1319,7 @@
   },
   {
     "id": "evt_a_card_lift",
+    "illustration": "ill_elevator_queue",
     "category": "delivery",
     "tone": "trouble",
     "when": "deliver && building == 'residence' && hasElevator && random < 0.12",
@@ -1366,6 +1384,7 @@
   },
   {
     "id": "evt_a_ex_colleague",
+    "illustration": "ill_front_desk",
     "category": "delivery",
     "tone": "choice",
     "when": "deliver && building == 'office' && random < 0.1",
@@ -1447,6 +1466,7 @@
   },
   {
     "id": "evt_a_grandma_slow",
+    "illustration": "ill_stairs_climb",
     "category": "delivery",
     "tone": "choice",
     "when": "deliver && building == 'qilou' && random < 0.15",
@@ -1532,6 +1552,7 @@
   },
   {
     "id": "evt_a_dorm_aunt",
+    "illustration": "ill_gate_guard",
     "category": "delivery",
     "tone": "choice",
     "when": "deliver && building == 'campus' && random < 0.15",
@@ -1617,6 +1638,7 @@
   },
   {
     "id": "evt_a_meeting_front",
+    "illustration": "ill_front_desk",
     "category": "delivery",
     "tone": "choice",
     "when": "deliver && building == 'office' && random < 0.12",
@@ -1706,6 +1728,7 @@
   },
   {
     "id": "evt_a_downstairs_call",
+    "illustration": "ill_regular_chat",
     "category": "delivery",
     "tone": "choice",
     "when": "deliver && random < 0.1",
@@ -1859,6 +1882,7 @@
   },
   {
     "id": "evt_a_elder_phone",
+    "illustration": "ill_regular_chat",
     "category": "delivery",
     "tone": "choice",
     "when": "deliver && building == 'qilou' && random < 0.1",
@@ -1944,6 +1968,7 @@
   },
   {
     "id": "evt_a_reg_zhang_1",
+    "illustration": "ill_gate_guard",
     "category": "delivery",
     "tone": "trouble",
     "when": "deliver && district == 'cuihu' && building == 'residence' && day >= 2",
@@ -2044,6 +2069,7 @@
   },
   {
     "id": "evt_a_reg_zhang_2",
+    "illustration": "ill_gate_guard",
     "category": "delivery",
     "tone": "choice",
     "when": "deliver && district == 'cuihu' && building == 'residence' && day >= 8",
@@ -2144,6 +2170,7 @@
   },
   {
     "id": "evt_a_reg_chen_1",
+    "illustration": "ill_regular_chat",
     "category": "delivery",
     "tone": "comedy",
     "when": "deliver && district == 'cuihu' && building == 'residence' && day >= 3",
@@ -2240,6 +2267,7 @@
   },
   {
     "id": "evt_a_reg_chen_2",
+    "illustration": "ill_regular_chat",
     "category": "delivery",
     "tone": "choice",
     "when": "deliver && district == 'cuihu' && building == 'residence' && day >= 9",
@@ -2340,6 +2368,7 @@
   },
   {
     "id": "evt_a_reg_he_1",
+    "illustration": "ill_regular_chat",
     "category": "delivery",
     "tone": "choice",
     "when": "deliver && district == 'laojie' && building == 'qilou' && day >= 2",
@@ -2448,6 +2477,7 @@
   },
   {
     "id": "evt_a_reg_he_2",
+    "illustration": "ill_regular_chat",
     "category": "delivery",
     "tone": "comedy",
     "when": "deliver && district == 'laojie' && building == 'qilou' && day >= 6",
@@ -2544,6 +2574,7 @@
   },
   {
     "id": "evt_a_reg_zhou_1",
+    "illustration": "ill_elevator_queue",
     "category": "delivery",
     "tone": "comedy",
     "when": "deliver && district == 'jinrong' && building == 'office' && day >= 2",
@@ -2644,6 +2675,7 @@
   },
   {
     "id": "evt_a_reg_zhou_2",
+    "illustration": "ill_elevator_queue",
     "category": "delivery",
     "tone": "trouble",
     "when": "deliver && district == 'jinrong' && building == 'office' && day >= 8",
@@ -2752,6 +2784,7 @@
   },
   {
     "id": "evt_a_reg_qiang_1",
+    "illustration": "ill_regular_chat",
     "category": "delivery",
     "tone": "comedy",
     "when": "deliver && district == 'xincun' && building == 'village' && day >= 2",

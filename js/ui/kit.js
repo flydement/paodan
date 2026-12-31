@@ -127,12 +127,26 @@ export function createKit(hooks) {
 
   // --- input ---
   const hitAt = (x, y) => { for (let i = k.hits.length - 1; i >= 0; i--) { const h = k.hits[i]; if (x >= h.x && x < h.x + h.w && y >= h.y && y < h.y + h.h) return h; } return null; };
-  k.hitAt = hitAt;
+  // Touch: on small screens a 16px button is < 32 CSS px, so a touch that misses every button snaps to the nearest one whose
+  // box, grown to `k.touchMin` logical px each way, contains the point (shortcut: nearest-centre, not per-layer aware).
+  k.touchMin = 0;
+  const touchHit = (x, y) => {
+    const m = k.touchMin; let best = null; let bd = Infinity;
+    for (const h of k.hits) {
+      if (!h.nav || !h.enabled) continue;
+      const px = Math.max(0, (m - h.w) / 2); const py = Math.max(0, (m - h.h) / 2);
+      if (x < h.x - px || x >= h.x + h.w + px || y < h.y - py || y >= h.y + h.h + py) continue;
+      const d = (x - h.x - h.w / 2) ** 2 + (y - h.y - h.h / 2) ** 2; if (d < bd) { bd = d; best = h; }
+    }
+    return best;
+  };
+  const hitAt0 = hitAt; const hitAt1 = (x, y) => { const h = hitAt0(x, y); return h && h.enabled && h.nav ? h : (k.touchMin ? touchHit(x, y) || h : h); };
+  k.hitAt = hitAt1;
   k.onPointer = (x, y, kind) => {
     k.pointer.x = x; k.pointer.y = y;
-    if (kind === 'down') { k.pointer.down = true; const h = hitAt(x, y); k.pressed = h && h.enabled ? h.id : null; k.focusId = k.pressed || k.focusId; }
+    if (kind === 'down') { k.pointer.down = true; const h = hitAt1(x, y); k.pressed = h && h.enabled ? h.id : null; k.focusId = k.pressed || k.focusId; }
     else if (kind === 'up') {
-      k.pointer.down = false; const h = hitAt(x, y); const was = k.pressed; k.pressed = null;
+      k.pointer.down = false; const h = hitAt1(x, y); const was = k.pressed; k.pressed = null;
       if (h && h.enabled && h.id === was && h.onClick) { hooks.onClick(); h.onClick(); return true; }
     } else if (kind === 'move' && !k.pointer.down) { /* hover is derived at draw time */ }
     return false;

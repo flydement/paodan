@@ -1,6 +1,7 @@
 [
   {
     "id": "evt_b_note_dont_knock",
+    "illustration": "ill_doorstep_photo",
     "category": "note",
     "tone": "choice",
     "interactive": true,
@@ -125,6 +126,7 @@
   },
   {
     "id": "evt_b_note_quiet_doorstep",
+    "illustration": "ill_doorstep_photo",
     "category": "note",
     "tone": "choice",
     "interactive": true,
@@ -206,6 +208,7 @@
   },
   {
     "id": "evt_b_note_call_first",
+    "illustration": "ill_regular_chat",
     "category": "note",
     "tone": "choice",
     "interactive": true,
@@ -288,6 +291,7 @@
   },
   {
     "id": "evt_b_note_no_answer",
+    "illustration": "ill_doorstep_photo",
     "category": "note",
     "tone": "trouble",
     "interactive": true,
@@ -369,6 +373,7 @@
   },
   {
     "id": "evt_b_note_wrong_address",
+    "illustration": "ill_wrong_address",
     "category": "note",
     "tone": "trouble",
     "interactive": true,
@@ -433,6 +438,7 @@
   },
   {
     "id": "evt_b_note_big_dog",
+    "illustration": "ill_dog_steals",
     "category": "note",
     "tone": "comedy",
     "interactive": true,
@@ -557,6 +563,7 @@
   },
   {
     "id": "evt_b_note_birthday",
+    "illustration": "ill_tip_bonus",
     "category": "note",
     "tone": "comedy",
     "interactive": true,
@@ -621,6 +628,7 @@
   },
   {
     "id": "evt_b_reg_lin_1",
+    "illustration": "ill_front_desk",
     "category": "note",
     "tone": "comedy",
     "interactive": true,
@@ -691,6 +699,7 @@
   },
   {
     "id": "evt_b_reg_lin_2",
+    "illustration": "ill_front_desk",
     "category": "note",
     "tone": "choice",
     "interactive": true,
@@ -791,6 +800,7 @@
   },
   {
     "id": "evt_b_reg_mi_1",
+    "illustration": "ill_village_maze",
     "category": "note",
     "tone": "comedy",
     "interactive": true,
@@ -869,6 +879,7 @@
   },
   {
     "id": "evt_b_reg_mi_2",
+    "illustration": "ill_village_maze",
     "category": "note",
     "tone": "choice",
     "interactive": true,
@@ -969,6 +980,7 @@
   },
   {
     "id": "evt_b_reg_yu_1",
+    "illustration": "ill_campus_locker",
     "category": "note",
     "tone": "comedy",
     "interactive": true,
@@ -1043,6 +1055,7 @@
   },
   {
     "id": "evt_b_reg_yu_2",
+    "illustration": "ill_campus_locker",
     "category": "note",
     "tone": "choice",
     "interactive": true,
