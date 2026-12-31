@@ -160,6 +160,7 @@ for (const r of results) {
     C(false, 'day1_completion_rate>=0.6', m.day1CompletionRate >= 0.6, `${m.day1CompletionRate}`);
   } else C(true, 'day1_measured', false, 'day 1 never completed');
   C(true, 'event_within_first_10_min', m.eventWithinFirst10Min, `first event at ${m.firstEventAtEngineSec}s`);
+  C(false, 'first_event_within_180s(contract first-day rule)', m.firstEventAtEngineSec !== null && m.firstEventAtEngineSec <= 180, `${m.firstEventAtEngineSec}s`);
   C(true, 'avg_real_time_per_order<=4min', m.avgMinPerOrder !== null && m.avgMinPerOrder <= 4, `${m.avgMinPerOrder} min over ${m.ordersMeasured} orders`);
 }
 mkdirSync(QA_OUT, { recursive: true }); writeFileSync(OUT, JSON.stringify({ args: { mock: MOCK, speed: SPEED, seed: SEED, days: DAYS }, results, checks }, null, 1));
