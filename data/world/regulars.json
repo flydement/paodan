@@ -6,12 +6,12 @@
       "en": "Guard Zhang"
     },
     "desc": {
-      "zh": "嘴硬心软的保安，总说“登记，登记”。",
-      "en": "A gruff but kind security guard who always says \"sign in, please\"."
+      "zh": "嘴硬心软的小区保安，总说“登记，登记”。",
+      "en": "A gruff, soft-hearted estate guard who always says \"sign in, please.\""
     },
-    "building": "bld_laojie_01",
+    "building": "bld_cuihu_01",
     "favoriteDishes": [
-      "dish_double_skin_milk"
+      "dish_pork_congee"
     ],
     "tipBonus": 1,
     "ratingForgiveness": 0.5,
@@ -19,9 +19,786 @@
       {
         "id": "ch1",
         "minDay": 2,
-        "when": "deliver && random < 0.5",
-        "event": "evt_a_barefoot_open"
+        "when": "deliver && district=='cuihu' && building=='residence' && random < 0.4",
+        "event": "evt_a_guard_register"
+      },
+      {
+        "id": "ch2",
+        "minDay": 8,
+        "when": "deliver && district=='cuihu' && building=='residence' && random < 0.4",
+        "event": "evt_a_gate_confirm"
       }
+    ],
+    "bio": [
+      {
+        "stage": "intro",
+        "text": {
+          "zh": "老张在翠湖苑门口值了十一年班，嗓门大，记性好。第一次见你，他把登记本推过来：“名字，电话，哪栋楼。”",
+          "en": "Zhang has guarded the Green Lake gate for eleven years: loud voice, sharp memory. When he first meets you he slides over the book: \"Name, phone, which block?\""
+        }
+      },
+      {
+        "stage": "after_ch1",
+        "text": {
+          "zh": "几天后他不再让你登记，改成冲你点头。他说这叫“认得你了”，但本子还是要摆在桌上，给别人看。",
+          "en": "A few days on, he stops asking you to sign and just nods. \"That means I know you,\" he says, though the book stays on the desk for show."
+        }
+      },
+      {
+        "stage": "after_ch2",
+        "text": {
+          "zh": "你送完单，他往你手里塞了一瓶温水：“夏天别光顾着赶路。”他看起来很不在意，其实一直在看你的车筐。",
+          "en": "After a delivery he presses a bottle of warm water into your hand. \"Don't only watch the clock in summer.\" He acts casual, but he's been eyeing your basket."
+        }
+      },
+      {
+        "stage": "finale",
+        "text": {
+          "zh": "赛季末，老张把小区的快递代收点钥匙交给你一把：“以后晚了就放这儿，我替你收着。”本子上你的名字，他自己描了一遍。",
+          "en": "At the end of the season Zhang gives you a spare key to the parcel room. \"If you're late, leave it here, I'll keep it.\" He has traced your name in the book himself."
+        }
+      }
+    ],
+    "spawnOrder": "otpl_10",
+    "plannedCards": [
+      "evt_a_reg_zhang_1",
+      "evt_a_reg_zhang_2"
+    ]
+  },
+  {
+    "id": "reg_auntie_gui",
+    "name": {
+      "zh": "糖水铺老板娘桂姨",
+      "en": "Auntie Gui"
+    },
+    "desc": {
+      "zh": "桂香糖水铺的老板娘，会多送一勺糖水，也会多说两句。",
+      "en": "Owner of the sweet soup shop. Adds an extra spoonful and a few extra words."
+    },
+    "building": "bld_laojie_01",
+    "favoriteDishes": [
+      "dish_double_skin_milk",
+      "dish_mango_pomelo_sago"
+    ],
+    "tipBonus": 2,
+    "ratingForgiveness": 0.4,
+    "chapters": [
+      {
+        "id": "ch1",
+        "minDay": 2,
+        "when": "wait && district=='laojie' && random < 0.4",
+        "event": "evt_a_owner_remembers"
+      },
+      {
+        "id": "ch2",
+        "minDay": 7,
+        "when": "pickup && district=='laojie' && random < 0.4",
+        "event": "evt_a_stamp_card"
+      }
+    ],
+    "bio": [
+      {
+        "stage": "intro",
+        "text": {
+          "zh": "桂姨守着一口大锅，开了二十年糖水铺。她看到你的电动车，会先问：“吃了没？”再问单号。",
+          "en": "Auntie Gui has run her pot for twenty years. When she sees your bike she asks \"Have you eaten?\" first, and for the order number second."
+        }
+      },
+      {
+        "stage": "after_ch1",
+        "text": {
+          "zh": "第三次来取单，她已经把你的名字写在小黑板上，旁边画了一个笑脸。你问为什么，她说：“方便记。”",
+          "en": "By your third pickup your name is on the little blackboard with a smiley face. You ask why. \"Easier to remember,\" she says."
+        }
+      },
+      {
+        "stage": "after_ch2",
+        "text": {
+          "zh": "下雨那天她把伞塞给你，自己淋着去收门口的小板凳。她说糖水怕潮，人更怕冷。",
+          "en": "On a rainy day she hands you her umbrella and goes out to carry in the stools. \"Sweet soup hates damp. People hate the cold even more,\" she says."
+        }
+      },
+      {
+        "stage": "finale",
+        "text": {
+          "zh": "赛季快结束时，黑板上多了一行字：“骑手小哥，免费一碗。”她没说什么，只是把碗往你面前推了推。",
+          "en": "Near the end of the season there is a new line on the blackboard: \"Rider's bowl, on the house.\" She says nothing, and just nudges the bowl toward you."
+        }
+      }
+    ],
+    "spawnOrder": "otpl_01",
+    "plannedCards": [
+      "evt_a_reg_gui_1",
+      "evt_a_reg_gui_2"
+    ]
+  },
+  {
+    "id": "reg_coder_lin",
+    "name": {
+      "zh": "加班程序员小林",
+      "en": "Coder Lin"
+    },
+    "desc": {
+      "zh": "常在晚班点咖啡的程序员，备注总是“别敲门，在开会”。",
+      "en": "A programmer who orders coffee at dinner shift. His note is always \"don't knock, I'm in a meeting.\""
+    },
+    "building": "bld_jinrong_02",
+    "favoriteDishes": [
+      "dish_latte",
+      "dish_cold_brew"
+    ],
+    "tipBonus": 3,
+    "ratingForgiveness": 0.3,
+    "chapters": [
+      {
+        "id": "ch1",
+        "minDay": 3,
+        "when": "deliver && district=='jinrong' && building=='office' && random < 0.4",
+        "event": "evt_b_reg_lin_1"
+      },
+      {
+        "id": "ch2",
+        "minDay": 9,
+        "when": "deliver && district=='jinrong' && building=='office' && random < 0.4",
+        "event": "evt_b_reg_lin_2"
+      }
+    ],
+    "bio": [
+      {
+        "stage": "intro",
+        "text": {
+          "zh": "小林在 15 楼，外卖单上永远只写“放前台”。你第一次见他，他戴着耳机，对你比了个大拇指，没说话。",
+          "en": "Lin works on the 15th floor, and his orders always say \"leave at the desk\". The first time you meet he wears headphones and just gives you a thumbs-up."
+        }
+      },
+      {
+        "stage": "after_ch1",
+        "text": {
+          "zh": "他开始在备注里写“谢谢”。后来加了一个表情，再后来加了一句：“今天的 bug 比你送得慢。”",
+          "en": "His notes start to say \"thanks\". Later with a smiley, and later still: \"Today's bug is slower than your delivery.\""
+        }
+      },
+      {
+        "stage": "after_ch2",
+        "text": {
+          "zh": "有天晚上你送到时，他正在小声排练演讲。你站在门口听完，他红着脸问：“还行吗？”你比了个大拇指。",
+          "en": "One evening you arrive as he rehearses a talk under his breath. You listen at the door. He asks, blushing, \"Okay?\" You give a thumbs-up."
+        }
+      },
+      {
+        "stage": "finale",
+        "text": {
+          "zh": "赛季末他在备注写：“拿到 offer 了，请你喝咖啡。”咖啡是他自己下楼递给你的，还是冰的，因为你说你赶时间。",
+          "en": "At the season's end his note says \"Got the offer, coffee's on me.\" He walks it down himself. It's iced, since you said you were in a hurry."
+        }
+      }
+    ],
+    "spawnOrder": "otpl_05",
+    "plannedCards": [
+      "evt_b_reg_lin_1",
+      "evt_b_reg_lin_2"
+    ]
+  },
+  {
+    "id": "reg_mama_chen",
+    "name": {
+      "zh": "甜品妈妈陈姐",
+      "en": "Mama Chen"
+    },
+    "desc": {
+      "zh": "带娃也不忘点甜品的妈妈，总说“放门口，孩子睡了”。",
+      "en": "A mom who never forgets dessert, even with a toddler. Her note is \"leave it at the door, the baby's asleep.\""
+    },
+    "building": "bld_cuihu_03",
+    "favoriteDishes": [
+      "dish_cream_cake",
+      "dish_cheese_tart"
+    ],
+    "tipBonus": 3,
+    "ratingForgiveness": 0.4,
+    "chapters": [
+      {
+        "id": "ch1",
+        "minDay": 3,
+        "when": "deliver && district=='cuihu' && building=='residence' && random < 0.4",
+        "event": "evt_b_note_quiet_doorstep"
+      },
+      {
+        "id": "ch2",
+        "minDay": 9,
+        "when": "deliver && district=='cuihu' && building=='residence' && random < 0.4",
+        "event": "evt_b_note_birthday"
+      }
+    ],
+    "bio": [
+      {
+        "stage": "intro",
+        "text": {
+          "zh": "陈姐家在 6 楼，备注是“请轻点，孩子睡了”。你放轻脚步，把蛋糕放在门口，没敲门。",
+          "en": "Chen lives on the sixth floor. Her note says \"please be quiet, baby asleep.\" You tiptoe up, leave the cake by the door and don't knock."
+        }
+      },
+      {
+        "stage": "after_ch1",
+        "text": {
+          "zh": "第二次她在门口放了一张小纸条：“谢谢你轻轻的。”后面画了一只熊猫。",
+          "en": "The second time there is a little note at her door: \"Thanks for being quiet.\" A panda is drawn at the bottom."
+        }
+      },
+      {
+        "stage": "after_ch2",
+        "text": {
+          "zh": "她半夜出来取单，身上套着娃的小外套。她说今天是自己的生日，蛋糕是给自己买的，叮嘱你不要告诉别人。",
+          "en": "She comes out to get the order wearing her toddler's tiny jacket. Today is her birthday and the cake is for herself. \"Don't tell anyone,\" she says."
+        }
+      },
+      {
+        "stage": "finale",
+        "text": {
+          "zh": "赛季末门口多了一个小袋子，装着两块手工饼干，纸条上写着：“孩子做的，别嫌丑。”",
+          "en": "At the end of the season a small bag waits at the door with two homemade cookies and a note: \"Made by the little one. Don't mind how they look.\""
+        }
+      }
+    ],
+    "spawnOrder": "otpl_09",
+    "plannedCards": [
+      "evt_a_reg_chen_1",
+      "evt_a_reg_chen_2"
+    ]
+  },
+  {
+    "id": "reg_granny_he",
+    "name": {
+      "zh": "独居何婆婆",
+      "en": "Granny He"
+    },
+    "desc": {
+      "zh": "独居的老人，爱点粥，耳朵不太灵，要敲三下。",
+      "en": "An older woman living alone. Loves congee, hard of hearing. Knock three times."
+    },
+    "building": "bld_laojie_03",
+    "favoriteDishes": [
+      "dish_pork_congee",
+      "dish_fish_congee"
+    ],
+    "tipBonus": 2,
+    "ratingForgiveness": 0.6,
+    "chapters": [
+      {
+        "id": "ch1",
+        "minDay": 2,
+        "when": "deliver && district=='laojie' && building=='qilou' && random < 0.4",
+        "event": "evt_a_grandma_slow"
+      },
+      {
+        "id": "ch2",
+        "minDay": 6,
+        "when": "deliver && district=='laojie' && building=='qilou' && random < 0.4",
+        "event": "evt_a_elder_phone"
+      }
+    ],
+    "bio": [
+      {
+        "stage": "intro",
+        "text": {
+          "zh": "何婆婆住在聚贤阁四楼。她的备注永远是：“耳朵不好，敲三下，别着急。”你敲了三下，等了一分钟，门开了。",
+          "en": "Granny He lives on the fourth floor of Juxian Pavilion. Her note always says \"I'm hard of hearing, knock three times, no rush.\" You knock, wait a minute, and the door opens."
+        }
+      },
+      {
+        "stage": "after_ch1",
+        "text": {
+          "zh": "她留你在门口等她找零钱。零钱是用一块旧手帕包着的，一枚一枚数给你，数得很认真。",
+          "en": "She makes you wait while she finds change, wrapped in an old handkerchief. She counts the coins out slowly and carefully."
+        }
+      },
+      {
+        "stage": "after_ch2",
+        "text": {
+          "zh": "这次她问你的名字，并且记在一本小本子里。她说小孙子在外地，你们差不多一样高。",
+          "en": "This time she asks your name and writes it in a small notebook. Her grandson lives far away, she says, and you are about his height."
+        }
+      },
+      {
+        "stage": "finale",
+        "text": {
+          "zh": "赛季末她给了你一小罐自己做的萝卜干：“带着，路上吃。”罐子很沉，你推辞不掉，只好点头收下。",
+          "en": "At the end of the season she gives you a small jar of her pickled radish. \"Take it for the road.\" It is heavy and you can't refuse, so you nod and accept."
+        }
+      }
+    ],
+    "spawnOrder": "otpl_19",
+    "plannedCards": [
+      "evt_a_reg_he_1",
+      "evt_a_reg_he_2"
+    ]
+  },
+  {
+    "id": "reg_front_zhou",
+    "name": {
+      "zh": "前台小周",
+      "en": "Reception Zhou"
+    },
+    "desc": {
+      "zh": "写字楼前台，总想帮你省一趟电梯。",
+      "en": "Office receptionist, always trying to save you a trip in the lift."
+    },
+    "building": "bld_jinrong_01",
+    "favoriteDishes": [
+      "dish_bento_teriyaki",
+      "dish_pearl_milk_tea"
+    ],
+    "tipBonus": 2,
+    "ratingForgiveness": 0.5,
+    "chapters": [
+      {
+        "id": "ch1",
+        "minDay": 2,
+        "when": "deliver && district=='jinrong' && building=='office' && random < 0.4",
+        "event": "evt_a_reception_block"
+      },
+      {
+        "id": "ch2",
+        "minDay": 8,
+        "when": "deliver && district=='jinrong' && building=='office' && random < 0.4",
+        "event": "evt_a_tea_tower"
+      }
+    ],
+    "bio": [
+      {
+        "stage": "intro",
+        "text": {
+          "zh": "小周坐在临江中心 A 座的前台，桌上摆着一排小绿植，对谁都笑。她说“放这儿就行”，然后很认真地给你登记。",
+          "en": "Zhou sits at the Tower A front desk with a row of tiny plants, smiling at everyone. \"Leave it here,\" she says, then logs your name with real care."
+        }
+      },
+      {
+        "stage": "after_ch1",
+        "text": {
+          "zh": "她会提前告诉你哪部电梯人少，也会帮你按一下“上”。她说只是顺手，但她其实在看监控。",
+          "en": "She tells you which lift is emptier and presses the button for you. \"Just habit,\" she says, though she has been watching the cameras."
+        }
+      },
+      {
+        "stage": "after_ch2",
+        "text": {
+          "zh": "一次电梯坏了，她拿着对讲机帮你联系 22 楼的人下来取。你们俩在大厅里等了十分钟，聊了点没用的事，却很开心。",
+          "en": "Once the lift is out and she radios the 22nd floor to come down. You wait ten minutes in the lobby, chatting about nothing, and enjoy it."
+        }
+      },
+      {
+        "stage": "finale",
+        "text": {
+          "zh": "赛季末她给你一张手写的“访客通行证”：“以后你来，我不用登记了。”背面画了个小小的头盔。",
+          "en": "At the end of the season she gives you a handwritten \"visitor pass\". \"No need to sign in anymore.\" On the back is a tiny helmet drawing."
+        }
+      }
+    ],
+    "spawnOrder": "otpl_07",
+    "plannedCards": [
+      "evt_a_reg_zhou_1",
+      "evt_a_reg_zhou_2"
+    ]
+  },
+  {
+    "id": "reg_shop_wu",
+    "name": {
+      "zh": "小卖部老吴",
+      "en": "Old Wu"
+    },
+    "desc": {
+      "zh": "新村小卖部老板，什么都卖，什么都能指路。",
+      "en": "Runs a village corner shop. Sells everything and can point to anywhere."
+    },
+    "building": "bld_xincun_02",
+    "favoriteDishes": [
+      "dish_herbal_tea",
+      "dish_dry_fried_beef_noodle"
+    ],
+    "tipBonus": 2,
+    "ratingForgiveness": 0.6,
+    "chapters": [
+      {
+        "id": "ch1",
+        "minDay": 2,
+        "when": "deliver && district=='xincun' && building=='village' && random < 0.4",
+        "event": "evt_b_reg_wu_1"
+      },
+      {
+        "id": "ch2",
+        "minDay": 7,
+        "when": "deliver && district=='xincun' && building=='village' && random < 0.4",
+        "event": "evt_b_reg_wu_2"
+      }
+    ],
+    "bio": [
+      {
+        "stage": "intro",
+        "text": {
+          "zh": "老吴坐在小卖部门口，边摇扇子边看路。你一进巷口，他就喊：“找哪家？我带你！”",
+          "en": "Wu sits at the shop door, fanning himself and watching the lane. As soon as you enter he calls, \"Which door? I'll show you!\""
+        }
+      },
+      {
+        "stage": "after_ch1",
+        "text": {
+          "zh": "他把新村每一条巷子都画在一张旧纸上，用红笔圈出狗多的地方。你拍了张照，他很满意。",
+          "en": "He has drawn every alley of the village on an old sheet and circled the dog-heavy spots in red. You take a photo, and he looks pleased."
+        }
+      },
+      {
+        "stage": "after_ch2",
+        "text": {
+          "zh": "那天信号断了，他拿出一只老旧收音机，说要给你“放点歌”。歌里全是杂音，你们都笑了。",
+          "en": "That day the signal drops, and he pulls out an old radio to \"play you some songs\". It's mostly static. You both laugh."
+        }
+      },
+      {
+        "stage": "finale",
+        "text": {
+          "zh": "赛季末他把小卖部门口的一块木板刷成白色，写上了：“骑手之家（可歇脚）”。凳子是他刚擦过的。",
+          "en": "At the season's end he paints a plank by the shop door white and writes \"Riders' Rest (sit here)\". The stool has just been wiped."
+        }
+      }
+    ],
+    "spawnOrder": "otpl_13",
+    "plannedCards": [
+      "evt_b_reg_wu_1",
+      "evt_b_reg_wu_2"
+    ]
+  },
+  {
+    "id": "reg_worker_qiang",
+    "name": {
+      "zh": "猪脚饭阿强",
+      "en": "Aqiang"
+    },
+    "desc": {
+      "zh": "每天同一时间点同一份猪脚饭的工人。",
+      "en": "A worker who orders the same pork knuckle rice at the same time every day."
+    },
+    "building": "bld_xincun_03",
+    "favoriteDishes": [
+      "dish_pork_knuckle_rice"
+    ],
+    "tipBonus": 1,
+    "ratingForgiveness": 0.5,
+    "chapters": [
+      {
+        "id": "ch1",
+        "minDay": 2,
+        "when": "deliver && district=='xincun' && building=='village' && random < 0.4",
+        "event": "evt_a_cookie_gift"
+      },
+      {
+        "id": "ch2",
+        "minDay": 7,
+        "when": "wait && district=='xincun' && random < 0.4",
+        "event": "evt_a_custom_note"
+      }
+    ],
+    "bio": [
+      {
+        "stage": "intro",
+        "text": {
+          "zh": "阿强在附近工地上班，每天 12:10 下单：猪脚饭，不要辣，多加青菜。你第一次送，他已经在楼下等了。",
+          "en": "Aqiang works at a nearby site and orders at 12:10 sharp: pork knuckle rice, no spice, extra greens. The first time you deliver, he is already waiting downstairs."
+        }
+      },
+      {
+        "stage": "after_ch1",
+        "text": {
+          "zh": "有一天他没下单，你才发现自己也在等那一单。第二天他说：“昨天开会，忘了。”你们都笑了。",
+          "en": "One day he doesn't order, and you realize you were waiting for it. Next day he says, \"Meeting yesterday, forgot.\" You both laugh."
+        }
+      },
+      {
+        "stage": "after_ch2",
+        "text": {
+          "zh": "他开始在备注里写“今天有点累”或者“今天心情好”。你不知道该回什么，就多问了句要不要加汤。",
+          "en": "He starts adding \"a bit tired today\" or \"good mood today\" to his notes. You don't know what to reply, so you ask if he wants extra soup."
+        }
+      },
+      {
+        "stage": "finale",
+        "text": {
+          "zh": "赛季末他请了一天假，在备注里写：“这次想吃别的，推荐一个。”你推荐了隔壁的炒粉，他说：“你说好就好。”",
+          "en": "At the end of the season he takes a day off and writes, \"Want something different this time. Any suggestions?\" You pick the fried noodles next door. \"If you say so,\" he replies."
+        }
+      }
+    ],
+    "spawnOrder": "otpl_12",
+    "plannedCards": [
+      "evt_a_reg_qiang_1",
+      "evt_a_reg_qiang_2"
+    ]
+  },
+  {
+    "id": "reg_tenant_mi",
+    "name": {
+      "zh": "小米（新租客）",
+      "en": "Mi the New Tenant"
+    },
+    "desc": {
+      "zh": "刚搬来新村的租客，总把地址写错。",
+      "en": "New to the village and always writes the address wrong."
+    },
+    "building": "bld_xincun_04",
+    "favoriteDishes": [
+      "dish_egg_fried_rice",
+      "dish_mala_tang_small"
+    ],
+    "tipBonus": 2,
+    "ratingForgiveness": 0.5,
+    "chapters": [
+      {
+        "id": "ch1",
+        "minDay": 3,
+        "when": "deliver && district=='xincun' && building=='village' && random < 0.4",
+        "event": "evt_b_reg_mi_1"
+      },
+      {
+        "id": "ch2",
+        "minDay": 9,
+        "when": "deliver && district=='xincun' && building=='village' && random < 0.4",
+        "event": "evt_b_reg_mi_2"
+      }
+    ],
+    "bio": [
+      {
+        "stage": "intro",
+        "text": {
+          "zh": "小米刚搬来，地址写的是“新民楼 301”，其实是“新民楼 401”。你在三楼敲了一圈门，才在四楼听到“这里这里！”",
+          "en": "Mi has just moved in. The address says Xinmin House 301, but she is in 401. You knock all around the third floor before hearing \"Up here!\" from the fourth."
+        }
+      },
+      {
+        "stage": "after_ch1",
+        "text": {
+          "zh": "第二次她把地址写对了，备注是：“这次我提前下来接。”她站在巷口，举着手机像举着一面小旗子。",
+          "en": "The second time the address is right, and the note says \"I'll come down to meet you.\" She stands at the lane entrance, holding her phone like a tiny flag."
+        }
+      },
+      {
+        "stage": "after_ch2",
+        "text": {
+          "zh": "她给你看自己画的地图，上面把所有门牌都重新标了一遍。她说：“房东给的号码太乱，我自己编了一套。”",
+          "en": "She shows you a map where she has relabeled every door. \"The landlord's numbers were a mess, so I made my own system,\" she says."
+        }
+      },
+      {
+        "stage": "finale",
+        "text": {
+          "zh": "赛季末她找了份新工作，搬去了大点的房子。临走前，她留下了那张手画地图，说：“以后新来的骑手用得上。”",
+          "en": "At the end of the season she gets a new job and moves somewhere bigger. Before leaving she leaves her hand-drawn map. \"A new rider will need this,\" she says."
+        }
+      }
+    ],
+    "spawnOrder": "otpl_14",
+    "plannedCards": [
+      "evt_b_reg_mi_1",
+      "evt_b_reg_mi_2"
+    ]
+  },
+  {
+    "id": "reg_student_yu",
+    "name": {
+      "zh": "考研学生小雨",
+      "en": "Xiaoyu the Student"
+    },
+    "desc": {
+      "zh": "复习考研的学生，爱凑单，总在晚班点奶茶。",
+      "en": "A student studying for grad exams. Loves group orders and bubble tea at dinner shift."
+    },
+    "building": "bld_daxue_01",
+    "favoriteDishes": [
+      "dish_taro_milk_tea",
+      "dish_hand_lemon_tea"
+    ],
+    "tipBonus": 2,
+    "ratingForgiveness": 0.4,
+    "chapters": [
+      {
+        "id": "ch1",
+        "minDay": 2,
+        "when": "deliver && district=='daxue' && building=='campus' && random < 0.4",
+        "event": "evt_b_reg_yu_1"
+      },
+      {
+        "id": "ch2",
+        "minDay": 8,
+        "when": "deliver && district=='daxue' && building=='campus' && random < 0.4",
+        "event": "evt_b_reg_yu_2"
+      }
+    ],
+    "bio": [
+      {
+        "stage": "intro",
+        "text": {
+          "zh": "小雨在宿舍楼下接单，包里背着一大包书。她把三个舍友的单凑在一起，说：“我们拼单，省三块钱。”",
+          "en": "Xiaoyu meets you downstairs with a bag of books. She combines three roommates' orders. \"We split it, saves three yuan,\" she says."
+        }
+      },
+      {
+        "stage": "after_ch1",
+        "text": {
+          "zh": "她开始在备注里写“今天背了 40 页”。你不知道怎么回，只能说“辛苦了”。她笑得很开心。",
+          "en": "She starts adding \"memorized 40 pages today\" to her notes. You're not sure how to reply, and say \"well done.\" She is delighted."
+        }
+      },
+      {
+        "stage": "after_ch2",
+        "text": {
+          "zh": "考试前三天，她说奶茶要换成无糖的：“怕上厕所太多。”你们对着一杯无糖柠檬茶笑了半天。",
+          "en": "Three days before the exam she switches to unsweetened tea. \"Don't want too many bathroom trips,\" she says. You both laugh over a plain lemon tea."
+        }
+      },
+      {
+        "stage": "finale",
+        "text": {
+          "zh": "赛季末她把一本笔记塞给你：“复习完不用了，你说不定哪天用得上。”封面上写着“加油”。",
+          "en": "At the end of the season she presses a notebook into your hands. \"Done with it. You might need it someday.\" The cover says \"Keep going.\""
+        }
+      }
+    ],
+    "spawnOrder": "otpl_15",
+    "plannedCards": [
+      "evt_b_reg_yu_1",
+      "evt_b_reg_yu_2"
+    ]
+  },
+  {
+    "id": "reg_vendor_hao",
+    "name": {
+      "zh": "夜市摊主阿豪",
+      "en": "Aohao the Stall Owner"
+    },
+    "desc": {
+      "zh": "夜市里卖关东煮的摊主，嗓门很亮，认人很准。",
+      "en": "Sells oden at the night market. Bright voice, never forgets a face."
+    },
+    "building": "bld_daxue_02",
+    "favoriteDishes": [
+      "dish_oden_set",
+      "dish_oden_radish_tofu"
+    ],
+    "tipBonus": 2,
+    "ratingForgiveness": 0.5,
+    "chapters": [
+      {
+        "id": "ch1",
+        "minDay": 3,
+        "when": "deliver && district=='daxue' && building=='market' && random < 0.4",
+        "event": "evt_b_reg_hao_1"
+      },
+      {
+        "id": "ch2",
+        "minDay": 9,
+        "when": "deliver && district=='daxue' && building=='market' && random < 0.4",
+        "event": "evt_b_reg_hao_2"
+      }
+    ],
+    "bio": [
+      {
+        "stage": "intro",
+        "text": {
+          "zh": "阿豪的摊子在红灯笼后面，旁边是烤冷面。你每次进夜市，他都会喊一声：“骑手来啦，让一让！”",
+          "en": "Aohao's stall sits behind the red lantern, next to the grilled noodles. Each time you arrive he calls, \"Rider coming through, make way!\""
+        }
+      },
+      {
+        "stage": "after_ch1",
+        "text": {
+          "zh": "他会在你的单子上写“小心汤”，还用红笔画了个圈。有一次圈画得太大，把整个小票都圈住了。",
+          "en": "He writes \"careful, soup\" on your ticket and circles it in red. Once the circle gets so big it covers the whole slip."
+        }
+      },
+      {
+        "stage": "after_ch2",
+        "text": {
+          "zh": "有天下雨，他用自己的塑料布给你的车搭了个棚。你说不用，他说：“我这儿本来就不接受推辞。”",
+          "en": "One rainy night he rigs a plastic sheet over your bike. You say no need. \"Refusals aren't on my menu,\" he says."
+        }
+      },
+      {
+        "stage": "finale",
+        "text": {
+          "zh": "赛季末他送你一杯热的萝卜汤：“你是我们夜市的编外员工。”杯子上用笔写了你的名字。",
+          "en": "At the end of the season he hands you a hot radish soup. \"You're an honorary member of the night market.\" Your name is written on the cup."
+        }
+      }
+    ],
+    "spawnOrder": "otpl_20",
+    "plannedCards": [
+      "evt_b_reg_hao_1",
+      "evt_b_reg_hao_2"
+    ]
+  },
+  {
+    "id": "reg_teacher_wang",
+    "name": {
+      "zh": "退休王老师",
+      "en": "Teacher Wang"
+    },
+    "desc": {
+      "zh": "退休的语文老师，会在备注里写小诗。",
+      "en": "A retired language teacher who writes little poems in the order notes."
+    },
+    "building": "bld_cuihu_04",
+    "favoriteDishes": [
+      "dish_braised_pork_rice",
+      "dish_corn_carrot_soup"
+    ],
+    "tipBonus": 2,
+    "ratingForgiveness": 0.6,
+    "chapters": [
+      {
+        "id": "ch1",
+        "minDay": 2,
+        "when": "deliver && district=='cuihu' && building=='residence' && random < 0.4",
+        "event": "evt_b_reg_wang_1"
+      },
+      {
+        "id": "ch2",
+        "minDay": 8,
+        "when": "deliver && district=='cuihu' && building=='residence' && random < 0.4",
+        "event": "evt_b_reg_wang_2"
+      }
+    ],
+    "bio": [
+      {
+        "stage": "intro",
+        "text": {
+          "zh": "王老师住荷塘小筑 8 楼，电梯慢，他的备注是一首四句小诗：“电梯慢慢，莫急莫慌，饭在锅边，人在门旁。”",
+          "en": "Teacher Wang lives on the 8th floor of Lotus Pond Lodge. The lift is slow, and his note is a short poem: \"The lift is slow, no need to rush, the meal is warm, I'm at the door.\""
+        }
+      },
+      {
+        "stage": "after_ch1",
+        "text": {
+          "zh": "你回他一句“收到”。第二天备注是：“收到二字，四声皆平，甚好。”你看了半天，才明白是夸你。",
+          "en": "You reply \"got it\". Next day his note says, \"'Got it' has a gentle tone. Very good.\" It takes you a while to realize it's praise."
+        }
+      },
+      {
+        "stage": "after_ch2",
+        "text": {
+          "zh": "他给你读了一首自己写的诗，题目是《送餐人》。你听得不太懂，但他读得很认真，你也就认真听了。",
+          "en": "He reads you a poem he wrote called \"The Delivery Rider\". You don't quite follow it, but he reads with such care that you listen with care too."
+        }
+      },
+      {
+        "stage": "finale",
+        "text": {
+          "zh": "赛季末他把那首诗抄在一张红纸上给你：“贴在车箱里，路上念着玩。”你折了两折，放进了保温箱的角落。",
+          "en": "At the end of the season he copies the poem on red paper for you. \"Stick it in your box and read it on the road.\" You fold it twice and tuck it into a corner."
+        }
+      }
+    ],
+    "spawnOrder": "otpl_08",
+    "plannedCards": [
+      "evt_b_reg_wang_1",
+      "evt_b_reg_wang_2"
     ]
   }
 ]

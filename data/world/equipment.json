@@ -1,5 +1,26 @@
 [
   {
+    "id": "eq_ebike_rental",
+    "slot": "vehicle",
+    "tier": 1,
+    "name": {
+      "zh": "租用电动车",
+      "en": "Rented E-bike"
+    },
+    "desc": {
+      "zh": "租来的电动车，能跑，能充，不挑路。",
+      "en": "A rented e-bike. It runs, it charges, it's not picky."
+    },
+    "priceCents": 0,
+    "requires": null,
+    "stats": {
+      "speedMul": 1,
+      "batteryDrainMul": 1
+    },
+    "unlockDay": 1,
+    "starter": true
+  },
+  {
     "id": "eq_ebike_swap",
     "slot": "vehicle",
     "tier": 2,
@@ -8,14 +29,267 @@
       "en": "Swappable-Battery E-bike"
     },
     "desc": {
-      "zh": "续航更长，换电更快。",
-      "en": "Longer range and faster battery swaps."
+      "zh": "续航更长，换电更省事。",
+      "en": "Longer range and quicker battery swaps."
     },
-    "requires": null,
+    "priceCents": 28000,
+    "requires": "eq_ebike_rental",
     "stats": {
       "speedMul": 1.1,
       "batteryDrainMul": 0.85
     },
-    "priceCents": 30000
+    "unlockDay": 2,
+    "starter": false
+  },
+  {
+    "id": "eq_ebike_gb",
+    "slot": "vehicle",
+    "tier": 3,
+    "name": {
+      "zh": "新国标电动车",
+      "en": "Standard-Compliant E-bike"
+    },
+    "desc": {
+      "zh": "合规，稳当，更省电。",
+      "en": "Compliant, steady and more efficient."
+    },
+    "priceCents": 33000,
+    "requires": "eq_ebike_swap",
+    "stats": {
+      "speedMul": 1.15,
+      "batteryDrainMul": 0.7,
+      "safetyBonus": 3
+    },
+    "unlockDay": 5,
+    "starter": false
+  },
+  {
+    "id": "eq_ebike_pro",
+    "slot": "vehicle",
+    "tier": 4,
+    "name": {
+      "zh": "顶配电动车",
+      "en": "Premium E-bike"
+    },
+    "desc": {
+      "zh": "大电池，抓地力好，雨天也敢骑。",
+      "en": "Big battery and good grip. Brave enough for rainy days."
+    },
+    "priceCents": 50000,
+    "requires": "eq_ebike_gb",
+    "stats": {
+      "speedMul": 1.25,
+      "batteryDrainMul": 0.6,
+      "rainSlipMul": 0.8
+    },
+    "unlockDay": 8,
+    "starter": false
+  },
+  {
+    "id": "eq_box_basic",
+    "slot": "box",
+    "tier": 1,
+    "name": {
+      "zh": "普通保温箱",
+      "en": "Basic Delivery Box"
+    },
+    "desc": {
+      "zh": "二手的箱子，能装三单，保温一般。",
+      "en": "A second-hand box. Holds three orders, keeps heat so-so."
+    },
+    "priceCents": 0,
+    "requires": null,
+    "stats": {
+      "heatKeep": 1,
+      "capacity": 3
+    },
+    "unlockDay": 1,
+    "starter": true
+  },
+  {
+    "id": "eq_box_insulated",
+    "slot": "box",
+    "tier": 2,
+    "name": {
+      "zh": "保温箱",
+      "en": "Insulated Box"
+    },
+    "desc": {
+      "zh": "加厚内胆，送到时更烫。",
+      "en": "Thicker lining. Meals arrive warmer."
+    },
+    "priceCents": 6000,
+    "requires": "eq_box_basic",
+    "stats": {
+      "heatKeep": 1.3,
+      "capacity": 3,
+      "tipChance": 0.02
+    },
+    "unlockDay": 3,
+    "starter": false
+  },
+  {
+    "id": "eq_box_large",
+    "slot": "box",
+    "tier": 3,
+    "name": {
+      "zh": "大容量箱",
+      "en": "Large Box"
+    },
+    "desc": {
+      "zh": "多装一单，顺路更划算。",
+      "en": "Room for a fourth order. Better for stacking runs."
+    },
+    "priceCents": 12000,
+    "requires": "eq_box_insulated",
+    "stats": {
+      "heatKeep": 1.4,
+      "capacity": 4
+    },
+    "unlockDay": 7,
+    "starter": false
+  },
+  {
+    "id": "eq_helmet",
+    "slot": "protect",
+    "tier": 1,
+    "name": {
+      "zh": "头盔",
+      "en": "Helmet"
+    },
+    "desc": {
+      "zh": "戴上更安心，也更守规矩。",
+      "en": "Feels safer, and keeps you in line with the rules."
+    },
+    "priceCents": 4000,
+    "requires": null,
+    "stats": {
+      "safetyBonus": 5
+    },
+    "unlockDay": 1,
+    "starter": false
+  },
+  {
+    "id": "eq_raincoat",
+    "slot": "protect",
+    "tier": 1,
+    "name": {
+      "zh": "雨衣",
+      "en": "Raincoat"
+    },
+    "desc": {
+      "zh": "下雨天少湿身，少打滑。",
+      "en": "Fewer soaked sleeves and slips on rainy days."
+    },
+    "priceCents": 3500,
+    "requires": null,
+    "stats": {
+      "rainSlipMul": 0.8
+    },
+    "unlockDay": 2,
+    "starter": false
+  },
+  {
+    "id": "eq_rainboots",
+    "slot": "protect",
+    "tier": 2,
+    "name": {
+      "zh": "雨鞋",
+      "en": "Rain Boots"
+    },
+    "desc": {
+      "zh": "脚是干的，心情也是。",
+      "en": "Dry feet, better mood."
+    },
+    "priceCents": 4500,
+    "requires": null,
+    "stats": {
+      "rainSlipMul": 0.85,
+      "staminaDrainMul": 0.95
+    },
+    "unlockDay": 3,
+    "starter": false
+  },
+  {
+    "id": "eq_kneepads",
+    "slot": "protect",
+    "tier": 2,
+    "name": {
+      "zh": "护膝",
+      "en": "Knee Pads"
+    },
+    "desc": {
+      "zh": "爬楼梯多的时候，膝盖会说谢谢。",
+      "en": "Your knees will thank you after the stairs."
+    },
+    "priceCents": 5000,
+    "requires": null,
+    "stats": {
+      "safetyBonus": 3,
+      "staminaDrainMul": 0.9
+    },
+    "unlockDay": 4,
+    "starter": false
+  },
+  {
+    "id": "eq_powerbank",
+    "slot": "other",
+    "tier": 1,
+    "name": {
+      "zh": "充电宝",
+      "en": "Power Bank"
+    },
+    "desc": {
+      "zh": "手机不再半路没电，导航不掉线。",
+      "en": "Your phone stays alive and so does your map."
+    },
+    "priceCents": 5000,
+    "requires": null,
+    "stats": {
+      "batteryMax": 10
+    },
+    "unlockDay": 2,
+    "starter": false
+  },
+  {
+    "id": "eq_earbuds",
+    "slot": "other",
+    "tier": 2,
+    "name": {
+      "zh": "蓝牙耳机",
+      "en": "Bluetooth Earbuds"
+    },
+    "desc": {
+      "zh": "一边骑一边接电话，语气更和气。",
+      "en": "Take calls on the go and sound friendlier."
+    },
+    "priceCents": 6000,
+    "requires": null,
+    "stats": {
+      "tipChance": 0.03,
+      "signalBonus": 1
+    },
+    "unlockDay": 4,
+    "starter": false
+  },
+  {
+    "id": "eq_navmount",
+    "slot": "other",
+    "tier": 1,
+    "name": {
+      "zh": "导航支架",
+      "en": "Navigation Mount"
+    },
+    "desc": {
+      "zh": "手机固定好，路更好找。",
+      "en": "Phone locked in place. Easier to find your way."
+    },
+    "priceCents": 3000,
+    "requires": null,
+    "stats": {
+      "navHint": 1
+    },
+    "unlockDay": 1,
+    "starter": false
   }
 ]

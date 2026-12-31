@@ -1,11 +1,171 @@
 [
   {
     "id": "laojie",
-    "name": { "zh": "骑楼老街", "en": "Arcade Old Street" },
-    "desc": { "zh": "巷窄、单行、无电梯老楼，爬楼梯是日常。", "en": "Narrow one-way lanes and walk-up buildings. Stairs are the daily workout." },
-    "vehicles": { "ebike": true, "bike": true },
+    "name": {
+      "zh": "骑楼老街",
+      "en": "Arcade Old Street"
+    },
+    "desc": {
+      "zh": "巷窄、单行、无电梯老楼，爬楼梯是日常。",
+      "en": "Narrow one-way lanes and walk-up buildings. Stairs are the daily workout."
+    },
+    "vehicles": {
+      "ebike": true,
+      "bike": true
+    },
     "streets": [
-      { "id": "st_laojie_01", "name": { "zh": "糖水巷", "en": "Sweet Soup Lane" } }
+      {
+        "id": "st_laojie_01",
+        "name": {
+          "zh": "糖水巷",
+          "en": "Sweet Soup Lane"
+        }
+      },
+      {
+        "id": "st_laojie_02",
+        "name": {
+          "zh": "荔枝街",
+          "en": "Lychee Street"
+        }
+      },
+      {
+        "id": "st_laojie_03",
+        "name": {
+          "zh": "打铜巷",
+          "en": "Coppersmith Alley"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jinrong",
+    "name": {
+      "zh": "金融街",
+      "en": "Financial Row"
+    },
+    "desc": {
+      "zh": "写字楼林立，午高峰电梯排长队，前台要登记。",
+      "en": "Office towers, long lunchtime elevator queues and sign-in desks."
+    },
+    "vehicles": {
+      "ebike": true,
+      "bike": true
+    },
+    "streets": [
+      {
+        "id": "st_jinrong_01",
+        "name": {
+          "zh": "恒信路",
+          "en": "Hengxin Road"
+        }
+      },
+      {
+        "id": "st_jinrong_02",
+        "name": {
+          "zh": "云桥路",
+          "en": "Cloudbridge Road"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cuihu",
+    "name": {
+      "zh": "翠湖苑",
+      "en": "Green Lake Gardens"
+    },
+    "desc": {
+      "zh": "住宅小区，门禁、登记、楼栋多，电梯要刷卡。",
+      "en": "Gated housing estates. Access cards, sign-ins, many blocks."
+    },
+    "vehicles": {
+      "ebike": true,
+      "bike": true
+    },
+    "streets": [
+      {
+        "id": "st_cuihu_01",
+        "name": {
+          "zh": "翠湖东路",
+          "en": "Green Lake East Road"
+        }
+      },
+      {
+        "id": "st_cuihu_02",
+        "name": {
+          "zh": "听荷路",
+          "en": "Listening Lotus Road"
+        }
+      },
+      {
+        "id": "st_cuihu_03",
+        "name": {
+          "zh": "柳岸道",
+          "en": "Willow Bank Lane"
+        }
+      }
+    ]
+  },
+  {
+    "id": "xincun",
+    "name": {
+      "zh": "新村",
+      "en": "New Village"
+    },
+    "desc": {
+      "zh": "握手楼、窄巷，门牌重号，信号时好时坏，狗很热情。",
+      "en": "Handshake buildings and tight alleys. Repeated door numbers, patchy signal, friendly dogs."
+    },
+    "vehicles": {
+      "ebike": false,
+      "bike": true
+    },
+    "streets": [
+      {
+        "id": "st_xincun_01",
+        "name": {
+          "zh": "一巷",
+          "en": "First Alley"
+        }
+      },
+      {
+        "id": "st_xincun_02",
+        "name": {
+          "zh": "三巷",
+          "en": "Third Alley"
+        }
+      }
+    ]
+  },
+  {
+    "id": "daxue",
+    "name": {
+      "zh": "望江大学城",
+      "en": "Riverview University Town"
+    },
+    "desc": {
+      "zh": "只能步行，宿舍楼下不让进，下课前后订单扎堆。",
+      "en": "Walking only. Dorms keep you at the door, and orders pile up when classes end."
+    },
+    "vehicles": {
+      "ebike": false,
+      "bike": true
+    },
+    "streets": [
+      {
+        "id": "st_daxue_01",
+        "name": {
+          "zh": "学府路",
+          "en": "Scholar Road"
+        }
+      },
+      {
+        "id": "st_daxue_02",
+        "name": {
+          "zh": "夜市街",
+          "en": "Night Market Street"
+        }
+      }
     ]
   }
 ]

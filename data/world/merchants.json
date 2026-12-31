@@ -5,13 +5,898 @@
     "building": "bld_laojie_01",
     "name": {
       "zh": "桂香糖水铺",
-      "en": "Guixiang Dessert Shop"
+      "en": "Guixiang Sweet Soup Shop"
     },
     "cuisine": "dessert",
     "dishes": [
       "dish_mango_pomelo_sago",
       "dish_double_skin_milk"
     ],
-    "busy": 0.4
+    "busy": 0.4,
+    "persona": {
+      "prepMul": 1.2,
+      "rushChance": 0.05,
+      "temper": "slowhand"
+    },
+    "face": {
+      "skin": 1,
+      "hair": "bun",
+      "gear": "apron",
+      "mood": "cheery"
+    },
+    "boss": {
+      "zh": "老板娘守着炖锅，宁可慢也不糊",
+      "en": "The owner tends her pot and would rather be slow than scorch it"
+    }
+  },
+  {
+    "id": "mch_laojie_02",
+    "district": "laojie",
+    "building": "bld_laojie_02",
+    "name": {
+      "zh": "阿财肠粉",
+      "en": "Acai Rice Rolls"
+    },
+    "cuisine": "changfen",
+    "dishes": [
+      "dish_rice_roll_shrimp",
+      "dish_rice_roll_beef"
+    ],
+    "busy": 0.6,
+    "persona": {
+      "prepMul": 0.9,
+      "rushChance": 0.12,
+      "temper": "speedy"
+    },
+    "face": {
+      "skin": 2,
+      "hair": "short",
+      "gear": "towel",
+      "mood": "chatty"
+    },
+    "boss": {
+      "zh": "阿财手快嘴也快，边蒸边聊",
+      "en": "Acai is quick with both hands and mouth, chatting as he steams"
+    }
+  },
+  {
+    "id": "mch_laojie_03",
+    "district": "laojie",
+    "building": "bld_laojie_03",
+    "name": {
+      "zh": "老陈烧腊",
+      "en": "Old Chen's Roast Meats"
+    },
+    "cuisine": "roast",
+    "dishes": [
+      "dish_roast_goose_rice",
+      "dish_char_siu_rice"
+    ],
+    "busy": 0.7,
+    "persona": {
+      "prepMul": 1,
+      "rushChance": 0.2,
+      "temper": "fussy"
+    },
+    "face": {
+      "skin": 2,
+      "hair": "bald",
+      "gear": "apron",
+      "mood": "stern"
+    },
+    "boss": {
+      "zh": "老陈只在斩好的那一刻才肯交单",
+      "en": "Old Chen only hands over an order once the chopping looks right"
+    }
+  },
+  {
+    "id": "mch_laojie_04",
+    "district": "laojie",
+    "building": "bld_laojie_04",
+    "name": {
+      "zh": "炖盅记",
+      "en": "Stewpot House"
+    },
+    "cuisine": "soup",
+    "dishes": [
+      "dish_old_fire_soup",
+      "dish_steamed_egg_pork"
+    ],
+    "busy": 0.3,
+    "persona": {
+      "prepMul": 1.4,
+      "rushChance": 0.04,
+      "temper": "slowhand"
+    },
+    "face": {
+      "skin": 1,
+      "hair": "short",
+      "gear": "apron",
+      "mood": "sleepy"
+    },
+    "boss": {
+      "zh": "老火汤讲究火候，催也没用，但会笑着说「就好」",
+      "en": "Slow-simmered soup takes its time. He smiles and says \"almost ready\""
+    }
+  },
+  {
+    "id": "mch_laojie_05",
+    "district": "laojie",
+    "building": "bld_laojie_02",
+    "name": {
+      "zh": "早街粥铺",
+      "en": "Morning Lane Congee"
+    },
+    "cuisine": "congee",
+    "dishes": [
+      "dish_pork_congee",
+      "dish_fish_congee"
+    ],
+    "busy": 0.5,
+    "persona": {
+      "prepMul": 1,
+      "rushChance": 0.1,
+      "temper": "easygoing"
+    },
+    "face": {
+      "skin": 0,
+      "hair": "long",
+      "gear": "apron",
+      "mood": "cheery"
+    },
+    "boss": {
+      "zh": "粥铺从早熬到晚，热气腾腾，人也随和",
+      "en": "The congee pot simmers all day, and the owner is just as easygoing"
+    }
+  },
+  {
+    "id": "mch_laojie_06",
+    "district": "laojie",
+    "building": "bld_laojie_03",
+    "name": {
+      "zh": "叮叮牛杂档",
+      "en": "Dingding Offal Stall"
+    },
+    "cuisine": "snack",
+    "dishes": [
+      "dish_beef_offal",
+      "dish_beef_brisket_radish"
+    ],
+    "busy": 0.5,
+    "persona": {
+      "prepMul": 0.8,
+      "rushChance": 0.1,
+      "temper": "chatty"
+    },
+    "face": {
+      "skin": 3,
+      "hair": "cap",
+      "gear": "towel",
+      "mood": "chatty"
+    },
+    "boss": {
+      "zh": "叮叮一边递单一边讲上一位客人的故事",
+      "en": "Dingding tells you the last customer's story while handing over the bag"
+    }
+  },
+  {
+    "id": "mch_jinrong_01",
+    "district": "jinrong",
+    "building": "bld_jinrong_01",
+    "name": {
+      "zh": "半糖咖啡",
+      "en": "Half-Sweet Coffee"
+    },
+    "cuisine": "coffee",
+    "dishes": [
+      "dish_latte",
+      "dish_cold_brew"
+    ],
+    "busy": 0.9,
+    "persona": {
+      "prepMul": 0.7,
+      "rushChance": 0.2,
+      "temper": "speedy"
+    },
+    "face": {
+      "skin": 1,
+      "hair": "short",
+      "gear": "glasses",
+      "mood": "cheery"
+    },
+    "boss": {
+      "zh": "咖啡师手极快，午高峰杯子一排排",
+      "en": "The barista is fast, and cups line up in rows at lunch rush"
+    }
+  },
+  {
+    "id": "mch_jinrong_02",
+    "district": "jinrong",
+    "building": "bld_jinrong_02",
+    "name": {
+      "zh": "绿叶轻食",
+      "en": "Green Leaf Salads"
+    },
+    "cuisine": "light",
+    "dishes": [
+      "dish_chicken_salad",
+      "dish_tuna_wrap"
+    ],
+    "busy": 0.6,
+    "persona": {
+      "prepMul": 0.9,
+      "rushChance": 0.08,
+      "temper": "easygoing"
+    },
+    "face": {
+      "skin": 0,
+      "hair": "long",
+      "gear": "mask",
+      "mood": "cheery"
+    },
+    "boss": {
+      "zh": "什么都按克称，慢但是准",
+      "en": "Everything is weighed to the gram, which is slow but exact"
+    }
+  },
+  {
+    "id": "mch_jinrong_03",
+    "district": "jinrong",
+    "building": "bld_jinrong_03",
+    "name": {
+      "zh": "日日便当",
+      "en": "Daily Bento"
+    },
+    "cuisine": "bento",
+    "dishes": [
+      "dish_bento_teriyaki",
+      "dish_bento_pork_cutlet"
+    ],
+    "busy": 0.8,
+    "persona": {
+      "prepMul": 0.9,
+      "rushChance": 0.18,
+      "temper": "speedy"
+    },
+    "face": {
+      "skin": 2,
+      "hair": "cap",
+      "gear": "apron",
+      "mood": "stern"
+    },
+    "boss": {
+      "zh": "便当提前备好，但午高峰一来就不够用",
+      "en": "Bento boxes are prepped in advance, then run out when the rush hits"
+    }
+  },
+  {
+    "id": "mch_jinrong_04",
+    "district": "jinrong",
+    "building": "bld_jinrong_04",
+    "name": {
+      "zh": "茶小满",
+      "en": "Tea Xiaoman"
+    },
+    "cuisine": "milktea",
+    "dishes": [
+      "dish_pearl_milk_tea",
+      "dish_fruit_tea"
+    ],
+    "busy": 0.9,
+    "persona": {
+      "prepMul": 1,
+      "rushChance": 0.25,
+      "temper": "fussy"
+    },
+    "face": {
+      "skin": 1,
+      "hair": "short",
+      "gear": "glasses",
+      "mood": "sleepy"
+    },
+    "boss": {
+      "zh": "连锁店，叫号系统一满就整排杯子堆成山",
+      "en": "A chain shop. When the ticket screen fills up, cups pile into a mountain"
+    }
+  },
+  {
+    "id": "mch_jinrong_05",
+    "district": "jinrong",
+    "building": "bld_jinrong_05",
+    "name": {
+      "zh": "早安三明治",
+      "en": "Good Morning Sandwiches"
+    },
+    "cuisine": "sandwich",
+    "dishes": [
+      "dish_club_sandwich",
+      "dish_egg_toast"
+    ],
+    "busy": 0.5,
+    "persona": {
+      "prepMul": 0.8,
+      "rushChance": 0.06,
+      "temper": "chatty"
+    },
+    "face": {
+      "skin": 2,
+      "hair": "curly",
+      "gear": "towel",
+      "mood": "cheery"
+    },
+    "boss": {
+      "zh": "老板一边做三明治一边问「今天顺不顺」",
+      "en": "The owner asks \"how's the day going?\" while building sandwiches"
+    }
+  },
+  {
+    "id": "mch_jinrong_06",
+    "district": "jinrong",
+    "building": "bld_jinrong_05",
+    "name": {
+      "zh": "老刘盖浇饭",
+      "en": "Old Liu's Rice Bowls"
+    },
+    "cuisine": "rice",
+    "dishes": [
+      "dish_mapo_rice",
+      "dish_tomato_egg_rice"
+    ],
+    "busy": 0.7,
+    "persona": {
+      "prepMul": 1.1,
+      "rushChance": 0.12,
+      "temper": "slowhand"
+    },
+    "face": {
+      "skin": 3,
+      "hair": "bald",
+      "gear": "apron",
+      "mood": "grumpy"
+    },
+    "boss": {
+      "zh": "老刘脾气直，菜没好就是没好，但出锅一定烫",
+      "en": "Old Liu is blunt: if it's not ready, it's not ready. It will be piping hot though"
+    }
+  },
+  {
+    "id": "mch_cuihu_01",
+    "district": "cuihu",
+    "building": "bld_cuihu_01",
+    "name": {
+      "zh": "小满家常菜",
+      "en": "Xiaoman Home Kitchen"
+    },
+    "cuisine": "homecook",
+    "dishes": [
+      "dish_braised_pork_rice",
+      "dish_veggie_set"
+    ],
+    "busy": 0.6,
+    "persona": {
+      "prepMul": 1.1,
+      "rushChance": 0.08,
+      "temper": "easygoing"
+    },
+    "face": {
+      "skin": 1,
+      "hair": "bun",
+      "gear": "apron",
+      "mood": "cheery"
+    },
+    "boss": {
+      "zh": "家常味，量足，老板会多塞一包纸巾",
+      "en": "Home-style and generous. The owner always slips in an extra pack of napkins"
+    }
+  },
+  {
+    "id": "mch_cuihu_02",
+    "district": "cuihu",
+    "building": "bld_cuihu_02",
+    "name": {
+      "zh": "鲜果时蔬铺",
+      "en": "Fresh Fruit and Veg"
+    },
+    "cuisine": "fresh",
+    "dishes": [
+      "dish_fruit_box",
+      "dish_veg_bundle"
+    ],
+    "busy": 0.4,
+    "persona": {
+      "prepMul": 0.7,
+      "rushChance": 0.04,
+      "temper": "easygoing"
+    },
+    "face": {
+      "skin": 2,
+      "hair": "cap",
+      "gear": "towel",
+      "mood": "sleepy"
+    },
+    "boss": {
+      "zh": "称重装袋就走，从不拖拉",
+      "en": "Weigh, bag, done. Never any delay"
+    }
+  },
+  {
+    "id": "mch_cuihu_03",
+    "district": "cuihu",
+    "building": "bld_cuihu_03",
+    "name": {
+      "zh": "糖心蛋糕房",
+      "en": "Sugar-Heart Cakes"
+    },
+    "cuisine": "cake",
+    "dishes": [
+      "dish_cream_cake",
+      "dish_cheese_tart"
+    ],
+    "busy": 0.5,
+    "persona": {
+      "prepMul": 1.3,
+      "rushChance": 0.06,
+      "temper": "fussy"
+    },
+    "face": {
+      "skin": 1,
+      "hair": "long",
+      "gear": "apron",
+      "mood": "stern"
+    },
+    "boss": {
+      "zh": "裱花一笔都不能歪，歪了就重来",
+      "en": "Every piped swirl must be perfect, or she starts again"
+    }
+  },
+  {
+    "id": "mch_cuihu_04",
+    "district": "cuihu",
+    "building": "bld_cuihu_04",
+    "name": {
+      "zh": "阿婆煲汤",
+      "en": "Granny's Soup Pot"
+    },
+    "cuisine": "soup",
+    "dishes": [
+      "dish_lotus_rib_soup",
+      "dish_corn_carrot_soup"
+    ],
+    "busy": 0.5,
+    "persona": {
+      "prepMul": 1.3,
+      "rushChance": 0.05,
+      "temper": "slowhand"
+    },
+    "face": {
+      "skin": 0,
+      "hair": "bun",
+      "gear": "apron",
+      "mood": "cheery"
+    },
+    "boss": {
+      "zh": "阿婆不赶时间，汤满得要用两只手端",
+      "en": "Granny never rushes. Her soup is filled so full you need two hands"
+    }
+  },
+  {
+    "id": "mch_cuihu_05",
+    "district": "cuihu",
+    "building": "bld_cuihu_05",
+    "name": {
+      "zh": "邻里水饺",
+      "en": "Neighbor Dumplings"
+    },
+    "cuisine": "dumpling",
+    "dishes": [
+      "dish_pork_cabbage_dumplings",
+      "dish_chive_egg_dumplings"
+    ],
+    "busy": 0.7,
+    "persona": {
+      "prepMul": 1,
+      "rushChance": 0.14,
+      "temper": "chatty"
+    },
+    "face": {
+      "skin": 2,
+      "hair": "short",
+      "gear": "apron",
+      "mood": "chatty"
+    },
+    "boss": {
+      "zh": "现包现煮，包得快，聊得更快",
+      "en": "Folded to order, cooked to order. He folds fast and talks faster"
+    }
+  },
+  {
+    "id": "mch_cuihu_06",
+    "district": "cuihu",
+    "building": "bld_cuihu_01",
+    "name": {
+      "zh": "邻里面包坊",
+      "en": "Corner Bakery"
+    },
+    "cuisine": "bakery",
+    "dishes": [
+      "dish_milk_toast",
+      "dish_pineapple_bun"
+    ],
+    "busy": 0.6,
+    "persona": {
+      "prepMul": 0.8,
+      "rushChance": 0.1,
+      "temper": "speedy"
+    },
+    "face": {
+      "skin": 1,
+      "hair": "curly",
+      "gear": "apron",
+      "mood": "cheery"
+    },
+    "boss": {
+      "zh": "面包新鲜出炉，老板总说「还烫，等一下」",
+      "en": "Bread fresh from the oven. The owner always says \"still hot, wait a sec\""
+    }
+  },
+  {
+    "id": "mch_xincun_01",
+    "district": "xincun",
+    "building": "bld_xincun_01",
+    "name": {
+      "zh": "阿强猪脚饭",
+      "en": "Aqiang's Pork Knuckle Rice"
+    },
+    "cuisine": "porkrice",
+    "dishes": [
+      "dish_pork_knuckle_rice",
+      "dish_pork_knuckle_double"
+    ],
+    "busy": 0.8,
+    "persona": {
+      "prepMul": 0.8,
+      "rushChance": 0.15,
+      "temper": "speedy"
+    },
+    "face": {
+      "skin": 3,
+      "hair": "short",
+      "gear": "towel",
+      "mood": "cheery"
+    },
+    "boss": {
+      "zh": "阿强大锅卤好，一勺下去就装盒",
+      "en": "Aqiang's big pot is braised ahead, so it's scoop and box"
+    }
+  },
+  {
+    "id": "mch_xincun_02",
+    "district": "xincun",
+    "building": "bld_xincun_02",
+    "name": {
+      "zh": "老街坊炒粉",
+      "en": "Neighbors' Fried Noodles"
+    },
+    "cuisine": "friednoodle",
+    "dishes": [
+      "dish_dry_fried_beef_noodle",
+      "dish_singapore_vermicelli"
+    ],
+    "busy": 0.6,
+    "persona": {
+      "prepMul": 1.1,
+      "rushChance": 0.1,
+      "temper": "chatty"
+    },
+    "face": {
+      "skin": 2,
+      "hair": "bald",
+      "gear": "apron",
+      "mood": "chatty"
+    },
+    "boss": {
+      "zh": "炒粉要大火，老板边炒边跟街坊打招呼",
+      "en": "Fried noodles need a fierce flame. He greets every neighbor while tossing the wok"
+    }
+  },
+  {
+    "id": "mch_xincun_03",
+    "district": "xincun",
+    "building": "bld_xincun_03",
+    "name": {
+      "zh": "红姐麻辣烫",
+      "en": "Sister Hong's Mala Tang"
+    },
+    "cuisine": "malatang",
+    "dishes": [
+      "dish_mala_tang_small",
+      "dish_mala_tang_large"
+    ],
+    "busy": 0.8,
+    "persona": {
+      "prepMul": 1,
+      "rushChance": 0.22,
+      "temper": "fussy"
+    },
+    "face": {
+      "skin": 1,
+      "hair": "long",
+      "gear": "apron",
+      "mood": "stern"
+    },
+    "boss": {
+      "zh": "红姐按人头配料，选错了她会提醒你",
+      "en": "Sister Hong portions by head. If you pick wrong, she'll gently say so"
+    }
+  },
+  {
+    "id": "mch_xincun_04",
+    "district": "xincun",
+    "building": "bld_xincun_04",
+    "name": {
+      "zh": "巷口小炒",
+      "en": "Alley Wok"
+    },
+    "cuisine": "stirfry",
+    "dishes": [
+      "dish_egg_fried_rice",
+      "dish_stir_fry_pork_rice"
+    ],
+    "busy": 0.5,
+    "persona": {
+      "prepMul": 1,
+      "rushChance": 0.08,
+      "temper": "easygoing"
+    },
+    "face": {
+      "skin": 2,
+      "hair": "cap",
+      "gear": "towel",
+      "mood": "sleepy"
+    },
+    "boss": {
+      "zh": "一口锅炒一天，节奏稳稳的",
+      "en": "One wok all day, steady as a drum"
+    }
+  },
+  {
+    "id": "mch_xincun_05",
+    "district": "xincun",
+    "building": "bld_xincun_05",
+    "name": {
+      "zh": "阿英凉茶铺",
+      "en": "Aying's Herbal Tea"
+    },
+    "cuisine": "herbtea",
+    "dishes": [
+      "dish_herbal_tea",
+      "dish_winter_melon_tea"
+    ],
+    "busy": 0.3,
+    "persona": {
+      "prepMul": 0.6,
+      "rushChance": 0.03,
+      "temper": "easygoing"
+    },
+    "face": {
+      "skin": 0,
+      "hair": "bun",
+      "gear": "apron",
+      "mood": "cheery"
+    },
+    "boss": {
+      "zh": "凉茶是熬好的，随到随走",
+      "en": "The tea is brewed ahead, so orders go out right away"
+    }
+  },
+  {
+    "id": "mch_xincun_06",
+    "district": "xincun",
+    "building": "bld_xincun_03",
+    "name": {
+      "zh": "老鸡公煲",
+      "en": "Old Rooster Pot"
+    },
+    "cuisine": "hotpot",
+    "dishes": [
+      "dish_rooster_pot_small",
+      "dish_spicy_chicken_rice"
+    ],
+    "busy": 0.7,
+    "persona": {
+      "prepMul": 1.5,
+      "rushChance": 0.12,
+      "temper": "slowhand"
+    },
+    "face": {
+      "skin": 3,
+      "hair": "short",
+      "gear": "apron",
+      "mood": "grumpy"
+    },
+    "boss": {
+      "zh": "鸡公煲要焖，老板说「急不得」",
+      "en": "A rooster pot has to braise. The owner says \"can't be rushed\""
+    }
+  },
+  {
+    "id": "mch_daxue_01",
+    "district": "daxue",
+    "building": "bld_daxue_01",
+    "name": {
+      "zh": "满杯奶茶",
+      "en": "Full Cup Milk Tea"
+    },
+    "cuisine": "milktea",
+    "dishes": [
+      "dish_taro_milk_tea",
+      "dish_hand_lemon_tea"
+    ],
+    "busy": 0.9,
+    "persona": {
+      "prepMul": 0.9,
+      "rushChance": 0.25,
+      "temper": "speedy"
+    },
+    "face": {
+      "skin": 1,
+      "hair": "short",
+      "gear": "cap",
+      "mood": "cheery"
+    },
+    "boss": {
+      "zh": "下课铃一响，杯子就一排排站好",
+      "en": "When the class bell rings, cups line up in rows"
+    }
+  },
+  {
+    "id": "mch_daxue_02",
+    "district": "daxue",
+    "building": "bld_daxue_02",
+    "name": {
+      "zh": "串串香炸串",
+      "en": "Skewer Fry"
+    },
+    "cuisine": "fried",
+    "dishes": [
+      "dish_fried_skewers",
+      "dish_big_chicken_cutlet"
+    ],
+    "busy": 0.8,
+    "persona": {
+      "prepMul": 1.1,
+      "rushChance": 0.2,
+      "temper": "chatty"
+    },
+    "face": {
+      "skin": 2,
+      "hair": "curly",
+      "gear": "apron",
+      "mood": "chatty"
+    },
+    "boss": {
+      "zh": "炸串现炸，老板喊号很大声",
+      "en": "Skewers fried to order, with a very loud ticket call"
+    }
+  },
+  {
+    "id": "mch_daxue_03",
+    "district": "daxue",
+    "building": "bld_daxue_02",
+    "name": {
+      "zh": "烤冷面小哥",
+      "en": "Grilled Cold Noodles"
+    },
+    "cuisine": "grill",
+    "dishes": [
+      "dish_grilled_cold_noodles",
+      "dish_grilled_cold_noodles_egg"
+    ],
+    "busy": 0.7,
+    "persona": {
+      "prepMul": 0.9,
+      "rushChance": 0.1,
+      "temper": "easygoing"
+    },
+    "face": {
+      "skin": 1,
+      "hair": "cap",
+      "gear": "towel",
+      "mood": "cheery"
+    },
+    "boss": {
+      "zh": "铁板刷酱一气呵成",
+      "en": "Sauce goes on the griddle in one smooth stroke"
+    }
+  },
+  {
+    "id": "mch_daxue_04",
+    "district": "daxue",
+    "building": "bld_daxue_03",
+    "name": {
+      "zh": "学府煎饼",
+      "en": "Campus Jianbing"
+    },
+    "cuisine": "jianbing",
+    "dishes": [
+      "dish_jianbing",
+      "dish_jianbing_double_egg"
+    ],
+    "busy": 0.8,
+    "persona": {
+      "prepMul": 0.7,
+      "rushChance": 0.15,
+      "temper": "speedy"
+    },
+    "face": {
+      "skin": 0,
+      "hair": "short",
+      "gear": "apron",
+      "mood": "sleepy"
+    },
+    "boss": {
+      "zh": "一张饼，三十秒，不浪费",
+      "en": "One crepe, thirty seconds, no waste"
+    }
+  },
+  {
+    "id": "mch_daxue_05",
+    "district": "daxue",
+    "building": "bld_daxue_02",
+    "name": {
+      "zh": "深夜关东煮",
+      "en": "Late-Night Oden"
+    },
+    "cuisine": "oden",
+    "dishes": [
+      "dish_oden_set",
+      "dish_oden_radish_tofu"
+    ],
+    "busy": 0.6,
+    "persona": {
+      "prepMul": 1.2,
+      "rushChance": 0.07,
+      "temper": "slowhand"
+    },
+    "face": {
+      "skin": 2,
+      "hair": "bun",
+      "gear": "apron",
+      "mood": "sleepy"
+    },
+    "boss": {
+      "zh": "关东煮锅里汤满满的，端起来要小心",
+      "en": "The oden pot is always full to the brim, so lift it carefully"
+    }
+  },
+  {
+    "id": "mch_daxue_06",
+    "district": "daxue",
+    "building": "bld_daxue_04",
+    "name": {
+      "zh": "果杯小站",
+      "en": "Fruit Cup Corner"
+    },
+    "cuisine": "fruit",
+    "dishes": [
+      "dish_fruit_cup",
+      "dish_yogurt_bowl"
+    ],
+    "busy": 0.5,
+    "persona": {
+      "prepMul": 0.8,
+      "rushChance": 0.05,
+      "temper": "easygoing"
+    },
+    "face": {
+      "skin": 1,
+      "hair": "long",
+      "gear": "mask",
+      "mood": "cheery"
+    },
+    "boss": {
+      "zh": "水果切得整整齐齐，杯子封得严严的",
+      "en": "Fruit cut neatly, cups sealed tight"
+    }
   }
 ]

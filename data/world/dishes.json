@@ -10,7 +10,10 @@
     "prepMin": [
       5,
       10
-    ]
+    ],
+    "merchant": "mch_laojie_01",
+    "spillRisk": 0.3,
+    "fragile": false
   },
   {
     "id": "dish_double_skin_milk",
@@ -23,6 +26,937 @@
     "prepMin": [
       5,
       10
-    ]
+    ],
+    "merchant": "mch_laojie_01",
+    "spillRisk": 0.3,
+    "fragile": false
+  },
+  {
+    "id": "dish_rice_roll_shrimp",
+    "name": {
+      "zh": "鲜虾肠粉",
+      "en": "Shrimp Rice Roll"
+    },
+    "category": "changfen",
+    "priceCents": 1400,
+    "prepMin": [
+      3,
+      6
+    ],
+    "merchant": "mch_laojie_02",
+    "spillRisk": 0.3,
+    "fragile": false
+  },
+  {
+    "id": "dish_rice_roll_beef",
+    "name": {
+      "zh": "牛肉肠粉",
+      "en": "Beef Rice Roll"
+    },
+    "category": "changfen",
+    "priceCents": 1300,
+    "prepMin": [
+      3,
+      6
+    ],
+    "merchant": "mch_laojie_02",
+    "spillRisk": 0.3,
+    "fragile": false
+  },
+  {
+    "id": "dish_roast_goose_rice",
+    "name": {
+      "zh": "烧鹅饭",
+      "en": "Roast Goose on Rice"
+    },
+    "category": "roast",
+    "priceCents": 2800,
+    "prepMin": [
+      4,
+      8
+    ],
+    "merchant": "mch_laojie_03",
+    "spillRisk": 0.1,
+    "fragile": false
+  },
+  {
+    "id": "dish_char_siu_rice",
+    "name": {
+      "zh": "叉烧饭",
+      "en": "Char Siu Rice"
+    },
+    "category": "roast",
+    "priceCents": 2200,
+    "prepMin": [
+      4,
+      8
+    ],
+    "merchant": "mch_laojie_03",
+    "spillRisk": 0.1,
+    "fragile": false
+  },
+  {
+    "id": "dish_old_fire_soup",
+    "name": {
+      "zh": "老火靓汤",
+      "en": "Slow-Simmered Soup"
+    },
+    "category": "soup",
+    "priceCents": 2000,
+    "prepMin": [
+      6,
+      12
+    ],
+    "merchant": "mch_laojie_04",
+    "spillRisk": 0.8,
+    "fragile": true
+  },
+  {
+    "id": "dish_steamed_egg_pork",
+    "name": {
+      "zh": "肉饼蒸蛋",
+      "en": "Steamed Egg with Pork"
+    },
+    "category": "soup",
+    "priceCents": 1600,
+    "prepMin": [
+      5,
+      9
+    ],
+    "merchant": "mch_laojie_04",
+    "spillRisk": 0.4,
+    "fragile": false
+  },
+  {
+    "id": "dish_pork_congee",
+    "name": {
+      "zh": "皮蛋瘦肉粥",
+      "en": "Century Egg and Pork Congee"
+    },
+    "category": "congee",
+    "priceCents": 1200,
+    "prepMin": [
+      4,
+      8
+    ],
+    "merchant": "mch_laojie_05",
+    "spillRisk": 0.6,
+    "fragile": true
+  },
+  {
+    "id": "dish_fish_congee",
+    "name": {
+      "zh": "鱼片粥",
+      "en": "Fish Slice Congee"
+    },
+    "category": "congee",
+    "priceCents": 1500,
+    "prepMin": [
+      4,
+      8
+    ],
+    "merchant": "mch_laojie_05",
+    "spillRisk": 0.6,
+    "fragile": true
+  },
+  {
+    "id": "dish_beef_offal",
+    "name": {
+      "zh": "牛杂",
+      "en": "Braised Beef Offal"
+    },
+    "category": "snack",
+    "priceCents": 1500,
+    "prepMin": [
+      3,
+      7
+    ],
+    "merchant": "mch_laojie_06",
+    "spillRisk": 0.5,
+    "fragile": false
+  },
+  {
+    "id": "dish_beef_brisket_radish",
+    "name": {
+      "zh": "萝卜牛腩",
+      "en": "Beef Brisket with Radish"
+    },
+    "category": "snack",
+    "priceCents": 2200,
+    "prepMin": [
+      4,
+      8
+    ],
+    "merchant": "mch_laojie_06",
+    "spillRisk": 0.5,
+    "fragile": false
+  },
+  {
+    "id": "dish_latte",
+    "name": {
+      "zh": "拿铁",
+      "en": "Latte"
+    },
+    "category": "coffee",
+    "priceCents": 2200,
+    "prepMin": [
+      2,
+      4
+    ],
+    "merchant": "mch_jinrong_01",
+    "spillRisk": 0.5,
+    "fragile": false
+  },
+  {
+    "id": "dish_cold_brew",
+    "name": {
+      "zh": "冷萃咖啡",
+      "en": "Cold Brew"
+    },
+    "category": "coffee",
+    "priceCents": 2400,
+    "prepMin": [
+      2,
+      4
+    ],
+    "merchant": "mch_jinrong_01",
+    "spillRisk": 0.5,
+    "fragile": false
+  },
+  {
+    "id": "dish_chicken_salad",
+    "name": {
+      "zh": "鸡胸沙拉",
+      "en": "Chicken Breast Salad"
+    },
+    "category": "light",
+    "priceCents": 3200,
+    "prepMin": [
+      3,
+      6
+    ],
+    "merchant": "mch_jinrong_02",
+    "spillRisk": 0.1,
+    "fragile": false
+  },
+  {
+    "id": "dish_tuna_wrap",
+    "name": {
+      "zh": "金枪鱼卷",
+      "en": "Tuna Wrap"
+    },
+    "category": "light",
+    "priceCents": 2800,
+    "prepMin": [
+      3,
+      6
+    ],
+    "merchant": "mch_jinrong_02",
+    "spillRisk": 0.1,
+    "fragile": false
+  },
+  {
+    "id": "dish_bento_teriyaki",
+    "name": {
+      "zh": "照烧鸡腿便当",
+      "en": "Teriyaki Chicken Bento"
+    },
+    "category": "bento",
+    "priceCents": 2600,
+    "prepMin": [
+      4,
+      8
+    ],
+    "merchant": "mch_jinrong_03",
+    "spillRisk": 0.1,
+    "fragile": false
+  },
+  {
+    "id": "dish_bento_pork_cutlet",
+    "name": {
+      "zh": "猪排便当",
+      "en": "Pork Cutlet Bento"
+    },
+    "category": "bento",
+    "priceCents": 2800,
+    "prepMin": [
+      4,
+      8
+    ],
+    "merchant": "mch_jinrong_03",
+    "spillRisk": 0.1,
+    "fragile": false
+  },
+  {
+    "id": "dish_pearl_milk_tea",
+    "name": {
+      "zh": "珍珠奶茶",
+      "en": "Pearl Milk Tea"
+    },
+    "category": "milktea",
+    "priceCents": 1800,
+    "prepMin": [
+      3,
+      7
+    ],
+    "merchant": "mch_jinrong_04",
+    "spillRisk": 0.6,
+    "fragile": true
+  },
+  {
+    "id": "dish_fruit_tea",
+    "name": {
+      "zh": "水果茶",
+      "en": "Fruit Tea"
+    },
+    "category": "milktea",
+    "priceCents": 2200,
+    "prepMin": [
+      3,
+      7
+    ],
+    "merchant": "mch_jinrong_04",
+    "spillRisk": 0.6,
+    "fragile": true
+  },
+  {
+    "id": "dish_club_sandwich",
+    "name": {
+      "zh": "总汇三明治",
+      "en": "Club Sandwich"
+    },
+    "category": "sandwich",
+    "priceCents": 2000,
+    "prepMin": [
+      3,
+      5
+    ],
+    "merchant": "mch_jinrong_05",
+    "spillRisk": 0.1,
+    "fragile": false
+  },
+  {
+    "id": "dish_egg_toast",
+    "name": {
+      "zh": "厚蛋烧吐司",
+      "en": "Thick Egg Toast"
+    },
+    "category": "sandwich",
+    "priceCents": 1500,
+    "prepMin": [
+      3,
+      5
+    ],
+    "merchant": "mch_jinrong_05",
+    "spillRisk": 0.1,
+    "fragile": false
+  },
+  {
+    "id": "dish_mapo_rice",
+    "name": {
+      "zh": "麻婆豆腐饭",
+      "en": "Mapo Tofu Rice"
+    },
+    "category": "rice",
+    "priceCents": 1900,
+    "prepMin": [
+      4,
+      8
+    ],
+    "merchant": "mch_jinrong_06",
+    "spillRisk": 0.3,
+    "fragile": false
+  },
+  {
+    "id": "dish_tomato_egg_rice",
+    "name": {
+      "zh": "番茄炒蛋饭",
+      "en": "Tomato and Egg Rice"
+    },
+    "category": "rice",
+    "priceCents": 1700,
+    "prepMin": [
+      4,
+      8
+    ],
+    "merchant": "mch_jinrong_06",
+    "spillRisk": 0.3,
+    "fragile": false
+  },
+  {
+    "id": "dish_braised_pork_rice",
+    "name": {
+      "zh": "红烧肉饭",
+      "en": "Braised Pork Rice"
+    },
+    "category": "homecook",
+    "priceCents": 2200,
+    "prepMin": [
+      5,
+      9
+    ],
+    "merchant": "mch_cuihu_01",
+    "spillRisk": 0.2,
+    "fragile": false
+  },
+  {
+    "id": "dish_veggie_set",
+    "name": {
+      "zh": "时蔬小炒套餐",
+      "en": "Stir-Fried Greens Set"
+    },
+    "category": "homecook",
+    "priceCents": 1800,
+    "prepMin": [
+      4,
+      8
+    ],
+    "merchant": "mch_cuihu_01",
+    "spillRisk": 0.2,
+    "fragile": false
+  },
+  {
+    "id": "dish_fruit_box",
+    "name": {
+      "zh": "水果拼盘",
+      "en": "Fruit Box"
+    },
+    "category": "fresh",
+    "priceCents": 3000,
+    "prepMin": [
+      2,
+      4
+    ],
+    "merchant": "mch_cuihu_02",
+    "spillRisk": 0.2,
+    "fragile": false
+  },
+  {
+    "id": "dish_veg_bundle",
+    "name": {
+      "zh": "当日蔬菜包",
+      "en": "Veggie Bundle"
+    },
+    "category": "fresh",
+    "priceCents": 2400,
+    "prepMin": [
+      2,
+      4
+    ],
+    "merchant": "mch_cuihu_02",
+    "spillRisk": 0.2,
+    "fragile": false
+  },
+  {
+    "id": "dish_cream_cake",
+    "name": {
+      "zh": "奶油小蛋糕",
+      "en": "Cream Cake"
+    },
+    "category": "cake",
+    "priceCents": 3600,
+    "prepMin": [
+      3,
+      6
+    ],
+    "merchant": "mch_cuihu_03",
+    "spillRisk": 0.9,
+    "fragile": true
+  },
+  {
+    "id": "dish_cheese_tart",
+    "name": {
+      "zh": "芝士挞（4 个装）",
+      "en": "Cheese Tarts (box of 4)"
+    },
+    "category": "cake",
+    "priceCents": 2800,
+    "prepMin": [
+      3,
+      6
+    ],
+    "merchant": "mch_cuihu_03",
+    "spillRisk": 0.6,
+    "fragile": true
+  },
+  {
+    "id": "dish_lotus_rib_soup",
+    "name": {
+      "zh": "莲藕排骨汤",
+      "en": "Lotus Root Rib Soup"
+    },
+    "category": "soup",
+    "priceCents": 2600,
+    "prepMin": [
+      6,
+      11
+    ],
+    "merchant": "mch_cuihu_04",
+    "spillRisk": 0.85,
+    "fragile": true
+  },
+  {
+    "id": "dish_corn_carrot_soup",
+    "name": {
+      "zh": "玉米胡萝卜汤",
+      "en": "Corn and Carrot Soup"
+    },
+    "category": "soup",
+    "priceCents": 2200,
+    "prepMin": [
+      5,
+      10
+    ],
+    "merchant": "mch_cuihu_04",
+    "spillRisk": 0.85,
+    "fragile": true
+  },
+  {
+    "id": "dish_pork_cabbage_dumplings",
+    "name": {
+      "zh": "猪肉白菜水饺",
+      "en": "Pork and Cabbage Dumplings"
+    },
+    "category": "dumpling",
+    "priceCents": 2000,
+    "prepMin": [
+      4,
+      8
+    ],
+    "merchant": "mch_cuihu_05",
+    "spillRisk": 0.2,
+    "fragile": false
+  },
+  {
+    "id": "dish_chive_egg_dumplings",
+    "name": {
+      "zh": "韭黄鸡蛋水饺",
+      "en": "Chive and Egg Dumplings"
+    },
+    "category": "dumpling",
+    "priceCents": 1800,
+    "prepMin": [
+      4,
+      8
+    ],
+    "merchant": "mch_cuihu_05",
+    "spillRisk": 0.2,
+    "fragile": false
+  },
+  {
+    "id": "dish_milk_toast",
+    "name": {
+      "zh": "牛奶吐司",
+      "en": "Milk Toast Loaf"
+    },
+    "category": "bakery",
+    "priceCents": 1400,
+    "prepMin": [
+      2,
+      4
+    ],
+    "merchant": "mch_cuihu_06",
+    "spillRisk": 0.1,
+    "fragile": false
+  },
+  {
+    "id": "dish_pineapple_bun",
+    "name": {
+      "zh": "菠萝包",
+      "en": "Pineapple Bun"
+    },
+    "category": "bakery",
+    "priceCents": 1000,
+    "prepMin": [
+      2,
+      4
+    ],
+    "merchant": "mch_cuihu_06",
+    "spillRisk": 0.1,
+    "fragile": false
+  },
+  {
+    "id": "dish_pork_knuckle_rice",
+    "name": {
+      "zh": "猪脚饭",
+      "en": "Pork Knuckle Rice"
+    },
+    "category": "porkrice",
+    "priceCents": 1800,
+    "prepMin": [
+      3,
+      6
+    ],
+    "merchant": "mch_xincun_01",
+    "spillRisk": 0.3,
+    "fragile": false
+  },
+  {
+    "id": "dish_pork_knuckle_double",
+    "name": {
+      "zh": "双拼猪脚饭",
+      "en": "Double Pork Knuckle Rice"
+    },
+    "category": "porkrice",
+    "priceCents": 2200,
+    "prepMin": [
+      3,
+      6
+    ],
+    "merchant": "mch_xincun_01",
+    "spillRisk": 0.3,
+    "fragile": false
+  },
+  {
+    "id": "dish_dry_fried_beef_noodle",
+    "name": {
+      "zh": "干炒牛河",
+      "en": "Dry-Fried Beef Hor Fun"
+    },
+    "category": "friednoodle",
+    "priceCents": 1600,
+    "prepMin": [
+      4,
+      8
+    ],
+    "merchant": "mch_xincun_02",
+    "spillRisk": 0.2,
+    "fragile": false
+  },
+  {
+    "id": "dish_singapore_vermicelli",
+    "name": {
+      "zh": "星洲炒米",
+      "en": "Singapore-Style Vermicelli"
+    },
+    "category": "friednoodle",
+    "priceCents": 1500,
+    "prepMin": [
+      4,
+      8
+    ],
+    "merchant": "mch_xincun_02",
+    "spillRisk": 0.2,
+    "fragile": false
+  },
+  {
+    "id": "dish_mala_tang_small",
+    "name": {
+      "zh": "麻辣烫（小份）",
+      "en": "Mala Tang (Small)"
+    },
+    "category": "malatang",
+    "priceCents": 1900,
+    "prepMin": [
+      4,
+      9
+    ],
+    "merchant": "mch_xincun_03",
+    "spillRisk": 0.8,
+    "fragile": true
+  },
+  {
+    "id": "dish_mala_tang_large",
+    "name": {
+      "zh": "麻辣烫（大份）",
+      "en": "Mala Tang (Large)"
+    },
+    "category": "malatang",
+    "priceCents": 2800,
+    "prepMin": [
+      5,
+      10
+    ],
+    "merchant": "mch_xincun_03",
+    "spillRisk": 0.9,
+    "fragile": true
+  },
+  {
+    "id": "dish_egg_fried_rice",
+    "name": {
+      "zh": "蛋炒饭",
+      "en": "Egg Fried Rice"
+    },
+    "category": "stirfry",
+    "priceCents": 1200,
+    "prepMin": [
+      3,
+      6
+    ],
+    "merchant": "mch_xincun_04",
+    "spillRisk": 0.2,
+    "fragile": false
+  },
+  {
+    "id": "dish_stir_fry_pork_rice",
+    "name": {
+      "zh": "小炒肉盖饭",
+      "en": "Stir-Fried Pork Rice"
+    },
+    "category": "stirfry",
+    "priceCents": 1800,
+    "prepMin": [
+      4,
+      8
+    ],
+    "merchant": "mch_xincun_04",
+    "spillRisk": 0.2,
+    "fragile": false
+  },
+  {
+    "id": "dish_herbal_tea",
+    "name": {
+      "zh": "凉茶",
+      "en": "Herbal Tea"
+    },
+    "category": "herbtea",
+    "priceCents": 800,
+    "prepMin": [
+      2,
+      4
+    ],
+    "merchant": "mch_xincun_05",
+    "spillRisk": 0.5,
+    "fragile": false
+  },
+  {
+    "id": "dish_winter_melon_tea",
+    "name": {
+      "zh": "冬瓜茶",
+      "en": "Winter Melon Tea"
+    },
+    "category": "herbtea",
+    "priceCents": 700,
+    "prepMin": [
+      2,
+      4
+    ],
+    "merchant": "mch_xincun_05",
+    "spillRisk": 0.5,
+    "fragile": false
+  },
+  {
+    "id": "dish_rooster_pot_small",
+    "name": {
+      "zh": "鸡公煲（小）",
+      "en": "Rooster Pot (Small)"
+    },
+    "category": "hotpot",
+    "priceCents": 3600,
+    "prepMin": [
+      8,
+      14
+    ],
+    "merchant": "mch_xincun_06",
+    "spillRisk": 0.7,
+    "fragile": true
+  },
+  {
+    "id": "dish_spicy_chicken_rice",
+    "name": {
+      "zh": "辣子鸡饭",
+      "en": "Spicy Chicken Rice"
+    },
+    "category": "hotpot",
+    "priceCents": 2000,
+    "prepMin": [
+      5,
+      9
+    ],
+    "merchant": "mch_xincun_06",
+    "spillRisk": 0.3,
+    "fragile": false
+  },
+  {
+    "id": "dish_taro_milk_tea",
+    "name": {
+      "zh": "芋泥奶茶",
+      "en": "Taro Milk Tea"
+    },
+    "category": "milktea",
+    "priceCents": 1600,
+    "prepMin": [
+      3,
+      6
+    ],
+    "merchant": "mch_daxue_01",
+    "spillRisk": 0.6,
+    "fragile": true
+  },
+  {
+    "id": "dish_hand_lemon_tea",
+    "name": {
+      "zh": "手打柠檬茶",
+      "en": "Hand-Pounded Lemon Tea"
+    },
+    "category": "milktea",
+    "priceCents": 1500,
+    "prepMin": [
+      3,
+      6
+    ],
+    "merchant": "mch_daxue_01",
+    "spillRisk": 0.5,
+    "fragile": false
+  },
+  {
+    "id": "dish_fried_skewers",
+    "name": {
+      "zh": "炸串拼盘",
+      "en": "Fried Skewer Platter"
+    },
+    "category": "fried",
+    "priceCents": 1800,
+    "prepMin": [
+      4,
+      8
+    ],
+    "merchant": "mch_daxue_02",
+    "spillRisk": 0.2,
+    "fragile": false
+  },
+  {
+    "id": "dish_big_chicken_cutlet",
+    "name": {
+      "zh": "大鸡排",
+      "en": "Giant Chicken Cutlet"
+    },
+    "category": "fried",
+    "priceCents": 1300,
+    "prepMin": [
+      4,
+      7
+    ],
+    "merchant": "mch_daxue_02",
+    "spillRisk": 0.1,
+    "fragile": false
+  },
+  {
+    "id": "dish_grilled_cold_noodles",
+    "name": {
+      "zh": "烤冷面",
+      "en": "Grilled Cold Noodles"
+    },
+    "category": "grill",
+    "priceCents": 1200,
+    "prepMin": [
+      3,
+      5
+    ],
+    "merchant": "mch_daxue_03",
+    "spillRisk": 0.2,
+    "fragile": false
+  },
+  {
+    "id": "dish_grilled_cold_noodles_egg",
+    "name": {
+      "zh": "加蛋烤冷面",
+      "en": "Grilled Cold Noodles with Egg"
+    },
+    "category": "grill",
+    "priceCents": 1400,
+    "prepMin": [
+      3,
+      5
+    ],
+    "merchant": "mch_daxue_03",
+    "spillRisk": 0.2,
+    "fragile": false
+  },
+  {
+    "id": "dish_jianbing",
+    "name": {
+      "zh": "煎饼果子",
+      "en": "Jianbing Crepe"
+    },
+    "category": "jianbing",
+    "priceCents": 900,
+    "prepMin": [
+      2,
+      4
+    ],
+    "merchant": "mch_daxue_04",
+    "spillRisk": 0.1,
+    "fragile": false
+  },
+  {
+    "id": "dish_jianbing_double_egg",
+    "name": {
+      "zh": "双蛋煎饼",
+      "en": "Double-Egg Jianbing"
+    },
+    "category": "jianbing",
+    "priceCents": 1100,
+    "prepMin": [
+      2,
+      4
+    ],
+    "merchant": "mch_daxue_04",
+    "spillRisk": 0.1,
+    "fragile": false
+  },
+  {
+    "id": "dish_oden_set",
+    "name": {
+      "zh": "关东煮套餐",
+      "en": "Oden Set"
+    },
+    "category": "oden",
+    "priceCents": 1600,
+    "prepMin": [
+      3,
+      6
+    ],
+    "merchant": "mch_daxue_05",
+    "spillRisk": 0.7,
+    "fragile": true
+  },
+  {
+    "id": "dish_oden_radish_tofu",
+    "name": {
+      "zh": "萝卜豆腐串",
+      "en": "Radish and Tofu Skewers"
+    },
+    "category": "oden",
+    "priceCents": 900,
+    "prepMin": [
+      2,
+      4
+    ],
+    "merchant": "mch_daxue_05",
+    "spillRisk": 0.5,
+    "fragile": false
+  },
+  {
+    "id": "dish_fruit_cup",
+    "name": {
+      "zh": "水果杯",
+      "en": "Fruit Cup"
+    },
+    "category": "fruit",
+    "priceCents": 1400,
+    "prepMin": [
+      2,
+      4
+    ],
+    "merchant": "mch_daxue_06",
+    "spillRisk": 0.4,
+    "fragile": false
+  },
+  {
+    "id": "dish_yogurt_bowl",
+    "name": {
+      "zh": "酸奶碗",
+      "en": "Yogurt Bowl"
+    },
+    "category": "fruit",
+    "priceCents": 1800,
+    "prepMin": [
+      3,
+      5
+    ],
+    "merchant": "mch_daxue_06",
+    "spillRisk": 0.5,
+    "fragile": false
   }
 ]

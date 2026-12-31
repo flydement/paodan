@@ -1,24 +1,622 @@
 [
   {
     "id": "otpl_01",
+    "merchantDistrict": "laojie",
+    "dropDistrict": "cuihu",
     "merchant": "mch_laojie_01",
+    "dropBuildingType": "residence",
     "dishCount": [
       1,
       2
     ],
+    "estTravelMin": 5.5,
+    "baseFeeCents": 650,
     "note": {
       "zh": "放门口，别敲门，孩子睡了",
-      "en": "Leave it at the door, don't knock, the baby is asleep."
+      "en": "Leave it at the door, no knocking. The baby is asleep."
+    },
+    "peak": "any",
+    "weight": 1.2,
+    "address": {
+      "preferFloor": "any",
+      "includeDupeDoor": false
     },
     "eventPool": [
-      "evt_a_barefoot_open"
-    ],
-    "peak": "any",
-    "weight": 1,
+      "evt_a_barefoot_open",
+      "evt_a_kid_opens",
+      "evt_a_nobody_home",
+      "evt_a_neighbor_takes",
+      "evt_b_note_quiet_doorstep",
+      "evt_a_card_lift"
+    ]
+  },
+  {
+    "id": "otpl_02",
     "merchantDistrict": "laojie",
     "dropDistrict": "same",
+    "merchant": "mch_laojie_02",
+    "dropBuildingType": "qilou",
+    "dishCount": [
+      1,
+      2
+    ],
+    "estTravelMin": 2.5,
+    "baseFeeCents": 500,
+    "note": {
+      "zh": "二楼靠窗那间，喊一声就行",
+      "en": "Second floor, window side. Just call out."
+    },
+    "peak": "lunch",
+    "weight": 1.4,
+    "address": {
+      "preferFloor": "low",
+      "includeDupeDoor": false
+    },
+    "eventPool": [
+      "evt_a_stairs_six",
+      "evt_a_grandma_slow",
+      "evt_a_elder_phone",
+      "evt_b_note_big_dog",
+      "evt_a_soup_spilled",
+      "evt_b_note_dont_knock"
+    ]
+  },
+  {
+    "id": "otpl_03",
+    "merchantDistrict": "laojie",
+    "dropDistrict": "jinrong",
+    "merchant": "mch_laojie_03",
+    "dropBuildingType": "office",
+    "dishCount": [
+      1,
+      3
+    ],
+    "estTravelMin": 6.5,
+    "baseFeeCents": 780,
+    "note": {
+      "zh": "前台代收，请留我的名字",
+      "en": "Front desk can sign for it. Please leave my name."
+    },
+    "peak": "lunch",
+    "weight": 1,
+    "address": {
+      "preferFloor": "any",
+      "includeDupeDoor": false
+    },
+    "eventPool": [
+      "evt_a_reception_block",
+      "evt_a_meeting_front",
+      "evt_a_tea_tower",
+      "evt_a_ex_colleague",
+      "evt_a_soup_spilled",
+      "evt_b_note_dont_knock"
+    ]
+  },
+  {
+    "id": "otpl_04",
+    "merchantDistrict": "laojie",
+    "dropDistrict": "same",
+    "merchant": "mch_laojie_04",
+    "dropBuildingType": "qilou",
+    "dishCount": [
+      1,
+      1
+    ],
+    "estTravelMin": 3.5,
+    "baseFeeCents": 620,
+    "note": {
+      "zh": "婆婆耳朵不太灵，多敲几下",
+      "en": "My grandmother is hard of hearing. Knock a few times."
+    },
+    "peak": "dinner",
+    "weight": 0.9,
+    "address": {
+      "preferFloor": "high",
+      "includeDupeDoor": false
+    },
+    "eventPool": [
+      "evt_a_stairs_six",
+      "evt_a_grandma_slow",
+      "evt_a_elder_phone",
+      "evt_b_note_big_dog",
+      "evt_a_soup_spilled",
+      "evt_b_note_dont_knock"
+    ]
+  },
+  {
+    "id": "otpl_05",
+    "merchantDistrict": "jinrong",
+    "dropDistrict": "same",
+    "merchant": "mch_jinrong_01",
+    "dropBuildingType": "office",
+    "dishCount": [
+      1,
+      4
+    ],
+    "estTravelMin": 3,
+    "baseFeeCents": 520,
+    "note": {
+      "zh": "几个人的咖啡，小票上有名字",
+      "en": "Coffee for the team. Names are on the slip."
+    },
+    "peak": "lunch",
+    "weight": 1.6,
+    "address": {
+      "preferFloor": "any",
+      "includeDupeDoor": false
+    },
+    "eventPool": [
+      "evt_a_reception_block",
+      "evt_a_meeting_front",
+      "evt_a_tea_tower",
+      "evt_a_ex_colleague",
+      "evt_a_soup_spilled",
+      "evt_b_note_dont_knock"
+    ]
+  },
+  {
+    "id": "otpl_06",
+    "merchantDistrict": "jinrong",
+    "dropDistrict": "any",
+    "merchant": null,
+    "dropBuildingType": "office",
+    "dishCount": [
+      1,
+      2
+    ],
+    "estTravelMin": 5.5,
+    "baseFeeCents": 700,
+    "note": {
+      "zh": "便当放前台，谢谢",
+      "en": "Bento at the front desk, thanks."
+    },
+    "peak": "lunch",
+    "weight": 1.2,
+    "address": {
+      "preferFloor": "any",
+      "includeDupeDoor": false
+    },
+    "eventPool": [
+      "evt_a_reception_block",
+      "evt_a_meeting_front",
+      "evt_a_tea_tower",
+      "evt_a_ex_colleague",
+      "evt_a_soup_spilled",
+      "evt_b_note_dont_knock"
+    ]
+  },
+  {
+    "id": "otpl_07",
+    "merchantDistrict": "jinrong",
+    "dropDistrict": "same",
+    "merchant": "mch_jinrong_04",
+    "dropBuildingType": "office",
+    "dishCount": [
+      3,
+      6
+    ],
+    "estTravelMin": 4,
+    "baseFeeCents": 760,
+    "note": {
+      "zh": "团购 8 杯，别摇",
+      "en": "Group order, eight cups. Please don't shake."
+    },
+    "peak": "any",
+    "weight": 1,
+    "address": {
+      "preferFloor": "any",
+      "includeDupeDoor": false
+    },
+    "eventPool": [
+      "evt_a_reception_block",
+      "evt_a_meeting_front",
+      "evt_a_tea_tower",
+      "evt_a_ex_colleague",
+      "evt_a_soup_spilled",
+      "evt_b_note_dont_knock"
+    ]
+  },
+  {
+    "id": "otpl_08",
+    "merchantDistrict": "cuihu",
+    "dropDistrict": "same",
+    "merchant": null,
+    "dropBuildingType": "residence",
+    "dishCount": [
+      1,
+      3
+    ],
+    "estTravelMin": 4.5,
+    "baseFeeCents": 600,
+    "note": {
+      "zh": "到楼下打电话，我下来拿",
+      "en": "Call from downstairs. I'll come get it."
+    },
+    "peak": "dinner",
+    "weight": 1.5,
+    "address": {
+      "preferFloor": "any",
+      "includeDupeDoor": false
+    },
+    "eventPool": [
+      "evt_a_barefoot_open",
+      "evt_a_kid_opens",
+      "evt_a_nobody_home",
+      "evt_a_neighbor_takes",
+      "evt_b_note_quiet_doorstep",
+      "evt_a_card_lift"
+    ]
+  },
+  {
+    "id": "otpl_09",
+    "merchantDistrict": "cuihu",
+    "dropDistrict": "same",
+    "merchant": "mch_cuihu_03",
+    "dropBuildingType": "residence",
+    "dishCount": [
+      1,
+      1
+    ],
+    "estTravelMin": 4,
+    "baseFeeCents": 700,
+    "note": {
+      "zh": "生日蛋糕，请平着拿",
+      "en": "A birthday cake. Please keep it flat."
+    },
+    "peak": "any",
+    "weight": 0.8,
+    "address": {
+      "preferFloor": "any",
+      "includeDupeDoor": false
+    },
+    "eventPool": [
+      "evt_a_barefoot_open",
+      "evt_a_kid_opens",
+      "evt_a_nobody_home",
+      "evt_a_neighbor_takes",
+      "evt_b_note_quiet_doorstep",
+      "evt_a_card_lift"
+    ]
+  },
+  {
+    "id": "otpl_10",
+    "merchantDistrict": "cuihu",
+    "dropDistrict": "same",
+    "merchant": "mch_cuihu_04",
+    "dropBuildingType": "residence",
+    "dishCount": [
+      1,
+      2
+    ],
+    "estTravelMin": 3,
+    "baseFeeCents": 600,
+    "note": {
+      "zh": "汤很满，慢点走",
+      "en": "The soup is full to the brim. Please go slowly."
+    },
+    "peak": "dinner",
+    "weight": 1,
+    "address": {
+      "preferFloor": "any",
+      "includeDupeDoor": false
+    },
+    "eventPool": [
+      "evt_a_barefoot_open",
+      "evt_a_kid_opens",
+      "evt_a_nobody_home",
+      "evt_a_neighbor_takes",
+      "evt_b_note_quiet_doorstep",
+      "evt_a_card_lift"
+    ]
+  },
+  {
+    "id": "otpl_11",
+    "merchantDistrict": "cuihu",
+    "dropDistrict": "xincun",
+    "merchant": null,
+    "dropBuildingType": "village",
+    "dishCount": [
+      1,
+      2
+    ],
+    "estTravelMin": 8,
+    "baseFeeCents": 850,
+    "note": {
+      "zh": "朋友住新村，门口有盆绿萝",
+      "en": "My friend lives in the village. There's a plant at the door."
+    },
+    "peak": "any",
+    "weight": 0.7,
+    "address": {
+      "preferFloor": "any",
+      "includeDupeDoor": true
+    },
+    "eventPool": [
+      "evt_a_dog_snatch",
+      "evt_a_door_number_dupe",
+      "evt_a_no_signal",
+      "evt_a_cookie_gift",
+      "evt_a_soup_spilled",
+      "evt_b_note_dont_knock"
+    ]
+  },
+  {
+    "id": "otpl_12",
+    "merchantDistrict": "xincun",
+    "dropDistrict": "same",
+    "merchant": "mch_xincun_01",
+    "dropBuildingType": "village",
+    "dishCount": [
+      1,
+      2
+    ],
+    "estTravelMin": 3.5,
+    "baseFeeCents": 520,
+    "note": {
+      "zh": "工地下班，门口喊“强哥”就行",
+      "en": "Just off work. Call \"Brother Qiang\" at the door."
+    },
+    "peak": "lunch",
+    "weight": 1.5,
+    "address": {
+      "preferFloor": "any",
+      "includeDupeDoor": false
+    },
+    "eventPool": [
+      "evt_a_dog_snatch",
+      "evt_a_door_number_dupe",
+      "evt_a_no_signal",
+      "evt_a_cookie_gift",
+      "evt_a_soup_spilled",
+      "evt_b_note_dont_knock"
+    ]
+  },
+  {
+    "id": "otpl_13",
+    "merchantDistrict": "xincun",
+    "dropDistrict": "same",
+    "merchant": null,
+    "dropBuildingType": "village",
+    "dishCount": [
+      1,
+      3
+    ],
+    "estTravelMin": 4,
+    "baseFeeCents": 560,
+    "note": {
+      "zh": "楼下有狗，不咬人，就是热情",
+      "en": "There is a dog downstairs. Friendly, never bites."
+    },
+    "peak": "dinner",
+    "weight": 1.4,
+    "address": {
+      "preferFloor": "any",
+      "includeDupeDoor": true
+    },
+    "eventPool": [
+      "evt_a_dog_snatch",
+      "evt_a_door_number_dupe",
+      "evt_a_no_signal",
+      "evt_a_cookie_gift",
+      "evt_a_soup_spilled",
+      "evt_b_note_dont_knock"
+    ]
+  },
+  {
+    "id": "otpl_14",
+    "merchantDistrict": "xincun",
+    "dropDistrict": "daxue",
+    "merchant": null,
+    "dropBuildingType": "village",
+    "dishCount": [
+      1,
+      2
+    ],
+    "estTravelMin": 7,
+    "baseFeeCents": 820,
+    "note": {
+      "zh": "合租房，备注写了室友名字",
+      "en": "Shared flat. My roommate's name is in the note."
+    },
+    "peak": "dinner",
+    "weight": 0.8,
+    "address": {
+      "preferFloor": "any",
+      "includeDupeDoor": true
+    },
+    "eventPool": [
+      "evt_a_dog_snatch",
+      "evt_a_door_number_dupe",
+      "evt_a_no_signal",
+      "evt_a_cookie_gift",
+      "evt_a_soup_spilled",
+      "evt_b_note_dont_knock"
+    ]
+  },
+  {
+    "id": "otpl_15",
+    "merchantDistrict": "daxue",
+    "dropDistrict": "same",
+    "merchant": "mch_daxue_01",
+    "dropBuildingType": "campus",
+    "dishCount": [
+      3,
+      6
+    ],
+    "estTravelMin": 3.5,
+    "baseFeeCents": 600,
+    "note": {
+      "zh": "放宿管阿姨那里，谢谢",
+      "en": "Please leave it with the dorm aunt. Thanks!"
+    },
+    "peak": "any",
+    "weight": 1.5,
+    "address": {
+      "preferFloor": "low",
+      "includeDupeDoor": false
+    },
+    "eventPool": [
+      "evt_a_dorm_basket",
+      "evt_a_dorm_aunt",
+      "evt_a_exam_student",
+      "evt_a_soup_spilled",
+      "evt_b_note_dont_knock",
+      "evt_b_note_call_first"
+    ]
+  },
+  {
+    "id": "otpl_16",
+    "merchantDistrict": "daxue",
+    "dropDistrict": "same",
+    "merchant": "mch_daxue_02",
+    "dropBuildingType": "campus",
+    "dishCount": [
+      1,
+      3
+    ],
+    "estTravelMin": 4,
+    "baseFeeCents": 640,
+    "note": {
+      "zh": "下课就来，我在三楼",
+      "en": "I'll be there after class. Third floor."
+    },
+    "peak": "dinner",
+    "weight": 1.2,
+    "address": {
+      "preferFloor": "any",
+      "includeDupeDoor": false
+    },
+    "eventPool": [
+      "evt_a_dorm_basket",
+      "evt_a_dorm_aunt",
+      "evt_a_exam_student",
+      "evt_a_soup_spilled",
+      "evt_b_note_dont_knock",
+      "evt_b_note_call_first"
+    ]
+  },
+  {
+    "id": "otpl_17",
+    "merchantDistrict": "daxue",
+    "dropDistrict": "same",
+    "merchant": null,
+    "dropBuildingType": "village",
+    "dishCount": [
+      1,
+      2
+    ],
+    "estTravelMin": 5,
     "baseFeeCents": 650,
-    "estTravelMin": 3.6,
-    "dropBuildingType": "qilou"
+    "note": {
+      "zh": "房东把门牌写在窗台上",
+      "en": "The door number is painted on the windowsill."
+    },
+    "peak": "any",
+    "weight": 1,
+    "address": {
+      "preferFloor": "any",
+      "includeDupeDoor": true
+    },
+    "eventPool": [
+      "evt_a_dog_snatch",
+      "evt_a_door_number_dupe",
+      "evt_a_no_signal",
+      "evt_a_cookie_gift",
+      "evt_a_soup_spilled",
+      "evt_b_note_dont_knock"
+    ]
+  },
+  {
+    "id": "otpl_18",
+    "merchantDistrict": "jinrong",
+    "dropDistrict": "any",
+    "merchant": null,
+    "dropBuildingType": "residence",
+    "dishCount": [
+      1,
+      2
+    ],
+    "estTravelMin": 8.5,
+    "baseFeeCents": 900,
+    "note": {
+      "zh": "加班前的续命咖啡",
+      "en": "Coffee to survive the overtime."
+    },
+    "peak": "dinner",
+    "weight": 0.6,
+    "address": {
+      "preferFloor": "high",
+      "includeDupeDoor": false
+    },
+    "eventPool": [
+      "evt_a_barefoot_open",
+      "evt_a_kid_opens",
+      "evt_a_nobody_home",
+      "evt_a_neighbor_takes",
+      "evt_b_note_quiet_doorstep",
+      "evt_a_card_lift"
+    ]
+  },
+  {
+    "id": "otpl_19",
+    "merchantDistrict": "laojie",
+    "dropDistrict": "any",
+    "merchant": "mch_laojie_05",
+    "dropBuildingType": "qilou",
+    "dishCount": [
+      1,
+      2
+    ],
+    "estTravelMin": 6,
+    "baseFeeCents": 740,
+    "note": {
+      "zh": "老人家，请送到门口",
+      "en": "Elderly resident. Please bring it to the door."
+    },
+    "peak": "dinner",
+    "weight": 0.9,
+    "address": {
+      "preferFloor": "any",
+      "includeDupeDoor": false
+    },
+    "eventPool": [
+      "evt_a_stairs_six",
+      "evt_a_grandma_slow",
+      "evt_a_elder_phone",
+      "evt_b_note_big_dog",
+      "evt_a_soup_spilled",
+      "evt_b_note_dont_knock"
+    ]
+  },
+  {
+    "id": "otpl_20",
+    "merchantDistrict": "daxue",
+    "dropDistrict": "same",
+    "merchant": "mch_daxue_05",
+    "dropBuildingType": "market",
+    "dishCount": [
+      1,
+      2
+    ],
+    "estTravelMin": 2,
+    "baseFeeCents": 500,
+    "note": {
+      "zh": "来夜市口，红灯笼后面找",
+      "en": "Come to the market entrance, behind the red lantern."
+    },
+    "peak": "dinner",
+    "weight": 1.1,
+    "address": {
+      "preferFloor": "any",
+      "includeDupeDoor": false
+    },
+    "eventPool": [
+      "evt_a_parrot_greets",
+      "evt_a_downstairs_call",
+      "evt_b_note_call_first",
+      "evt_a_soup_spilled",
+      "evt_b_note_dont_knock",
+      "evt_b_note_call_first"
+    ]
   }
 ]

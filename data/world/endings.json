@@ -1,15 +1,106 @@
 [
   {
+    "id": "end_order_king",
+    "priority": 90,
+    "when": "ordersDone >= 175 && ordersLate <= 10 && money >= 250000",
+    "title": {
+      "zh": "月底单王",
+      "en": "Order King of the Month"
+    },
+    "text": {
+      "zh": "你的名字挂在了站点榜单第一行。站长说，下个月给你换块新牌子。",
+      "en": "Your name tops the station board. The manager says a new nameplate is coming next month."
+    }
+  },
+  {
+    "id": "end_open_shop",
+    "priority": 80,
+    "when": "money >= 320000 && regularsMet >= 8",
+    "title": {
+      "zh": "盘下一间小店",
+      "en": "A Shop of Your Own"
+    },
+    "text": {
+      "zh": "攒够钱，认识够多的人。你把街角那间小店盘了下来，第一位顾客是老熟人。",
+      "en": "Enough savings and enough friends. You take over the corner shop, and the first customer is an old regular."
+    }
+  },
+  {
+    "id": "end_go_home",
+    "priority": 70,
+    "when": "money >= 290000 && regularsMet <= 5",
+    "title": {
+      "zh": "攒钱回老家",
+      "en": "Heading Home"
+    },
+    "text": {
+      "zh": "钱攒够了，你订了回家的车票。临走时，电动车的电池还剩 60%。",
+      "en": "You have saved enough and book the ticket home. The e-bike battery still shows 60% when you leave."
+    }
+  },
+  {
+    "id": "end_stay_on",
+    "priority": 60,
+    "when": "money >= 250000 && regularsMet >= 6 && rating >= 460",
+    "title": {
+      "zh": "留下来继续跑",
+      "en": "Staying On"
+    },
+    "text": {
+      "zh": "房租交了，电池押金也清了。可是巷子里那些熟悉的招呼，让你决定再跑一个月。",
+      "en": "Rent paid, battery deposit cleared. The friendly hellos in the alleys make you sign up for another month."
+    }
+  },
+  {
     "id": "end_on_time",
     "priority": 50,
-    "when": "money >= 250000 && day >= 14",
+    "when": "money >= 250000",
     "title": {
       "zh": "按时还清",
       "en": "Paid in Full"
     },
     "text": {
-      "zh": "房租和电池押金，一分不差。",
-      "en": "Rent and battery deposit, to the last yuan."
+      "zh": "房租和电池押金，一分不差。你把收据压在枕头下，睡了个好觉。",
+      "en": "Rent and battery deposit, to the last yuan. You tuck the receipt under your pillow and sleep well."
+    }
+  },
+  {
+    "id": "end_moonlight",
+    "priority": 45,
+    "when": "ordersDone >= 150 && money < 250000 && safety < 90",
+    "title": {
+      "zh": "月光骑手",
+      "en": "Moonlight Rider"
+    },
+    "text": {
+      "zh": "单子跑了不少，钱却花在了路上的各种小意外里。至少，月亮很好看。",
+      "en": "You ran plenty of orders, but little accidents ate the money. At least the moon was lovely."
+    }
+  },
+  {
+    "id": "end_safe_sound",
+    "priority": 40,
+    "when": "money >= 120000 && safety >= 90",
+    "title": {
+      "zh": "平安是福",
+      "en": "Safe and Sound"
+    },
+    "text": {
+      "zh": "钱没攒够，但头盔一直戴着，人也一直好好的。老张说这样就行。",
+      "en": "You fell short of the goal, but the helmet stayed on and you stayed fine. Guard Zhang says that's enough."
+    }
+  },
+  {
+    "id": "end_change_career",
+    "priority": 10,
+    "when": "money < 250000",
+    "title": {
+      "zh": "改行",
+      "en": "A New Line of Work"
+    },
+    "text": {
+      "zh": "这个月让你想明白了一些事。你把头盔挂在墙上，决定试试别的。",
+      "en": "This month taught you a few things. You hang the helmet on the wall and decide to try something else."
     }
   }
 ]

@@ -9,6 +9,9 @@
       "en": "Fu'an Arcade House"
     },
     "floors": 6,
+    "floorsVisible": 6,
+    "unitsPerFloor": 4,
+    "dupeDoors": [],
     "elevator": {
       "type": "none",
       "waitMin": [
@@ -17,6 +20,15 @@
       ]
     },
     "access": "none",
+    "accessName": {
+      "zh": "无门禁，木楼梯",
+      "en": "No gate, wooden stairs"
+    },
+    "trouble": {
+      "zh": "爬六层窄木梯，楼梯口堆满杂物",
+      "en": "Six flights of narrow wooden stairs, with boxes stacked at every landing"
+    },
+    "section": "sec_qilou_walkup",
     "mapPos": {
       "x": 12,
       "y": 7
@@ -24,9 +36,1019 @@
     "deliveries": [
       "handover",
       "doorstep"
-    ],
+    ]
+  },
+  {
+    "id": "bld_laojie_02",
+    "district": "laojie",
+    "street": "st_laojie_02",
+    "type": "qilou",
+    "name": {
+      "zh": "荔枝坊",
+      "en": "Lychee House"
+    },
+    "floors": 5,
+    "floorsVisible": 5,
+    "unitsPerFloor": 4,
+    "dupeDoors": [],
+    "elevator": {
+      "type": "none",
+      "waitMin": [
+        0,
+        0
+      ]
+    },
+    "access": "none",
+    "accessName": {
+      "zh": "无门禁",
+      "en": "No gate"
+    },
+    "trouble": {
+      "zh": "门牌是手写的，部分褪色",
+      "en": "Hand-painted door numbers, some faded"
+    },
+    "section": "sec_qilou_walkup",
+    "mapPos": {
+      "x": 18,
+      "y": 7
+    },
+    "deliveries": [
+      "handover",
+      "doorstep"
+    ]
+  },
+  {
+    "id": "bld_laojie_03",
+    "district": "laojie",
+    "street": "st_laojie_02",
+    "type": "qilou",
+    "name": {
+      "zh": "聚贤阁",
+      "en": "Juxian Pavilion"
+    },
+    "floors": 4,
+    "floorsVisible": 4,
+    "unitsPerFloor": 3,
+    "dupeDoors": [],
+    "elevator": {
+      "type": "none",
+      "waitMin": [
+        0,
+        0
+      ]
+    },
+    "access": "none",
+    "accessName": {
+      "zh": "无门禁，天井入口",
+      "en": "Courtyard entrance, no gate"
+    },
+    "trouble": {
+      "zh": "天井晾满衣服，要侧身过",
+      "en": "Laundry hangs across the courtyard, so you walk sideways"
+    },
+    "section": "sec_qilou_walkup",
+    "mapPos": {
+      "x": 24,
+      "y": 7
+    },
+    "deliveries": [
+      "handover",
+      "doorstep"
+    ]
+  },
+  {
+    "id": "bld_laojie_04",
+    "district": "laojie",
+    "street": "st_laojie_03",
+    "type": "qilou",
+    "name": {
+      "zh": "打铜楼",
+      "en": "Coppersmith House"
+    },
+    "floors": 3,
+    "floorsVisible": 3,
+    "unitsPerFloor": 4,
+    "dupeDoors": [],
+    "elevator": {
+      "type": "none",
+      "waitMin": [
+        0,
+        0
+      ]
+    },
+    "access": "none",
+    "accessName": {
+      "zh": "无门禁，窄楼梯",
+      "en": "No gate, very narrow stairs"
+    },
+    "trouble": {
+      "zh": "楼梯窄到餐箱要斜着拿",
+      "en": "Stairs so narrow the delivery box goes in sideways"
+    },
+    "section": "sec_qilou_walkup",
+    "mapPos": {
+      "x": 30,
+      "y": 7
+    },
+    "deliveries": [
+      "handover",
+      "doorstep"
+    ]
+  },
+  {
+    "id": "bld_laojie_05",
+    "district": "laojie",
+    "street": "st_laojie_01",
+    "type": "residence",
+    "name": {
+      "zh": "供销社宿舍",
+      "en": "Old Co-op Flats"
+    },
+    "floors": 6,
+    "floorsVisible": 6,
+    "unitsPerFloor": 4,
+    "dupeDoors": [],
+    "elevator": {
+      "type": "none",
+      "waitMin": [
+        0,
+        0
+      ]
+    },
+    "access": "guard_register",
+    "accessName": {
+      "zh": "门口有看门大爷登记",
+      "en": "Gatekeeper signs you in"
+    },
+    "trouble": {
+      "zh": "六楼没电梯，大爷要登记",
+      "en": "Six floors with no lift, and the gatekeeper wants your name"
+    },
+    "section": "sec_resi_walkup",
+    "mapPos": {
+      "x": 12,
+      "y": 13
+    },
+    "deliveries": [
+      "handover",
+      "doorstep",
+      "guardroom"
+    ]
+  },
+  {
+    "id": "bld_jinrong_01",
+    "district": "jinrong",
+    "street": "st_jinrong_01",
+    "type": "office",
+    "name": {
+      "zh": "临江中心 A 座",
+      "en": "Linjiang Center Tower A"
+    },
+    "floors": 30,
+    "floorsVisible": 7,
+    "unitsPerFloor": 8,
+    "dupeDoors": [],
+    "elevator": {
+      "type": "queue",
+      "waitMin": [
+        3,
+        9
+      ]
+    },
+    "access": "frontdesk",
+    "accessName": {
+      "zh": "前台登记 + 闸机",
+      "en": "Front desk sign-in and turnstile"
+    },
+    "trouble": {
+      "zh": "午高峰电梯排队，高区要换乘",
+      "en": "Lunch-hour elevator queue, with a transfer for high floors"
+    },
+    "section": "sec_tower_office",
+    "mapPos": {
+      "x": 10,
+      "y": 5
+    },
+    "deliveries": [
+      "handover",
+      "locker",
+      "guardroom"
+    ]
+  },
+  {
+    "id": "bld_jinrong_02",
+    "district": "jinrong",
+    "street": "st_jinrong_01",
+    "type": "office",
+    "name": {
+      "zh": "江湾科技大厦",
+      "en": "Jiangwan Tech Tower"
+    },
+    "floors": 22,
+    "floorsVisible": 7,
+    "unitsPerFloor": 8,
+    "dupeDoors": [],
+    "elevator": {
+      "type": "card",
+      "waitMin": [
+        2,
+        6
+      ]
+    },
+    "access": "visitor_code",
+    "accessName": {
+      "zh": "访客码 + 刷卡电梯",
+      "en": "Visitor code and card-reader lifts"
+    },
+    "trouble": {
+      "zh": "要对方发访客码才能上楼",
+      "en": "You need the guest to send a visitor code"
+    },
+    "section": "sec_tower_office",
+    "mapPos": {
+      "x": 18,
+      "y": 5
+    },
+    "deliveries": [
+      "handover",
+      "locker",
+      "guardroom"
+    ]
+  },
+  {
+    "id": "bld_jinrong_03",
+    "district": "jinrong",
+    "street": "st_jinrong_02",
+    "type": "office",
+    "name": {
+      "zh": "合众广场",
+      "en": "Hezhong Plaza"
+    },
+    "floors": 18,
+    "floorsVisible": 7,
+    "unitsPerFloor": 6,
+    "dupeDoors": [],
+    "elevator": {
+      "type": "normal",
+      "waitMin": [
+        1,
+        4
+      ]
+    },
+    "access": "frontdesk",
+    "accessName": {
+      "zh": "前台登记",
+      "en": "Front desk sign-in"
+    },
+    "trouble": {
+      "zh": "前台爱问「找哪家公司」",
+      "en": "The front desk always asks which company"
+    },
+    "section": "sec_tower_office",
+    "mapPos": {
+      "x": 26,
+      "y": 5
+    },
+    "deliveries": [
+      "handover",
+      "locker",
+      "guardroom"
+    ]
+  },
+  {
+    "id": "bld_jinrong_04",
+    "district": "jinrong",
+    "street": "st_jinrong_02",
+    "type": "office",
+    "name": {
+      "zh": "港务大厦",
+      "en": "Harbor Affairs Building"
+    },
+    "floors": 12,
+    "floorsVisible": 7,
+    "unitsPerFloor": 6,
+    "dupeDoors": [],
+    "elevator": {
+      "type": "normal",
+      "waitMin": [
+        1,
+        3
+      ]
+    },
+    "access": "frontdesk",
+    "accessName": {
+      "zh": "前台登记",
+      "en": "Front desk sign-in"
+    },
+    "trouble": {
+      "zh": "两部电梯一部常常在检修",
+      "en": "One of the two lifts is often under repair"
+    },
+    "section": "sec_tower_office",
+    "mapPos": {
+      "x": 10,
+      "y": 12
+    },
+    "deliveries": [
+      "handover",
+      "locker"
+    ]
+  },
+  {
+    "id": "bld_jinrong_05",
+    "district": "jinrong",
+    "street": "st_jinrong_01",
+    "type": "office",
+    "name": {
+      "zh": "云栈创客园",
+      "en": "Cloud Inn Maker Park"
+    },
+    "floors": 8,
+    "floorsVisible": 7,
+    "unitsPerFloor": 10,
+    "dupeDoors": [],
+    "elevator": {
+      "type": "normal",
+      "waitMin": [
+        0,
+        2
+      ]
+    },
+    "access": "none",
+    "accessName": {
+      "zh": "开放园区，无闸机",
+      "en": "Open campus, no turnstile"
+    },
+    "trouble": {
+      "zh": "楼层多，工位像迷宫",
+      "en": "Lots of rooms laid out like a maze"
+    },
+    "section": "sec_tower_office",
+    "mapPos": {
+      "x": 18,
+      "y": 12
+    },
+    "deliveries": [
+      "handover",
+      "locker"
+    ]
+  },
+  {
+    "id": "bld_cuihu_01",
+    "district": "cuihu",
+    "street": "st_cuihu_01",
+    "type": "residence",
+    "name": {
+      "zh": "听荷轩一期",
+      "en": "Lotus Court Phase 1"
+    },
+    "floors": 33,
     "floorsVisible": 7,
     "unitsPerFloor": 4,
-    "dupeDoors": []
+    "dupeDoors": [],
+    "elevator": {
+      "type": "card",
+      "waitMin": [
+        2,
+        5
+      ]
+    },
+    "access": "guard_register",
+    "accessName": {
+      "zh": "门禁 + 保安登记",
+      "en": "Gate and guard sign-in"
+    },
+    "trouble": {
+      "zh": "高层电梯要刷卡，单元门要按门铃",
+      "en": "Card-reader lifts and a buzzer at every block door"
+    },
+    "section": "sec_tower_resi",
+    "mapPos": {
+      "x": 10,
+      "y": 5
+    },
+    "deliveries": [
+      "handover",
+      "doorstep",
+      "locker",
+      "guardroom"
+    ]
+  },
+  {
+    "id": "bld_cuihu_02",
+    "district": "cuihu",
+    "street": "st_cuihu_02",
+    "type": "residence",
+    "name": {
+      "zh": "翠湖华庭",
+      "en": "Green Lake Residence"
+    },
+    "floors": 26,
+    "floorsVisible": 7,
+    "unitsPerFloor": 4,
+    "dupeDoors": [],
+    "elevator": {
+      "type": "card",
+      "waitMin": [
+        2,
+        5
+      ]
+    },
+    "access": "guard_register",
+    "accessName": {
+      "zh": "门禁 + 保安登记",
+      "en": "Gate and guard sign-in"
+    },
+    "trouble": {
+      "zh": "楼栋编号绕，A 栋在 C 栋后面",
+      "en": "Block letters are out of order, and Block A sits behind C"
+    },
+    "section": "sec_tower_resi",
+    "mapPos": {
+      "x": 18,
+      "y": 5
+    },
+    "deliveries": [
+      "handover",
+      "doorstep",
+      "locker",
+      "guardroom"
+    ]
+  },
+  {
+    "id": "bld_cuihu_03",
+    "district": "cuihu",
+    "street": "st_cuihu_02",
+    "type": "residence",
+    "name": {
+      "zh": "柳岸花园",
+      "en": "Willow Bank Garden"
+    },
+    "floors": 18,
+    "floorsVisible": 7,
+    "unitsPerFloor": 4,
+    "dupeDoors": [],
+    "elevator": {
+      "type": "normal",
+      "waitMin": [
+        1,
+        4
+      ]
+    },
+    "access": "door_bell",
+    "accessName": {
+      "zh": "单元门按门铃",
+      "en": "Buzz in at the block door"
+    },
+    "trouble": {
+      "zh": "小区里岔路多，路灯不亮",
+      "en": "Lots of side paths and a few dark lamps"
+    },
+    "section": "sec_tower_resi",
+    "mapPos": {
+      "x": 26,
+      "y": 5
+    },
+    "deliveries": [
+      "handover",
+      "doorstep",
+      "locker"
+    ]
+  },
+  {
+    "id": "bld_cuihu_04",
+    "district": "cuihu",
+    "street": "st_cuihu_03",
+    "type": "residence",
+    "name": {
+      "zh": "荷塘小筑",
+      "en": "Lotus Pond Lodge"
+    },
+    "floors": 11,
+    "floorsVisible": 7,
+    "unitsPerFloor": 4,
+    "dupeDoors": [],
+    "elevator": {
+      "type": "normal",
+      "waitMin": [
+        1,
+        3
+      ]
+    },
+    "access": "door_bell",
+    "accessName": {
+      "zh": "单元门按门铃",
+      "en": "Buzz in at the block door"
+    },
+    "trouble": {
+      "zh": "电梯慢，经常停在顶楼",
+      "en": "The lift is slow and likes to wait on the top floor"
+    },
+    "section": "sec_tower_resi",
+    "mapPos": {
+      "x": 10,
+      "y": 12
+    },
+    "deliveries": [
+      "handover",
+      "doorstep",
+      "locker"
+    ]
+  },
+  {
+    "id": "bld_cuihu_05",
+    "district": "cuihu",
+    "street": "st_cuihu_03",
+    "type": "residence",
+    "name": {
+      "zh": "听雨里",
+      "en": "Rain Listening Row"
+    },
+    "floors": 7,
+    "floorsVisible": 7,
+    "unitsPerFloor": 3,
+    "dupeDoors": [],
+    "elevator": {
+      "type": "none",
+      "waitMin": [
+        0,
+        0
+      ]
+    },
+    "access": "door_bell",
+    "accessName": {
+      "zh": "单元门按门铃",
+      "en": "Buzz in at the block door"
+    },
+    "trouble": {
+      "zh": "七层没电梯，快递柜在小区另一头",
+      "en": "Seven floors, no lift, and the locker is at the far end"
+    },
+    "section": "sec_resi_walkup",
+    "mapPos": {
+      "x": 18,
+      "y": 12
+    },
+    "deliveries": [
+      "handover",
+      "doorstep",
+      "locker"
+    ]
+  },
+  {
+    "id": "bld_xincun_01",
+    "district": "xincun",
+    "street": "st_xincun_01",
+    "type": "village",
+    "name": {
+      "zh": "阿福楼",
+      "en": "Afu House"
+    },
+    "floors": 7,
+    "floorsVisible": 7,
+    "unitsPerFloor": 6,
+    "dupeDoors": [
+      {
+        "floor": 3,
+        "door": "305",
+        "dupeOf": "503"
+      },
+      {
+        "floor": 5,
+        "door": "503",
+        "dupeOf": "305"
+      }
+    ],
+    "elevator": {
+      "type": "none",
+      "waitMin": [
+        0,
+        0
+      ]
+    },
+    "access": "none",
+    "accessName": {
+      "zh": "无门禁",
+      "en": "No gate"
+    },
+    "trouble": {
+      "zh": "楼距很近，对面阳台能握手",
+      "en": "The next building is close enough to shake hands across"
+    },
+    "section": "sec_handshake",
+    "mapPos": {
+      "x": 10,
+      "y": 5
+    },
+    "deliveries": [
+      "handover",
+      "doorstep"
+    ]
+  },
+  {
+    "id": "bld_xincun_02",
+    "district": "xincun",
+    "street": "st_xincun_01",
+    "type": "village",
+    "name": {
+      "zh": "兴隆楼",
+      "en": "Xinglong House"
+    },
+    "floors": 8,
+    "floorsVisible": 7,
+    "unitsPerFloor": 6,
+    "dupeDoors": [
+      {
+        "floor": 3,
+        "door": "305",
+        "dupeOf": "505"
+      },
+      {
+        "floor": 5,
+        "door": "505",
+        "dupeOf": "305"
+      }
+    ],
+    "elevator": {
+      "type": "none",
+      "waitMin": [
+        0,
+        0
+      ]
+    },
+    "access": "none",
+    "accessName": {
+      "zh": "无门禁",
+      "en": "No gate"
+    },
+    "trouble": {
+      "zh": "三层和五层有两个 305",
+      "en": "There are two 305s on different floors"
+    },
+    "section": "sec_handshake",
+    "mapPos": {
+      "x": 18,
+      "y": 5
+    },
+    "deliveries": [
+      "handover",
+      "doorstep"
+    ]
+  },
+  {
+    "id": "bld_xincun_03",
+    "district": "xincun",
+    "street": "st_xincun_02",
+    "type": "village",
+    "name": {
+      "zh": "永安楼",
+      "en": "Yong'an House"
+    },
+    "floors": 6,
+    "floorsVisible": 6,
+    "unitsPerFloor": 6,
+    "dupeDoors": [
+      {
+        "floor": 2,
+        "door": "202",
+        "dupeOf": "402"
+      },
+      {
+        "floor": 4,
+        "door": "402",
+        "dupeOf": "202"
+      }
+    ],
+    "elevator": {
+      "type": "none",
+      "waitMin": [
+        0,
+        0
+      ]
+    },
+    "access": "none",
+    "accessName": {
+      "zh": "无门禁",
+      "en": "No gate"
+    },
+    "trouble": {
+      "zh": "走廊堆杂物，还有一只爱看门的狗",
+      "en": "Cluttered corridors and a dog who guards the stairs"
+    },
+    "section": "sec_handshake",
+    "mapPos": {
+      "x": 10,
+      "y": 12
+    },
+    "deliveries": [
+      "handover",
+      "doorstep"
+    ]
+  },
+  {
+    "id": "bld_xincun_04",
+    "district": "xincun",
+    "street": "st_xincun_02",
+    "type": "village",
+    "name": {
+      "zh": "新民楼",
+      "en": "Xinmin House"
+    },
+    "floors": 5,
+    "floorsVisible": 5,
+    "unitsPerFloor": 6,
+    "dupeDoors": [
+      {
+        "floor": 2,
+        "door": "201",
+        "dupeOf": "401"
+      },
+      {
+        "floor": 4,
+        "door": "401",
+        "dupeOf": "201"
+      }
+    ],
+    "elevator": {
+      "type": "none",
+      "waitMin": [
+        0,
+        0
+      ]
+    },
+    "access": "none",
+    "accessName": {
+      "zh": "无门禁",
+      "en": "No gate"
+    },
+    "trouble": {
+      "zh": "定位偏到隔壁巷子",
+      "en": "The map pin lands in the next alley"
+    },
+    "section": "sec_handshake",
+    "mapPos": {
+      "x": 18,
+      "y": 12
+    },
+    "deliveries": [
+      "handover",
+      "doorstep"
+    ]
+  },
+  {
+    "id": "bld_xincun_05",
+    "district": "xincun",
+    "street": "st_xincun_01",
+    "type": "village",
+    "name": {
+      "zh": "聚福楼",
+      "en": "Jufu House"
+    },
+    "floors": 4,
+    "floorsVisible": 4,
+    "unitsPerFloor": 6,
+    "dupeDoors": [
+      {
+        "floor": 1,
+        "door": "102",
+        "dupeOf": "302"
+      },
+      {
+        "floor": 3,
+        "door": "302",
+        "dupeOf": "102"
+      }
+    ],
+    "elevator": {
+      "type": "none",
+      "waitMin": [
+        0,
+        0
+      ]
+    },
+    "access": "none",
+    "accessName": {
+      "zh": "无门禁",
+      "en": "No gate"
+    },
+    "trouble": {
+      "zh": "楼道没灯，手机信号一格",
+      "en": "Dark stairwell and one bar of signal"
+    },
+    "section": "sec_handshake",
+    "mapPos": {
+      "x": 26,
+      "y": 12
+    },
+    "deliveries": [
+      "handover",
+      "doorstep"
+    ]
+  },
+  {
+    "id": "bld_daxue_01",
+    "district": "daxue",
+    "street": "st_daxue_01",
+    "type": "campus",
+    "name": {
+      "zh": "学子苑 3 号宿舍",
+      "en": "Scholar Hall Dorm 3"
+    },
+    "floors": 6,
+    "floorsVisible": 6,
+    "unitsPerFloor": 10,
+    "dupeDoors": [],
+    "elevator": {
+      "type": "none",
+      "waitMin": [
+        0,
+        0
+      ]
+    },
+    "access": "dorm_aunt",
+    "accessName": {
+      "zh": "宿管阿姨在门口收外卖",
+      "en": "The dorm aunt takes deliveries at the door"
+    },
+    "trouble": {
+      "zh": "不让进楼，要在楼下等同学",
+      "en": "No entry, so you wait downstairs for the student"
+    },
+    "section": "sec_campus_dorm",
+    "mapPos": {
+      "x": 10,
+      "y": 5
+    },
+    "deliveries": [
+      "locker",
+      "guardroom",
+      "handover"
+    ]
+  },
+  {
+    "id": "bld_daxue_02",
+    "district": "daxue",
+    "street": "st_daxue_02",
+    "type": "market",
+    "name": {
+      "zh": "望江夜市",
+      "en": "Riverview Night Market"
+    },
+    "floors": 1,
+    "floorsVisible": 1,
+    "unitsPerFloor": 10,
+    "dupeDoors": [],
+    "elevator": {
+      "type": "none",
+      "waitMin": [
+        0,
+        0
+      ]
+    },
+    "access": "none",
+    "accessName": {
+      "zh": "步行摊区",
+      "en": "Walking-only stalls"
+    },
+    "trouble": {
+      "zh": "摊位多，人挤人，地址是「红灯笼后面」",
+      "en": "Packed stalls, and the address is \"behind the red lantern\""
+    },
+    "section": "sec_market_stalls",
+    "mapPos": {
+      "x": 18,
+      "y": 5
+    },
+    "deliveries": [
+      "handover"
+    ]
+  },
+  {
+    "id": "bld_daxue_03",
+    "district": "daxue",
+    "street": "st_daxue_01",
+    "type": "village",
+    "name": {
+      "zh": "学府村 12 号",
+      "en": "Scholar Village No. 12"
+    },
+    "floors": 6,
+    "floorsVisible": 6,
+    "unitsPerFloor": 6,
+    "dupeDoors": [
+      {
+        "floor": 2,
+        "door": "204",
+        "dupeOf": "404"
+      },
+      {
+        "floor": 4,
+        "door": "404",
+        "dupeOf": "204"
+      }
+    ],
+    "elevator": {
+      "type": "none",
+      "waitMin": [
+        0,
+        0
+      ]
+    },
+    "access": "none",
+    "accessName": {
+      "zh": "无门禁",
+      "en": "No gate"
+    },
+    "trouble": {
+      "zh": "合租房，门口一排拖鞋分不清是谁家",
+      "en": "A row of slippers outside, and nobody knows whose door is whose"
+    },
+    "section": "sec_handshake",
+    "mapPos": {
+      "x": 10,
+      "y": 12
+    },
+    "deliveries": [
+      "handover",
+      "doorstep"
+    ]
+  },
+  {
+    "id": "bld_daxue_04",
+    "district": "daxue",
+    "street": "st_daxue_02",
+    "type": "village",
+    "name": {
+      "zh": "学府村 18 号",
+      "en": "Scholar Village No. 18"
+    },
+    "floors": 5,
+    "floorsVisible": 5,
+    "unitsPerFloor": 6,
+    "dupeDoors": [],
+    "elevator": {
+      "type": "none",
+      "waitMin": [
+        0,
+        0
+      ]
+    },
+    "access": "none",
+    "accessName": {
+      "zh": "无门禁",
+      "en": "No gate"
+    },
+    "trouble": {
+      "zh": "楼下是自行车停放区，推车穿行",
+      "en": "Bike parking at the bottom, so you thread through on foot"
+    },
+    "section": "sec_handshake",
+    "mapPos": {
+      "x": 18,
+      "y": 12
+    },
+    "deliveries": [
+      "handover",
+      "doorstep"
+    ]
+  },
+  {
+    "id": "bld_daxue_05",
+    "district": "daxue",
+    "street": "st_daxue_02",
+    "type": "village",
+    "name": {
+      "zh": "学府村 21 号",
+      "en": "Scholar Village No. 21"
+    },
+    "floors": 7,
+    "floorsVisible": 7,
+    "unitsPerFloor": 6,
+    "dupeDoors": [],
+    "elevator": {
+      "type": "none",
+      "waitMin": [
+        0,
+        0
+      ]
+    },
+    "access": "none",
+    "accessName": {
+      "zh": "无门禁",
+      "en": "No gate"
+    },
+    "trouble": {
+      "zh": "房东把门牌写在了窗台上",
+      "en": "The landlord painted the numbers on the windowsills"
+    },
+    "section": "sec_handshake",
+    "mapPos": {
+      "x": 26,
+      "y": 12
+    },
+    "deliveries": [
+      "handover",
+      "doorstep"
+    ]
   }
 ]

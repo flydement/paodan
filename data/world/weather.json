@@ -1,13 +1,72 @@
 [
   {
     "id": "wx_sunny",
-    "name": { "zh": "晴", "en": "Sunny" },
-    "speedMul": 1.0,
-    "batteryMul": 1.0,
-    "staminaMul": 1.0,
+    "name": {
+      "zh": "晴",
+      "en": "Sunny"
+    },
+    "speedMul": 1,
+    "batteryMul": 1,
+    "staminaMul": 1,
     "slipChance": 0,
-    "orderBoost": 1.0,
+    "orderBoost": 1,
     "rain": false,
     "weight": 5
+  },
+  {
+    "id": "wx_rain_light",
+    "name": {
+      "zh": "小雨",
+      "en": "Light Rain"
+    },
+    "speedMul": 0.95,
+    "batteryMul": 1.05,
+    "staminaMul": 1.05,
+    "slipChance": 0.05,
+    "orderBoost": 1.15,
+    "rain": true,
+    "weight": 2
+  },
+  {
+    "id": "wx_rain_heavy",
+    "name": {
+      "zh": "暴雨",
+      "en": "Heavy Rain"
+    },
+    "speedMul": 0.8,
+    "batteryMul": 1.15,
+    "staminaMul": 1.15,
+    "slipChance": 0.15,
+    "orderBoost": 1.3,
+    "rain": true,
+    "weight": 1
+  },
+  {
+    "id": "wx_heat",
+    "name": {
+      "zh": "热浪",
+      "en": "Heat Wave"
+    },
+    "speedMul": 1,
+    "batteryMul": 1.1,
+    "staminaMul": 1.3,
+    "slipChance": 0,
+    "orderBoost": 1.05,
+    "rain": false,
+    "weight": 1.5
+  },
+  {
+    "id": "wx_typhoon_warn",
+    "name": {
+      "zh": "台风预警",
+      "en": "Typhoon Warning"
+    },
+    "speedMul": 0.7,
+    "batteryMul": 1.2,
+    "staminaMul": 1.25,
+    "slipChance": 0.25,
+    "orderBoost": 1.4,
+    "rain": true,
+    "weight": 0.5
   }
 ]
