@@ -13,7 +13,12 @@ const run = (mut, opts) => {
 const evt = (l) => l.byFile['data/events/delivery.json'][0];
 
 test('sample data is valid', () => assert.deepEqual(validateBundle(loadAllNode()).errors, []));
-test('--strict turns count shortfalls into errors', () => assert.ok(validateBundle(loadAllNode(), { strict: true }).errors.some((e) => e.startsWith('count:'))));
+test('--strict turns count shortfalls into errors', () => {
+  const short = (opts) => run((l) => { l.bundle.endings.pop(); }, opts); // 8 endings -> 7
+  assert.ok(short({ strict: true }).errors.some((e) => e.startsWith('count:')));
+  assert.ok(!short({}).errors.some((e) => e.startsWith('count:')));
+  assert.ok(!validateBundle(loadAllNode(), { strict: true }).errors.some((e) => e.startsWith('count:')));
+});
 test('rejects bad when expression', () => assert.ok(run((l) => { evt(l).when = 'eval(1)'; }).errors.some((e) => /bad expression/.test(e))));
 test('rejects non-whitelisted effect', () => assert.ok(run((l) => { evt(l).options[0].effects.push({ k: 'hp', d: 1 }); }).errors.some((e) => /not whitelisted/.test(e))));
 test('rejects empty en text', () => assert.ok(run((l) => { evt(l).title.en = ' '; }).errors.length > 0));
