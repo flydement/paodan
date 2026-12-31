@@ -49,19 +49,19 @@ function build(d) {
   const lots = [], shops = []; const doorLinks = [];
   const cells = []; for (let cy = 0; cy < 2; cy++) for (let cx = 0; cx < 3; cx++) cells.push([cx, cy]);
   cells.forEach(([cx, cy], i) => {
-    const xm = Math.floor((XS[cx] + XS[cx + 1]) / 2), y0 = YS[cy];
+    // doors/shops face SOUTH onto the cell's bottom road (row cy+1); lot = 7x4 tiles above it, door tile 2 above the road
+    const xm = Math.floor((XS[cx] + XS[cx + 1]) / 2), yb = YS[cy + 1];
     const id = i < 5 ? nid(`b${pad(i + 1)}`) : nid('swap');
-    const node = addNode({ id, x: xm, y: y0 + 2, kind: i < 5 ? 'building' : 'swapStation', ref: i < 5 ? `bld_${d}_${pad(i + 1)}` : `swap_${d}_01` });
-    const sid = nid(`s${pad(i + 1)}`); const s = addNode({ id: sid, x: xm, y: y0, kind: 'junction' });
-    addIns(cy, cx, xm, s); doorLinks.push([sid, id]);
-    if (i < 5) lots.push({ ref: node.ref, type: R.lotTypes[i], x: xm - 3, y: y0 + 3, w: 7, h: 4, door: [xm, y0 + 2] });
-    else lots.push({ ref: node.ref, type: 'swap', x: xm - 1, y: y0 + 3, w: 3, h: 2, door: [xm, y0 + 2] });
-    // shop on the cell's bottom road
-    const yb = YS[cy + 1], sx = XS[cx] + 3; const m = addNode({ id: nid(`m${pad(i + 1)}`), x: sx, y: yb, kind: 'merchant', ref: `mch_${d}_${pad(i + 1)}` });
+    const node = addNode({ id, x: xm, y: yb - 2, kind: i < 5 ? 'building' : 'swapStation', ref: i < 5 ? `bld_${d}_${pad(i + 1)}` : `swap_${d}_01` });
+    const sid = nid(`s${pad(i + 1)}`); const s = addNode({ id: sid, x: xm, y: yb, kind: 'junction' });
+    addIns(cy + 1, cx, xm, s); doorLinks.push([sid, id]);
+    if (i < 5) lots.push({ ref: node.ref, type: R.lotTypes[i], x: xm - 3, y: yb - 6, w: 7, h: 4, door: [xm, yb - 2] });
+    else lots.push({ ref: node.ref, type: 'swap', x: xm - 1, y: yb - 4, w: 3, h: 2, door: [xm, yb - 2] });
+    const sx = XS[cx] + 3; const m = addNode({ id: nid(`m${pad(i + 1)}`), x: sx, y: yb, kind: 'merchant', ref: `mch_${d}_${pad(i + 1)}` });
     addIns(cy + 1, cx, sx, m); shops.push({ ref: m.ref, x: sx - 1, y: yb - 2, w: 3, h: 2 });
   });
   // bike racks (shared bikes) on top & bottom roads, middle segment
-  const racks = [[0, 1, XS[1] + 3], [2, 0, XS[0] + 8]];
+  const racks = [[0, 1, XS[1] + 3], [0, 2, XS[2] + 3]];
   racks.forEach(([r, c, x], i) => { if (d === 'daxue' && false) return; const n = addNode({ id: nid(`bike${i + 1}`), x, y: YS[r], kind: 'parkSpot', parkSpot: true, bikeRack: true }); addIns(r, c, x, n); });
   // horizontal roads
   for (let r = 0; r < 3; r++) for (let c = 0; c < 3; c++) {
@@ -100,7 +100,7 @@ function build(d) {
   }
   for (const l of lots) for (let y = l.y; y < l.y + l.h; y++) for (let x = l.x; x < l.x + l.w; x++) set(x, y, l.type === 'swap' ? 's' : 'b', true);
   for (const s of shops) for (let y = s.y; y < s.y + s.h; y++) for (let x = s.x; x < s.x + s.w; x++) set(x, y, 'b', true);
-  if (d === 'cuihu') for (let y = 15; y <= 19; y++) for (let x = 29; x <= 34; x++) if (t[y][x] === 'g') t[y][x] = '~'; // pond beside swap cell
+  if (d === 'cuihu') for (let y = 15; y <= 18; y++) for (let x = 33; x <= 35; x++) if (t[y][x] === 'g') t[y][x] = '~'; // pond beside swap cell
   return {
     district: d, tileSize: 16, width: W, height: H, modes: ALL.slice(),
     legend: { '.': 'ground', '=': 'road', a: 'alley', p: 'plaza', g: 'grass', '~': 'water', b: 'building', s: 'swapStation' },

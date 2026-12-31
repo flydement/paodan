@@ -23,23 +23,23 @@
   "gggggggggggggg=ggggggggggggggggggggggggg",
   "gggggggggggggg=ggggggggggggggggggggggggg",
   "ggg==================================ggg",
-  "ggg=ggggagggggaggggagggggaggggaggggg=ggg",
-  "ggg=ggggagggggaggggagggggaggggaggggg=ggg",
+  "ggg=ggggggggggaggggggggggagggggggggg=ggg",
+  "ggg=ggggggggggaggggggggggagggggggggg=ggg",
   "ggg=gbbbbbbbggagbbbbbbbggagbbbbbbbgg=ggg",
   "ggg=gbbbbbbbggagbbbbbbbggagbbbbbbbgg=ggg",
   "ggg=gbbbbbbbggagbbbbbbbggagbbbbbbbgg=ggg",
   "ggg=gbbbbbbbggagbbbbbbbggagbbbbbbbgg=ggg",
-  "ggg=gbbbggggggagbbbggggggagbbbgggggg=ggg",
-  "ggg=gbbbggggggagbbbggggggagbbbgggggg=ggg",
+  "ggg=gbbbagggggagbbbagggggagbbbaggggg=ggg",
+  "ggg=gbbbagggggagbbbagggggagbbbaggggg=ggg",
   "ggg=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa====",
-  "ggg=ggggagggggaggggagggggaggggaggggg=ggg",
-  "ggg=ggggagggggaggggagggggaggggaggggg=ggg",
-  "ggg=gbbbbbbbggagbbbbbbbggagggsss~~~g=ggg",
-  "ggg=gbbbbbbbggagbbbbbbbggagggsss~~~g=ggg",
-  "ggg=gbbbbbbbggagbbbbbbbggaggg~~~~~~g=ggg",
-  "ggg=gbbbbbbbggagbbbbbbbggaggg~~~~~~g=ggg",
-  "ggg=gbbbggggggagbbbggggggagbbb~~~~~g=ggg",
-  "ggg=gbbbggggggagbbbggggggagbbbgggggg=ggg",
+  "ggg=ggggggggggaggggggggggagggggggggg=ggg",
+  "ggg=ggggggggggaggggggggggagggggggggg=ggg",
+  "ggg=gbbbbbbbggagbbbbbbbggaggggggg~~~=ggg",
+  "ggg=gbbbbbbbggagbbbbbbbggaggggggg~~~=ggg",
+  "ggg=gbbbbbbbggagbbbbbbbggagggsssg~~~=ggg",
+  "ggg=gbbbbbbbggagbbbbbbbggagggsssg~~~=ggg",
+  "ggg=gbbbagggggagbbbagggggagbbbaggggg=ggg",
+  "ggg=gbbbagggggagbbbagggggagbbbaggggg=ggg",
   "ggg==================================ggg",
   "gggggggggggggg=ggggggggggggggggggggggggg",
   "gggggggggggggg=ggggggggggggggggggggggggg",
@@ -131,14 +131,14 @@
   {
    "id": "n_cuihu_b01",
    "x": 8,
-   "y": 5,
+   "y": 10,
    "kind": "building",
    "ref": "bld_cuihu_01"
   },
   {
    "id": "n_cuihu_s01",
    "x": 8,
-   "y": 3,
+   "y": 12,
    "kind": "junction"
   },
   {
@@ -151,14 +151,14 @@
   {
    "id": "n_cuihu_b02",
    "x": 19,
-   "y": 5,
+   "y": 10,
    "kind": "building",
    "ref": "bld_cuihu_02"
   },
   {
    "id": "n_cuihu_s02",
    "x": 19,
-   "y": 3,
+   "y": 12,
    "kind": "junction"
   },
   {
@@ -171,14 +171,14 @@
   {
    "id": "n_cuihu_b03",
    "x": 30,
-   "y": 5,
+   "y": 10,
    "kind": "building",
    "ref": "bld_cuihu_03"
   },
   {
    "id": "n_cuihu_s03",
    "x": 30,
-   "y": 3,
+   "y": 12,
    "kind": "junction"
   },
   {
@@ -191,14 +191,14 @@
   {
    "id": "n_cuihu_b04",
    "x": 8,
-   "y": 14,
+   "y": 19,
    "kind": "building",
    "ref": "bld_cuihu_04"
   },
   {
    "id": "n_cuihu_s04",
    "x": 8,
-   "y": 12,
+   "y": 21,
    "kind": "junction"
   },
   {
@@ -211,14 +211,14 @@
   {
    "id": "n_cuihu_b05",
    "x": 19,
-   "y": 14,
+   "y": 19,
    "kind": "building",
    "ref": "bld_cuihu_05"
   },
   {
    "id": "n_cuihu_s05",
    "x": 19,
-   "y": 12,
+   "y": 21,
    "kind": "junction"
   },
   {
@@ -231,14 +231,14 @@
   {
    "id": "n_cuihu_swap",
    "x": 30,
-   "y": 14,
+   "y": 19,
    "kind": "swapStation",
    "ref": "swap_cuihu_01"
   },
   {
    "id": "n_cuihu_s06",
    "x": 30,
-   "y": 12,
+   "y": 21,
    "kind": "junction"
   },
   {
@@ -258,8 +258,8 @@
   },
   {
    "id": "n_cuihu_bike2",
-   "x": 11,
-   "y": 21,
+   "x": 28,
+   "y": 3,
    "kind": "parkSpot",
    "parkSpot": true,
    "bikeRack": true
@@ -292,20 +292,8 @@
  "edges": [
   {
    "a": "n_cuihu_gate",
-   "b": "n_cuihu_s01",
-   "len": 5,
-   "modes": [
-    "ebike",
-    "bike",
-    "walk"
-   ],
-   "oneway": false,
-   "tags": []
-  },
-  {
-   "a": "n_cuihu_s01",
    "b": "n_cuihu_j01",
-   "len": 6,
+   "len": 11,
    "modes": [
     "ebike",
     "bike",
@@ -328,20 +316,8 @@
   },
   {
    "a": "n_cuihu_bike1",
-   "b": "n_cuihu_s02",
-   "len": 2,
-   "modes": [
-    "ebike",
-    "bike",
-    "walk"
-   ],
-   "oneway": false,
-   "tags": []
-  },
-  {
-   "a": "n_cuihu_s02",
    "b": "n_cuihu_j02",
-   "len": 6,
+   "len": 8,
    "modes": [
     "ebike",
     "bike",
@@ -352,8 +328,8 @@
   },
   {
    "a": "n_cuihu_j02",
-   "b": "n_cuihu_s03",
-   "len": 5,
+   "b": "n_cuihu_bike2",
+   "len": 3,
    "modes": [
     "ebike",
     "bike",
@@ -363,9 +339,9 @@
    "tags": []
   },
   {
-   "a": "n_cuihu_s03",
+   "a": "n_cuihu_bike2",
    "b": "n_cuihu_j03",
-   "len": 6,
+   "len": 8,
    "modes": [
     "ebike",
     "bike",
@@ -389,7 +365,7 @@
   },
   {
    "a": "n_cuihu_m01",
-   "b": "n_cuihu_s04",
+   "b": "n_cuihu_s01",
    "len": 2,
    "modes": [
     "bike",
@@ -401,7 +377,7 @@
    ]
   },
   {
-   "a": "n_cuihu_s04",
+   "a": "n_cuihu_s01",
    "b": "n_cuihu_j11",
    "len": 6,
    "modes": [
@@ -428,7 +404,7 @@
   },
   {
    "a": "n_cuihu_m02",
-   "b": "n_cuihu_s05",
+   "b": "n_cuihu_s02",
    "len": 2,
    "modes": [
     "bike",
@@ -440,7 +416,7 @@
    ]
   },
   {
-   "a": "n_cuihu_s05",
+   "a": "n_cuihu_s02",
    "b": "n_cuihu_j12",
    "len": 6,
    "modes": [
@@ -467,7 +443,7 @@
   },
   {
    "a": "n_cuihu_m03",
-   "b": "n_cuihu_s06",
+   "b": "n_cuihu_s03",
    "len": 2,
    "modes": [
     "bike",
@@ -479,7 +455,7 @@
    ]
   },
   {
-   "a": "n_cuihu_s06",
+   "a": "n_cuihu_s03",
    "b": "n_cuihu_j13",
    "len": 6,
    "modes": [
@@ -505,8 +481,8 @@
   },
   {
    "a": "n_cuihu_m04",
-   "b": "n_cuihu_bike2",
-   "len": 5,
+   "b": "n_cuihu_s04",
+   "len": 2,
    "modes": [
     "ebike",
     "bike",
@@ -516,9 +492,9 @@
    "tags": []
   },
   {
-   "a": "n_cuihu_bike2",
+   "a": "n_cuihu_s04",
    "b": "n_cuihu_j21",
-   "len": 3,
+   "len": 6,
    "modes": [
     "ebike",
     "bike",
@@ -541,8 +517,20 @@
   },
   {
    "a": "n_cuihu_m05",
+   "b": "n_cuihu_s05",
+   "len": 2,
+   "modes": [
+    "ebike",
+    "bike",
+    "walk"
+   ],
+   "oneway": false,
+   "tags": []
+  },
+  {
+   "a": "n_cuihu_s05",
    "b": "n_cuihu_j22",
-   "len": 8,
+   "len": 6,
    "modes": [
     "ebike",
     "bike",
@@ -565,8 +553,20 @@
   },
   {
    "a": "n_cuihu_m06",
+   "b": "n_cuihu_s06",
+   "len": 2,
+   "modes": [
+    "ebike",
+    "bike",
+    "walk"
+   ],
+   "oneway": false,
+   "tags": []
+  },
+  {
+   "a": "n_cuihu_s06",
    "b": "n_cuihu_j23",
-   "len": 8,
+   "len": 6,
    "modes": [
     "ebike",
     "bike",
@@ -806,7 +806,7 @@
    "h": 4,
    "door": [
     8,
-    5
+    10
    ]
   },
   {
@@ -818,7 +818,7 @@
    "h": 4,
    "door": [
     19,
-    5
+    10
    ]
   },
   {
@@ -830,7 +830,7 @@
    "h": 4,
    "door": [
     30,
-    5
+    10
    ]
   },
   {
@@ -842,7 +842,7 @@
    "h": 4,
    "door": [
     8,
-    14
+    19
    ]
   },
   {
@@ -854,19 +854,19 @@
    "h": 4,
    "door": [
     19,
-    14
+    19
    ]
   },
   {
    "ref": "swap_cuihu_01",
    "type": "swap",
    "x": 29,
-   "y": 15,
+   "y": 17,
    "w": 3,
    "h": 2,
    "door": [
     30,
-    14
+    19
    ]
   }
  ],
