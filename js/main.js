@@ -10,7 +10,8 @@ import { loadSettings } from './ui/store.js';
 import { t, setLang } from './i18n/i18n.js';
 
 async function boot() {
-  const { data, maps, palettes } = await loadAll();
+  const { data: bundle, maps, palettes } = await loadAll();
+  const data = { ...bundle, maps }; // engine routes on the parsed map graph (handover/engine.md)
   const q = new URLSearchParams(location.search);
   const settings = loadSettings(); setLang(settings.lang); document.documentElement.lang = settings.lang;
   document.title = `${t('app.title')} · ${t('app.titleEn')}`;
@@ -42,9 +43,10 @@ async function boot() {
   canvas.addEventListener('contextmenu', (e) => e.preventDefault());
   addEventListener('keydown', (e) => { audio.unlock(); if (e.repeat && e.code !== 'ArrowDown' && e.code !== 'ArrowUp') return; if (ui.key(e.code)) e.preventDefault(); });
   let last = performance.now(); let warned = false;
+  const speed = Math.min(Math.max(Number(q.get('speed')) || 1, 1), 200); // ?speed=N fast-forwards the real engine (testing)
   const frame = (now) => {
     const live = ui.game(); // ui replaces the game on new/load
-    live.tick(Math.min(now - last, 100)); last = now; // clock only; no gameplay logic here
+    live.tick(Math.min(now - last, 100) * speed); last = now; // clock only; no gameplay logic here
     const s = live.getState();
     let pal;
     try { pal = renderer.render(s, now); } catch (e) { if (!warned) { console.error('renderer failed', e); warned = true; } pal = null; }

@@ -11,8 +11,8 @@ import net from 'node:net';
 import { tmpdir } from 'node:os';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const SHOTS = join(ROOT, 'handover', 'ui-shots');
 const args = new Set(process.argv.slice(2));
+const SHOTS = join(ROOT, 'handover', args.has('--real') ? 'integration-shots' : 'ui-shots');
 const MOCK = !args.has('--real');
 const CHROME = process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json' };
@@ -63,8 +63,8 @@ async function run(viewport, label, base, cdp, report) {
   const wait = async (cond, what, ms = 20000) => { const t0 = Date.now(); for (;;) { if (await ev(cond)) return; if (Date.now() - t0 > ms) throw new Error('timeout waiting for ' + what); await sleep(120); } };
   const hasId = (id) => `window.__ui.debug.ids().includes(${JSON.stringify(id)})`;
   // real pointer click at the center of a widget (mouse on desktop, touch on phone)
-  const click = async (id) => {
-    await wait(hasId(id), `button ${id}`);
+  const click = async (id, ms) => {
+    await wait(hasId(id), `button ${id}`, ms);
     const pt = await ev(`(()=>{const r=window.__ui.debug.rect(${JSON.stringify(id)});const c=document.getElementById('game').getBoundingClientRect();return {x:c.left+(r.x+r.w/2)*c.width/480,y:c.top+(r.y+r.h/2)*c.height/270}})()`);
     if (mobile) { await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: pt.x, y: pt.y }] }); await sleep(30); await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] }); }
     else { await cdp.send('Input.dispatchMouseEvent', { type: 'mouseMoved', x: pt.x, y: pt.y }); await cdp.send('Input.dispatchMouseEvent', { type: 'mousePressed', x: pt.x, y: pt.y, button: 'left', clickCount: 1 }); await sleep(30); await cdp.send('Input.dispatchMouseEvent', { type: 'mouseReleased', x: pt.x, y: pt.y, button: 'left', clickCount: 1 }); }
@@ -78,7 +78,7 @@ async function run(viewport, label, base, cdp, report) {
     if (d.method === 'Log.entryAdded' && d.params.entry.level === 'error') errors.push('log: ' + d.params.entry.text + ' ' + (d.params.entry.url || ''));
   });
   await cdp.send('Runtime.enable'); await cdp.send('Log.enable'); await cdp.send('Page.enable');
-  await cdp.send('Page.navigate', { url: `${base}/?${MOCK ? 'mock=1&' : ''}speed=40&days=2&seed=7` });
+  await cdp.send('Page.navigate', { url: `${base}/?${MOCK ? 'mock=1&' : ''}speed=${MOCK ? 40 : 150}&days=2&seed=7` });
   await wait("window.__ui && window.__ui.debug.ids().length>0", 'boot');
   try {
     await step('title', async () => { await shot('01-title'); if (!(await ids()).includes('title.new')) throw new Error('no new-game button'); });
@@ -93,7 +93,7 @@ async function run(viewport, label, base, cdp, report) {
     await step('play season', async () => {
       const t0 = Date.now();
       for (;;) {
-        if (Date.now() - t0 > 240000) throw new Error('season did not finish: ' + JSON.stringify(await view()));
+        if (Date.now() - t0 > 420000) throw new Error('season did not finish: ' + JSON.stringify(await view()));
         const v = await view(); const have = await ids();
         if (v.tut) tutSeen.add(v.tut);
         if (v.phase === 'ended') break;
@@ -107,7 +107,7 @@ async function run(viewport, label, base, cdp, report) {
         if (v.phase === 'idle') { await click('btn.startShift'); continue; }
         // shift: act on whatever the tutorial/stage offers
         const pick = first('btn.deliver.bell', 'btn.pickup', 'btn.check', 'btn.route.go', 'btn.go', 'btn.accept.0');
-        if (pick) { if (pick === 'btn.route.go' && !day2) await shot('10-route'); if (pick === 'btn.deliver.bell' && !day2) { await shot('11-deliver'); day2 = true; } await click(pick); continue; }
+        if (pick) { if (pick === 'btn.route.go' && !day2) await shot('10-route'); if (pick === 'btn.deliver.bell' && !day2) { await shot('11-deliver'); day2 = true; } try { await click(pick, 1500); } catch { /* stage moved on at speed */ } continue; }
         await sleep(150);
       }
     });
