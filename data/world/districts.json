@@ -76,7 +76,7 @@
     },
     "desc": {
       "zh": "住宅小区，门禁、登记、楼栋多，电梯要刷卡。",
-      "en": "Gated housing estates. Access cards, sign-ins, many blocks."
+      "en": "Gated housing complexes. Access cards, sign-ins, many blocks."
     },
     "vehicles": {
       "ebike": true,

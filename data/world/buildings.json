@@ -162,7 +162,7 @@
     "type": "residence",
     "name": {
       "zh": "供销社宿舍",
-      "en": "Old Co-op Flats"
+      "en": "Old Co-op Apartments"
     },
     "floors": 6,
     "floorsVisible": 6,
@@ -182,7 +182,7 @@
     },
     "trouble": {
       "zh": "六楼没电梯，大爷要登记",
-      "en": "Six floors with no lift, and the gatekeeper wants your name"
+      "en": "Six floors with no elevator, and the gatekeeper wants your name"
     },
     "section": "sec_resi_walkup",
     "mapPos": {
@@ -258,7 +258,7 @@
     "access": "visitor_code",
     "accessName": {
       "zh": "访客码 + 刷卡电梯",
-      "en": "Visitor code and card-reader lifts"
+      "en": "Visitor code and card-reader elevators"
     },
     "trouble": {
       "zh": "要对方发访客码才能上楼",
@@ -301,7 +301,7 @@
       "en": "Front desk sign-in"
     },
     "trouble": {
-      "zh": "前台爱问「找哪家公司」",
+      "zh": "前台爱问“找哪家公司”",
       "en": "The front desk always asks which company"
     },
     "section": "sec_tower_office",
@@ -342,7 +342,7 @@
     },
     "trouble": {
       "zh": "两部电梯一部常常在检修",
-      "en": "One of the two lifts is often under repair"
+      "en": "One of the two elevators is often under repair"
     },
     "section": "sec_tower_office",
     "mapPos": {
@@ -420,7 +420,7 @@
     },
     "trouble": {
       "zh": "高层电梯要刷卡，单元门要按门铃",
-      "en": "Card-reader lifts and a buzzer at every block door"
+      "en": "Card-reader elevators and a buzzer at every block door"
     },
     "section": "sec_tower_resi",
     "mapPos": {
@@ -542,7 +542,7 @@
     },
     "trouble": {
       "zh": "电梯慢，经常停在顶楼",
-      "en": "The lift is slow and likes to wait on the top floor"
+      "en": "The elevator is slow and likes to wait on the top floor"
     },
     "section": "sec_tower_resi",
     "mapPos": {
@@ -582,7 +582,7 @@
     },
     "trouble": {
       "zh": "七层没电梯，快递柜在小区另一头",
-      "en": "Seven floors, no lift, and the locker is at the far end"
+      "en": "Seven floors, no elevator, and the locker is at the far end"
     },
     "section": "sec_resi_walkup",
     "mapPos": {
@@ -911,7 +911,7 @@
       "en": "Walking-only stalls"
     },
     "trouble": {
-      "zh": "摊位多，人挤人，地址是「红灯笼后面」",
+      "zh": "摊位多，人挤人，地址是“红灯笼后面”",
       "en": "Packed stalls, and the address is \"behind the red lantern\""
     },
     "section": "sec_market_stalls",

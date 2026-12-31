@@ -7,7 +7,7 @@
     },
     "desc": {
       "zh": "嘴硬心软的小区保安，总说“登记，登记”。",
-      "en": "A gruff, soft-hearted estate guard who always says \"sign in, please.\""
+      "en": "A gruff, soft-hearted complex guard who always says \"sign in, please.\""
     },
     "building": "bld_cuihu_01",
     "favoriteDishes": [
@@ -54,8 +54,8 @@
       {
         "stage": "finale",
         "text": {
-          "zh": "赛季末，老张把小区的快递代收点钥匙交给你一把：“以后晚了就放这儿，我替你收着。”本子上你的名字，他自己描了一遍。",
-          "en": "At the end of the season Zhang gives you a spare key to the parcel room. \"If you're late, leave it here, I'll keep it.\" He has traced your name in the book himself."
+          "zh": "赛季末，老张在登记本上给你留了一行：“以后晚了，放这儿，我替你收着。”你的名字，他自己描了一遍。",
+          "en": "At the end of the season Zhang leaves a line for you in the book: \"If you're late, leave it here, I'll keep it.\" He has traced your name in the book himself."
         }
       }
     ],
@@ -308,8 +308,8 @@
       {
         "stage": "after_ch1",
         "text": {
-          "zh": "她留你在门口等她找零钱。零钱是用一块旧手帕包着的，一枚一枚数给你，数得很认真。",
-          "en": "She makes you wait while she finds change, wrapped in an old handkerchief. She counts the coins out slowly and carefully."
+          "zh": "她把一枚旧硬币用旧手帕包好，非要塞给你当小费。她包得很认真，包了三层。",
+          "en": "She wraps an old coin in an old handkerchief and insists you take it as a tip. She wraps it carefully, three layers deep."
         }
       },
       {
@@ -322,8 +322,8 @@
       {
         "stage": "finale",
         "text": {
-          "zh": "赛季末她给了你一小罐自己做的萝卜干：“带着，路上吃。”罐子很沉，你推辞不掉，只好点头收下。",
-          "en": "At the end of the season she gives you a small jar of her pickled radish. \"Take it for the road.\" It is heavy and you can't refuse, so you nod and accept."
+          "zh": "赛季末她给了你一小罐自己做的萝卜干，另一罐托你带给楼下的保安：“替我谢谢他。”罐子很沉，你点头收下。",
+          "en": "At the end of the season she gives you a small jar of her pickled radish, and another to carry down to the guard: \"Thank him for me.\" The jars are heavy, and you nod and accept."
         }
       }
     ],
@@ -341,7 +341,7 @@
     },
     "desc": {
       "zh": "写字楼前台，总想帮你省一趟电梯。",
-      "en": "Office receptionist, always trying to save you a trip in the lift."
+      "en": "Office receptionist, always trying to save you a trip in the elevator."
     },
     "building": "bld_jinrong_01",
     "favoriteDishes": [
@@ -376,21 +376,21 @@
         "stage": "after_ch1",
         "text": {
           "zh": "她会提前告诉你哪部电梯人少，也会帮你按一下“上”。她说只是顺手，但她其实在看监控。",
-          "en": "She tells you which lift is emptier and presses the button for you. \"Just habit,\" she says, though she has been watching the cameras."
+          "en": "She tells you which elevator is emptier and presses the button for you. \"Just habit,\" she says, though she has been watching the cameras."
         }
       },
       {
         "stage": "after_ch2",
         "text": {
-          "zh": "一次电梯坏了，她拿着对讲机帮你联系 22 楼的人下来取。你们俩在大厅里等了十分钟，聊了点没用的事，却很开心。",
-          "en": "Once the lift is out and she radios the 22nd floor to come down. You wait ten minutes in the lobby, chatting about nothing, and enjoy it."
+          "zh": "一次电梯坏了，她拿着对讲机帮你联系 22 楼的人下来取。你们俩在大厅里等了十分钟，聊了点闲话，却很开心。",
+          "en": "Once the elevator is out and she radios the 22nd floor to come down. You wait ten minutes in the lobby, chatting about nothing, and enjoy it."
         }
       },
       {
         "stage": "finale",
         "text": {
-          "zh": "赛季末她给你一张手写的“访客通行证”：“以后你来，我不用登记了。”背面画了个小小的头盔。",
-          "en": "At the end of the season she gives you a handwritten \"visitor pass\". \"No need to sign in anymore.\" On the back is a tiny helmet drawing."
+          "zh": "赛季末她给你一张手写的“访客通行证”：“以后你来，我先把登记表给你备好。”背面画了个小小的头盔。",
+          "en": "At the end of the season she gives you a handwritten \"visitor pass\". \"Next time, I'll have the sign-in sheet ready for you.\" On the back is a tiny helmet drawing."
         }
       }
     ],
@@ -717,7 +717,7 @@
         "stage": "after_ch2",
         "text": {
           "zh": "有天下雨，他用自己的塑料布给你的车搭了个棚。你说不用，他说：“我这儿本来就不接受推辞。”",
-          "en": "One rainy night he rigs a plastic sheet over your bike. You say no need. \"Refusals aren't on my menu,\" he says."
+          "en": "One rainy evening he rigs a plastic sheet over your bike. You say no need. \"Refusals aren't on my menu,\" he says."
         }
       },
       {

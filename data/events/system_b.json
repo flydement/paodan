@@ -169,11 +169,15 @@
           {
             "k": "money",
             "d": -300
+          },
+          {
+            "k": "stamina",
+            "d": 3
           }
         ],
         "result": {
-          "zh": "换好电，心里踏实。",
-          "en": "Fresh battery, steady heart."
+          "zh": "坐着歇了一会儿，换好电，心里踏实。",
+          "en": "You sit a while, then swap the battery. Steady heart."
         }
       },
       {
@@ -588,8 +592,8 @@
       "en": "Quacking Dispatch"
     },
     "text": {
-      "zh": "新单提示音突然变成“嘎嘎嘎”，旁边的人都在偷笑。",
-      "en": "Your new-order chime becomes a loud \"quack\", and people nearby snicker."
+      "zh": "新单提示音突然变成“嘎嘎嘎”，旁边的人都回头看你。",
+      "en": "Your new-order chime becomes a loud \"quack\", and people nearby turn to look."
     },
     "effects": [],
     "options": [

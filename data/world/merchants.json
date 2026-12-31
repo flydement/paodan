@@ -64,8 +64,8 @@
     "district": "laojie",
     "building": "bld_laojie_03",
     "name": {
-      "zh": "老陈烧腊",
-      "en": "Old Chen's Roast Meats"
+      "zh": "老郭烧腊",
+      "en": "Old Guo's Roast Meats"
     },
     "cuisine": "roast",
     "dishes": [
@@ -85,8 +85,8 @@
       "mood": "stern"
     },
     "boss": {
-      "zh": "老陈只在斩好的那一刻才肯交单",
-      "en": "Old Chen only hands over an order once the chopping looks right"
+      "zh": "老郭只在斩好的那一刻才肯交单",
+      "en": "Old Guo only hands over an order once the chopping looks right"
     }
   },
   {
@@ -115,7 +115,7 @@
       "mood": "sleepy"
     },
     "boss": {
-      "zh": "老火汤讲究火候，催也没用，但会笑着说「就好」",
+      "zh": "老火汤讲究火候，催也没用，但会笑着说“就好”",
       "en": "Slow-simmered soup takes its time. He smiles and says \"almost ready\""
     }
   },
@@ -274,8 +274,8 @@
     "district": "jinrong",
     "building": "bld_jinrong_04",
     "name": {
-      "zh": "茶小满",
-      "en": "Tea Xiaoman"
+      "zh": "茶百味",
+      "en": "Tea Baiwei"
     },
     "cuisine": "milktea",
     "dishes": [
@@ -325,7 +325,7 @@
       "mood": "cheery"
     },
     "boss": {
-      "zh": "老板一边做三明治一边问「今天顺不顺」",
+      "zh": "老板一边做三明治一边问“今天顺不顺”",
       "en": "The owner asks \"how's the day going?\" while building sandwiches"
     }
   },
@@ -514,7 +514,7 @@
     "district": "cuihu",
     "building": "bld_cuihu_01",
     "name": {
-      "zh": "邻里面包坊",
+      "zh": "街角面包坊",
       "en": "Corner Bakery"
     },
     "cuisine": "bakery",
@@ -535,7 +535,7 @@
       "mood": "cheery"
     },
     "boss": {
-      "zh": "面包新鲜出炉，老板总说「还烫，等一下」",
+      "zh": "面包新鲜出炉，老板总说“还烫，等一下”",
       "en": "Bread fresh from the oven. The owner always says \"still hot, wait a sec\""
     }
   },
@@ -715,7 +715,7 @@
       "mood": "grumpy"
     },
     "boss": {
-      "zh": "鸡公煲要焖，老板说「急不得」",
+      "zh": "鸡公煲要焖，老板说“急不得”",
       "en": "A rooster pot has to braise. The owner says \"can't be rushed\""
     }
   },
@@ -754,7 +754,7 @@
     "district": "daxue",
     "building": "bld_daxue_02",
     "name": {
-      "zh": "串串香炸串",
+      "zh": "炸串铺",
       "en": "Skewer Fry"
     },
     "cuisine": "fried",
@@ -844,8 +844,8 @@
     "district": "daxue",
     "building": "bld_daxue_02",
     "name": {
-      "zh": "深夜关东煮",
-      "en": "Late-Night Oden"
+      "zh": "夜市关东煮",
+      "en": "Night Market Oden"
     },
     "cuisine": "oden",
     "dishes": [
@@ -866,7 +866,7 @@
     },
     "boss": {
       "zh": "关东煮锅里汤满满的，端起来要小心",
-      "en": "The oden pot is always full to the brim, so lift it carefully"
+      "en": "The oden pot is always full to the brim, so elevator it carefully"
     }
   },
   {

@@ -58,17 +58,21 @@
       {
         "id": "kick",
         "label": {
-          "zh": "帮他把拖鞋踢过去",
+          "zh": "帮对方把拖鞋踢过去",
           "en": "Nudge the slippers over"
         },
         "effects": [
           {
             "k": "rating",
-            "d": 5
+            "d": 3
           },
           {
             "k": "tip",
-            "d": 200
+            "d": 100
+          },
+          {
+            "k": "timeMin",
+            "d": -1
           },
           {
             "k": "flag",
@@ -226,7 +230,7 @@
         ],
         "result": {
           "zh": "对方裹着浴巾出来，连声说抱歉。",
-          "en": "They emerge in a robe, apologizing twice over."
+          "en": "They emerge wrapped in a towel, apologizing twice over."
         }
       }
     ],
@@ -324,8 +328,8 @@
           }
         ],
         "result": {
-          "zh": "他说：“那我今天赚了半天。”",
-          "en": "\"So I gained half a day,\" he mumbles."
+          "zh": "对方说：“那我今天赚了半天。”",
+          "en": "\"So I gained half a day,\" they mumble."
         }
       },
       {
@@ -341,8 +345,8 @@
           }
         ],
         "result": {
-          "zh": "他点点头，抱着餐慢慢关上门。",
-          "en": "He nods, hugs the bag, and closes the door slowly."
+          "zh": "对方点点头，抱着餐慢慢关上门。",
+          "en": "They nod, hug the bag, and close the door slowly."
         }
       }
     ],
@@ -427,8 +431,8 @@
       "en": "A Small Cookie"
     },
     "text": {
-      "zh": "顾客接过餐，转身拿出一块自家烤的饼干：“尝尝，没毒。”",
-      "en": "The customer takes the food, then holds out a homemade cookie. \"Try it. Not poisoned.\""
+      "zh": "顾客接过餐，转身拿出一块自家烤的饼干：“尝尝，保证好吃。”",
+      "en": "The customer takes the food, then holds out a homemade cookie. \"Try it. Promise it's good.\""
     },
     "options": [
       {
@@ -455,8 +459,8 @@
       {
         "id": "keep",
         "label": {
-          "zh": "道谢，留着路上吃",
-          "en": "Thank them, save it for later"
+          "zh": "道谢，歇脚时再吃",
+          "en": "Thank them, save it for your break"
         },
         "effects": [
           {
@@ -469,8 +473,8 @@
           }
         ],
         "result": {
-          "zh": "路上你咬了一口，居然很香。",
-          "en": "You take a bite on the road. Surprisingly good."
+          "zh": "歇脚时你咬了一口，居然很香。",
+          "en": "On your break you take a bite. Surprisingly good."
         }
       }
     ],
@@ -557,11 +561,11 @@
     "once": false,
     "title": {
       "zh": "六楼，没电梯",
-      "en": "Six Floors, No Lift"
+      "en": "Six Floors, No Elevator"
     },
     "text": {
       "zh": "楼梯又窄又陡，你爬到六楼，腿在抖。门一开，老人笑着说：“辛苦啦。”",
-      "en": "The stairs are narrow and steep. Your legs shake at the sixth floor. The door opens: \"You made it, bless you.\""
+      "en": "The stairs are narrow and steep. Your legs shake at the sixth floor. The door opens: \"You made it. Thank you!\""
     },
     "options": [
       {
@@ -582,7 +586,7 @@
         ],
         "result": {
           "zh": "老人递来一杯温水，你喝得很慢。",
-          "en": "The elder offers warm water. You sip slowly."
+          "en": "An older neighbor offers warm water. You sip slowly."
         }
       },
       {
@@ -602,8 +606,8 @@
           }
         ],
         "result": {
-          "zh": "老人笑着塞给你两块糖。",
-          "en": "The elder smiles and tucks two candies in your hand."
+          "zh": "老人笑着说：“爬得真快，谢谢你。”",
+          "en": "The older neighbor smiles: \"That was quick. Thank you.\""
         }
       }
     ],
@@ -684,15 +688,15 @@
       "en": "Exam Week"
     },
     "text": {
-      "zh": "学生顶着黑眼圈开门，手里还握着笔：“请问……今天是几号？”",
-      "en": "A student with dark circles opens the door, pen still in hand. \"Excuse me... what's today's date?\""
+      "zh": "对方顶着黑眼圈开门，手里还握着笔：“请问……今天星期几？”",
+      "en": "A student with dark circles opens the door, pen still in hand. \"Excuse me... what day is it today?\""
     },
     "options": [
       {
         "id": "tell",
         "label": {
-          "zh": "告诉他日期，加油",
-          "en": "Tell the date and cheer them on"
+          "zh": "告诉对方星期几，加油",
+          "en": "Tell the day and cheer them on"
         },
         "effects": [
           {
@@ -705,8 +709,8 @@
           }
         ],
         "result": {
-          "zh": "他喃喃：“还有三天。”然后认真吃了起来。",
-          "en": "\"Three days left,\" he murmurs, and digs in earnestly."
+          "zh": "对方“啊”了一声：“一周过得真快。”然后认真吃了起来。",
+          "en": "\"Already?\" they murmur, and dig in earnestly."
         }
       },
       {
@@ -722,8 +726,8 @@
           }
         ],
         "result": {
-          "zh": "他点点头：“收到，今天不熬了。”",
-          "en": "\"Noted. No all-nighter tonight,\" he says."
+          "zh": "对方点点头：“收到，今天不熬了。”",
+          "en": "\"Noted. No all-nighter tonight,\" they say."
         }
       }
     ],
@@ -914,8 +918,8 @@
       "en": "Two Room 302s"
     },
     "text": {
-      "zh": "握手楼里有两间 302，一间在左楼，一间在右楼。敲错了会很尴尬。",
-      "en": "Two rooms are numbered 302 in the handshake buildings, one left, one right. Knocking wrong is awkward."
+      "zh": "握手楼里两栋楼各有一间 302。敲错了会很尴尬。",
+      "en": "Two buildings in the handshake lane each have a room 302. Knocking wrong is awkward."
     },
     "options": [
       {
@@ -942,8 +946,8 @@
       {
         "id": "guess",
         "label": {
-          "zh": "先敲左边",
-          "en": "Try the left one first"
+          "zh": "先敲左边那栋",
+          "en": "Try the left building first"
         },
         "effects": [
           {
@@ -953,11 +957,15 @@
           {
             "k": "stamina",
             "d": -3
+          },
+          {
+            "k": "tip",
+            "d": 50
           }
         ],
         "result": {
-          "zh": "开门的是位大爷：“我没点外卖啊。”",
-          "en": "An elder opens: \"I didn't order anything.\""
+          "zh": "开门的大爷笑着说：“我没点外卖。”还塞给你一把花生。",
+          "en": "The man who opens says \"I didn't order anything,\" and hands you a fistful of peanuts."
         }
       },
       {
@@ -1017,11 +1025,15 @@
           {
             "k": "stamina",
             "d": -3
+          },
+          {
+            "k": "rating",
+            "d": 2
           }
         ],
         "result": {
-          "zh": "到了巷口，信号满格，顾客马上来接。",
-          "en": "At the alley mouth, full bars. The customer comes right away."
+          "zh": "到了巷口，信号满格，顾客马上来接，还当面道了谢。",
+          "en": "At the alley mouth, full bars. The customer comes right away and thanks you in person."
         }
       },
       {
@@ -1034,10 +1046,6 @@
           {
             "k": "timeMin",
             "d": -1
-          },
-          {
-            "k": "rating",
-            "d": 1
           }
         ],
         "result": {
@@ -1255,11 +1263,15 @@
           {
             "k": "rating",
             "d": 1
+          },
+          {
+            "k": "stamina",
+            "d": 2
           }
         ],
         "result": {
-          "zh": "十分钟后，顾客拿着工牌小跑下来。",
-          "en": "A few minutes later, the customer jogs down, badge swinging."
+          "zh": "你在大堂坐下歇了脚，十分钟后，顾客拿着工牌小跑下来。",
+          "en": "You sit down in the lobby. Ten minutes later, the customer jogs down, badge swinging."
         }
       },
       {
@@ -1298,11 +1310,11 @@
     "once": false,
     "title": {
       "zh": "电梯要刷卡",
-      "en": "Lift Needs a Card"
+      "en": "Elevator Needs a Card"
     },
     "text": {
       "zh": "电梯面板亮着红灯：“请刷住户卡。”你没有卡，只有一袋热气腾腾的饭。",
-      "en": "The lift panel glows red: \"Resident card required.\" You have no card, only a hot meal."
+      "en": "The elevator panel glows red: \"Resident card required.\" You have no card, only a hot meal."
     },
     "options": [
       {
@@ -1318,7 +1330,7 @@
           },
           {
             "k": "rating",
-            "d": 1
+            "d": 2
           }
         ],
         "result": {
@@ -1339,7 +1351,7 @@
           },
           {
             "k": "rating",
-            "d": 2
+            "d": 1
           }
         ],
         "result": {
@@ -1365,8 +1377,8 @@
       "en": "An Old Coworker"
     },
     "text": {
-      "zh": "门开了，竟是你以前的同事。他看着你的头盔，愣了一秒。",
-      "en": "The door opens. It's a former coworker. His eyes drop to your helmet. A one-second pause."
+      "zh": "门开了，竟是你以前的同事。他看着你的头盔。",
+      "en": "The door opens. It's a former coworker. His eyes drop to your helmet."
     },
     "options": [
       {
@@ -1386,8 +1398,8 @@
           }
         ],
         "result": {
-          "zh": "他笑了：“你这工作挺自由，我也想试试。”",
-          "en": "He grins: \"This looks freer than my desk.\""
+          "zh": "他笑了：“真羡慕你不用坐办公室。”",
+          "en": "He grins: \"Honestly, I envy you. No desk.\""
         }
       },
       {
@@ -1528,11 +1540,11 @@
     "once": false,
     "title": {
       "zh": "宿管阿姨",
-      "en": "The Dorm Matron"
+      "en": "The Dorm Aunt"
     },
     "text": {
       "zh": "宿舍楼门口，宿管阿姨说：“不能上楼，放我这儿，我转交。”",
-      "en": "At the dorm entrance, the matron says: \"No going upstairs. Leave it with me and I'll pass it on.\""
+      "en": "At the dorm entrance, the dorm aunt says: \"No going upstairs. Leave it with me and I'll pass it on.\""
     },
     "options": [
       {
@@ -1815,8 +1827,8 @@
           }
         ],
         "result": {
-          "zh": "袋子擦得干干净净，顾客没看出来。",
-          "en": "The bag looks spotless. They can't tell."
+          "zh": "袋子擦干净了，你还是跟顾客说了一声。",
+          "en": "You wipe the bag clean and still tell the customer."
         }
       },
       {
@@ -1922,7 +1934,7 @@
         ],
         "result": {
           "zh": "老人点点头，把手机收回口袋。",
-          "en": "The elder nods and pockets the phone."
+          "en": "The older man nods and pockets the phone."
         }
       }
     ],
@@ -2247,7 +2259,7 @@
         "id": "eat",
         "label": {
           "zh": "当场吃一块，拍照回复",
-          "en": "Eat one, send a thumbs up"
+          "en": "Eat one, snap a photo to reply"
         },
         "effects": [
           {
@@ -2272,8 +2284,8 @@
       {
         "id": "save",
         "label": {
-          "zh": "收好，路上慢慢吃",
-          "en": "Pocket both for later"
+          "zh": "收好，歇脚时慢慢吃",
+          "en": "Pocket both for your break"
         },
         "effects": [
           {
@@ -2339,15 +2351,15 @@
       "en": "Granny He Counts Coins"
     },
     "text": {
-      "zh": "你敲了三下。何婆婆用旧手帕包着零钱，一枚一枚数给你。",
-      "en": "You knock three times. Granny He unwraps coins from an old handkerchief and counts them out one by one."
+      "zh": "你敲了三下。何婆婆把一枚旧硬币用手帕包好，非要塞给你当小费。",
+      "en": "You knock three times. Granny He wraps an old coin in her handkerchief and insists you take it as a tip."
     },
     "options": [
       {
         "id": "wait",
         "label": {
-          "zh": "耐心等她数完",
-          "en": "Wait while she counts"
+          "zh": "耐心等她包好",
+          "en": "Wait while she wraps it"
         },
         "effects": [
           {
@@ -2369,15 +2381,15 @@
           }
         ],
         "result": {
-          "zh": "她数得很认真，最后多放了一枚。",
-          "en": "She counts carefully, then adds one extra."
+          "zh": "她包得很认真，你收下时，她笑弯了眼。",
+          "en": "She wraps it with great care, and her eyes crinkle when you accept."
         }
       },
       {
         "id": "app",
         "label": {
-          "zh": "说已经付过了，不用找",
-          "en": "Say it's already paid"
+          "zh": "说心意收到了，硬币留着买菜",
+          "en": "Thanks, keep the coin for groceries"
         },
         "effects": [
           {
@@ -2402,8 +2414,8 @@
       {
         "id": "help",
         "label": {
-          "zh": "帮她一起数",
-          "en": "Count along with her"
+          "zh": "帮她把手帕折好",
+          "en": "Help her fold the handkerchief"
         },
         "effects": [
           {
@@ -2425,8 +2437,8 @@
           }
         ],
         "result": {
-          "zh": "两人数到第三遍才对上数。",
-          "en": "Third count, you finally match."
+          "zh": "两人折到第三遍才折平整。",
+          "en": "Third fold, and it finally lies flat."
         }
       }
     ],
@@ -2540,18 +2552,18 @@
     "once": true,
     "title": {
       "zh": "小周的电梯攻略",
-      "en": "Zhou's Lift Tips"
+      "en": "Zhou's Elevator Tips"
     },
     "text": {
       "zh": "前台小周低声说：“B 梯人少，我帮你按。”她盯着监控，一脸“我只是顺手”。",
-      "en": "Reception Zhou whispers: \"Lift B is emptier. I'll press it.\" Eyes on the cameras, face saying \"just habit.\""
+      "en": "Reception Zhou whispers: \"Elevator B is emptier. I'll press it.\" Eyes on the cameras, face saying \"just habit.\""
     },
     "options": [
       {
         "id": "thanks",
         "label": {
           "zh": "点头道谢，走 B 梯",
-          "en": "Thank her, take Lift B"
+          "en": "Thank her, take Elevator B"
         },
         "effects": [
           {
@@ -2640,11 +2652,11 @@
     "once": true,
     "title": {
       "zh": "电梯坏了",
-      "en": "Lift Out of Order"
+      "en": "Elevator Out of Order"
     },
     "text": {
       "zh": "电梯停了。小周拿起对讲机：“22 楼的，外卖到了，请下来取！”你们在大厅等。",
-      "en": "The lifts are down. Zhou grabs her radio: \"22nd floor, your food is here, please come down!\" You wait in the lobby."
+      "en": "The elevators are down. Zhou grabs her radio: \"22nd floor, your food is here, please come down!\" You wait in the lobby."
     },
     "options": [
       {
@@ -2694,7 +2706,7 @@
           },
           {
             "k": "rating",
-            "d": 2
+            "d": 5
           },
           {
             "k": "callback",
@@ -2703,8 +2715,8 @@
           }
         ],
         "result": {
-          "zh": "爬到二十二楼，腿软，但你按时到了。",
-          "en": "Twenty-two floors. Wobbly legs, but on time."
+          "zh": "爬到 22 楼，腿软，但你按时到了。",
+          "en": "22 floors. Wobbly legs, but on time."
         }
       },
       {

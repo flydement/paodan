@@ -31,13 +31,13 @@
             "d": -5
           },
           {
-            "k": "timeMin",
-            "d": 1
+            "k": "rating",
+            "d": -1
           }
         ],
         "result": {
-          "zh": "到了，浑身湿透。",
-          "en": "You arrive soaked."
+          "zh": "到了，浑身湿透，还被顾客念叨了一句。",
+          "en": "You arrive soaked, and the customer grumbles a little."
         }
       },
       {
@@ -359,16 +359,16 @@
       "en": "Gusting Wind"
     },
     "text": {
-      "zh": "大风一阵一阵，保温箱像要起飞，你得把它抱稳。",
-      "en": "Gusts shove the box like a kite. You hold on tight."
+      "zh": "大风一阵一阵，保温箱像要起飞，你得停下来把它按稳。",
+      "en": "Gusts shove the box like a kite. Pull over and steady it."
     },
     "effects": [],
     "options": [
       {
         "id": "hold",
         "label": {
-          "zh": "放慢速度压稳",
-          "en": "Slow down and steady it"
+          "zh": "停下压稳箱子",
+          "en": "Pull over and steady it"
         },
         "effects": [
           {
@@ -1131,7 +1131,7 @@
     },
     "text": {
       "zh": "红灯前，另一位骑手递来一瓶水：“看你跑得急，喝一口。”",
-      "en": "At a red light, another rider hands you a bottle of water. \"You look like you need it.\""
+      "en": "At a red light, another rider hands you a bottle of water. \"You look like you're in a rush. Have a sip.\""
     },
     "effects": [],
     "options": [
@@ -1268,7 +1268,7 @@
         "effects": [
           {
             "k": "timeMin",
-            "d": -1
+            "d": -2
           }
         ],
         "result": {
@@ -1332,8 +1332,8 @@
           }
         ],
         "result": {
-          "zh": "头发被毛巾扫了一下，香香的。",
-          "en": "A towel sweeps your hair. It smells nice."
+          "zh": "头盔被毛巾扫了一下，香香的。",
+          "en": "A towel sweeps your helmet. It smells nice."
         }
       },
       {
@@ -1353,8 +1353,8 @@
           }
         ],
         "result": {
-          "zh": "阿姨喊：“慢点！”还丢下一小包糖。",
-          "en": "The aunt calls \"slow down!\" and tosses a small candy."
+          "zh": "阿姨喊：“慢点！”还朝你竖起了大拇指。",
+          "en": "The aunt calls \"slow down!\" and gives you a thumbs-up."
         }
       }
     ]
@@ -1481,8 +1481,8 @@
           }
         ],
         "result": {
-          "zh": "主人跑来道谢，塞给你一颗橘子。",
-          "en": "The owner runs up, thanks you, and hands you an orange."
+          "zh": "主人跑来道谢，还帮你把车筐扶正了。",
+          "en": "The owner runs up, thanks you, and straightens your basket."
         }
       }
     ]
@@ -1527,8 +1527,8 @@
       {
         "id": "laugh",
         "label": {
-          "zh": "笑着眯眼冲过去",
-          "en": "Squint and grin"
+          "zh": "笑着眯眼，慢慢过去",
+          "en": "Squint and grin, slowly"
         },
         "effects": [
           {
@@ -1710,7 +1710,7 @@
         "effects": [
           {
             "k": "timeMin",
-            "d": 2
+            "d": 1
           },
           {
             "k": "rating",
@@ -1743,14 +1743,18 @@
             "d": -3
           },
           {
+            "k": "rating",
+            "d": 1
+          },
+          {
             "k": "callback",
             "name": "regularAdvance",
             "arg": "reg_shop_wu"
           }
         ],
         "result": {
-          "zh": "果然封了，你折回来，老吴只笑不说话。",
-          "en": "It is closed. You turn back. Wu just smiles."
+          "zh": "果然封了，你折回来，老吴只笑不说话，朝你摆了摆扇子。",
+          "en": "It is closed. You turn back. Wu just smiles and flaps his fan at you."
         }
       }
     ]
@@ -1845,7 +1849,7 @@
     },
     "text": {
       "zh": "夜市人多得像一锅粥，阿豪的摊位前排了长队，你的餐就在摊后。",
-      "en": "The market is packed like a pot of porridge. A long line stands before Ahao's stall."
+      "en": "The market is packed like a pot of porridge. A long line stands before Ahao's stall. Your order is behind the stall."
     },
     "effects": [],
     "options": [

@@ -96,8 +96,8 @@
           }
         ],
         "result": {
-          "zh": "你一片片夹走，顾客发来一个大拇指。",
-          "en": "You pick it out leaf by leaf. The customer sends a thumbs-up."
+          "zh": "你夹走那片叶子，顾客发来一个大拇指。",
+          "en": "You pick out the leaf. The customer sends a thumbs-up."
         }
       },
       {
@@ -134,12 +134,12 @@
     "cooldown": 4,
     "once": false,
     "title": {
-      "zh": "“放门口，轻点”",
-      "en": "\"Leave It Quietly\""
+      "zh": "“放门口，别碰花盆”",
+      "en": "Mind the Flowerpots"
     },
     "text": {
-      "zh": "备注：放门口，轻点，孩子睡了。门口有双小鞋，摆得整整齐齐。",
-      "en": "Note: leave at the door, quietly, baby asleep. A tiny pair of shoes sits neatly by the mat."
+      "zh": "备注：放门口，别碰花盆。门口一排小花盆，摆得整整齐齐。",
+      "en": "Note: leave at the door, mind the flowerpots. A neat row of little pots lines the mat."
     },
     "effects": [],
     "options": [
@@ -161,7 +161,7 @@
         ],
         "result": {
           "zh": "顾客回了句“谢谢，辛苦”。",
-          "en": "The customer replies: \"Thanks, you are the best.\""
+          "en": "The customer replies: \"Thanks for your work.\""
         }
       },
       {
@@ -177,20 +177,20 @@
           }
         ],
         "result": {
-          "zh": "电话一响，里面隐约传来哭声。",
-          "en": "The ring echoes. A faint cry comes from inside."
+          "zh": "电话一响，邻居开门看了你一眼。",
+          "en": "The phone rings. A neighbor opens a door and gives you a look."
         }
       },
       {
         "id": "knock",
         "label": {
-          "zh": "敲一下门",
+          "zh": "敲门叫人",
           "en": "Knock on the door"
         },
         "effects": [
           {
             "k": "rating",
-            "d": -5
+            "d": -4
           },
           {
             "k": "money",
@@ -198,8 +198,8 @@
           }
         ],
         "result": {
-          "zh": "孩子醒了，你有点愧疚。",
-          "en": "The baby wakes. You feel a little guilty."
+          "zh": "你碰倒了一盆花，有点愧疚。",
+          "en": "You knock over a pot. You feel a little guilty."
         }
       }
     ]
@@ -323,8 +323,8 @@
           }
         ],
         "result": {
-          "zh": "终于有人接起：“不好意思，在洗澡！”",
-          "en": "Someone answers: \"Sorry, I was in the shower!\""
+          "zh": "终于有人接起：“不好意思，手机在充电，没听到！”",
+          "en": "Someone answers: \"Sorry, my phone was charging. Didn't hear it!\""
         }
       },
       {
@@ -383,7 +383,7 @@
     },
     "text": {
       "zh": "顾客写的是3栋。你敲了门，对方说：“不是我，是隔壁小区的3栋。”",
-      "en": "The note says Block 3. The door opens: \"Wrong place, try the next compound.\""
+      "en": "The note says Block 3. The door opens: \"Wrong place, try the next complex.\""
     },
     "effects": [],
     "options": [
@@ -570,8 +570,8 @@
       "en": "\"It's My Birthday\""
     },
     "text": {
-      "zh": "备注：今天我生日，一个人吃饭，能说声生日快乐吗？你清了清嗓子。",
-      "en": "Note: it's my birthday and I'm eating alone. Could you say happy birthday? You clear your throat."
+      "zh": "备注：今天我生日，同事都出差了，能说声生日快乐吗？你清了清嗓子。",
+      "en": "Note: it's my birthday and my coworkers are all away. Could you say happy birthday? You clear your throat."
     },
     "effects": [],
     "options": [
@@ -614,7 +614,7 @@
         ],
         "result": {
           "zh": "顾客说：“收到，这是今天最好的礼物。”",
-          "en": "\"Received. Best gift today.\""
+          "en": "\"Got it. Best gift today.\""
         }
       }
     ]
@@ -982,8 +982,8 @@
       "en": "Xiaoyu's Group Order"
     },
     "text": {
-      "zh": "小雨凑单，备注写了三遍“谢谢”，一遍比一遍小：“再加一杯，给隔壁寝室。”",
-      "en": "Xiaoyu adds a cup for the next dorm. Her \"thanks\" is written three times, each smaller."
+      "zh": "小雨凑单，备注写：“再加一杯，给隔壁寝室。”后面跟了三个“谢谢”，一个比一个小。",
+      "en": "Xiaoyu's note: \"One more cup, for the next dorm.\" Three \"thanks\" follow, each smaller."
     },
     "effects": [],
     "options": [
@@ -1056,7 +1056,7 @@
       "en": "Three Days to Exams"
     },
     "text": {
-      "zh": "小雨下楼取奶茶，眼圈有点黑：“还有三天。”你手里的杯子，好像更重了。",
+      "zh": "小雨下楼取奶茶，眼圈有点黑：“还有三天。”你手里的奶茶，好像也想替她加油。",
       "en": "Xiaoyu comes down for her tea, dark circles under her eyes: \"Three days left.\""
     },
     "effects": [],

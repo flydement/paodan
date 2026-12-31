@@ -76,8 +76,8 @@
       "en": "Leaderboard Moment"
     },
     "text": {
-      "zh": "今日单王榜出炉，你的名字挤在第 47 位，旁边有个爱心表情。",
-      "en": "Today's leaderboard is out. You're number 47, with a little heart emoji beside it."
+      "zh": "今日站点单王榜出炉，你的名字挤在第 47 位，旁边有个爱心表情。",
+      "en": "Today's station leaderboard is out. You're number 47, with a little heart emoji beside it."
     },
     "options": [
       {
@@ -118,8 +118,8 @@
           }
         ],
         "result": {
-          "zh": "朋友回：“你怎么这么拼！”",
-          "en": "A friend replies: \"You're so determined!\""
+          "zh": "朋友回：“47 名，不错嘛！”",
+          "en": "A friend replies: \"Top 50. Not bad!\""
         }
       }
     ],
@@ -273,7 +273,7 @@
         "effects": [
           {
             "k": "rating",
-            "d": -2
+            "d": -1
           }
         ],
         "result": {
@@ -290,7 +290,7 @@
         "effects": [
           {
             "k": "rating",
-            "d": -1
+            "d": 0
           },
           {
             "k": "stamina",
@@ -345,8 +345,8 @@
           }
         ],
         "result": {
-          "zh": "申诉已提交，等平台判断。",
-          "en": "Appeal submitted. Waiting on the platform."
+          "zh": "申诉已提交，通过的话，这条评价会被删掉。",
+          "en": "Appeal submitted. If it passes, the review is removed."
         }
       },
       {
@@ -379,12 +379,12 @@
         "effects": [
           {
             "k": "rating",
-            "d": 1
+            "d": 0
           }
         ],
         "result": {
-          "zh": "回复后，顾客默默删了评价。",
-          "en": "After your reply, the customer quietly removes it."
+          "zh": "你礼貌回复了一句，顾客没有回应。",
+          "en": "You send a polite reply. The customer does not answer."
         }
       }
     ],
@@ -567,8 +567,8 @@
           }
         ],
         "result": {
-          "zh": "回答正确，平台送你一张换电券。",
-          "en": "Correct! The platform sends a battery swap coupon."
+          "zh": "回答正确，平台送你一份小奖励。",
+          "en": "Correct! The platform sends you a little reward."
         }
       },
       {
@@ -682,12 +682,12 @@
           },
           {
             "k": "rating",
-            "d": 0
+            "d": -1
           }
         ],
         "result": {
-          "zh": "你深吸一口气，继续往前。",
-          "en": "A deep breath and you move on."
+          "zh": "你差点按错单，赶紧停了停。",
+          "en": "You nearly tap the wrong order and pause."
         }
       }
     ],

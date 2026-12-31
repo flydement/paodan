@@ -13,7 +13,7 @@
     "baseFeeCents": 650,
     "note": {
       "zh": "放门口，别敲门，孩子睡了",
-      "en": "Leave it at the door, no knocking. The baby is asleep."
+      "en": "Leave it at the door, no knocking. The little one is asleep."
     },
     "peak": "any",
     "weight": 1.2,
@@ -416,7 +416,7 @@
     "baseFeeCents": 820,
     "note": {
       "zh": "合租房，备注写了室友名字",
-      "en": "Shared flat. My roommate's name is in the note."
+      "en": "Shared apartment. My roommate's name is in the note."
     },
     "peak": "dinner",
     "weight": 0.8,
@@ -509,7 +509,7 @@
     "baseFeeCents": 650,
     "note": {
       "zh": "房东把门牌写在窗台上",
-      "en": "The door number is painted on the windowsill."
+      "en": "The door number is written on the windowsill."
     },
     "peak": "any",
     "weight": 1,
@@ -570,8 +570,8 @@
     "estTravelMin": 6,
     "baseFeeCents": 740,
     "note": {
-      "zh": "老人家，请送到门口",
-      "en": "Elderly resident. Please bring it to the door."
+      "zh": "家里有老人，请送到门口",
+      "en": "An older person lives here. Please bring it to the door."
     },
     "peak": "dinner",
     "weight": 0.9,

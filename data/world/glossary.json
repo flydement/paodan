@@ -46,8 +46,8 @@
   },
   {
     "zh": "催单",
-    "en": "nudge the kitchen",
-    "note": "礼貌催促，不是 rush"
+    "en": "nudge",
+    "note": "礼貌催促，UI 用 Nudge，不是 rush"
   },
   {
     "zh": "交付",
@@ -61,8 +61,8 @@
   },
   {
     "zh": "外卖柜",
-    "en": "parcel locker",
-    "note": "locker"
+    "en": "locker",
+    "note": "Locker"
   },
   {
     "zh": "保安室",
@@ -96,13 +96,13 @@
   },
   {
     "zh": "小区",
-    "en": "housing estate / compound",
-    "note": "estate"
+    "en": "housing complex",
+    "note": "complex"
   },
   {
     "zh": "口碑",
     "en": "rating",
-    "note": "4.00–5.00，显示两位小数"
+    "note": "4.00–5.00，显示两位小数；HUD 可简写 Rep"
   },
   {
     "zh": "差评",
@@ -142,7 +142,7 @@
   {
     "zh": "保温箱",
     "en": "delivery box",
-    "note": "insulated box = 保温箱"
+    "note": "Delivery Box 系列；加厚款 = Insulated Delivery Box"
   },
   {
     "zh": "安全分",

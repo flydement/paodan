@@ -282,7 +282,7 @@
     },
     "text": {
       "zh": "后厨大喊：“三号桌的好——哦不对，骑手的好了！”整个店都笑了。",
-      "en": "The cook yells: \"Table three's ready... no wait, the courier's!\" The whole shop chuckles."
+      "en": "The cook yells: \"Table three's ready... no wait, the rider's!\" The whole shop chuckles."
     },
     "options": [
       {
@@ -362,8 +362,8 @@
           }
         ],
         "result": {
-          "zh": "一位阿姨递来一张纸巾。",
-          "en": "An auntie hands you a tissue."
+          "zh": "一位阿姨往里挪了挪，给你腾出一个干的角落。",
+          "en": "An aunt shuffles over and clears a dry corner for you."
         }
       },
       {
@@ -653,6 +653,10 @@
           {
             "k": "rating",
             "d": 1
+          },
+          {
+            "k": "stamina",
+            "d": 2
           }
         ],
         "result": {
@@ -769,13 +773,17 @@
       {
         "id": "check",
         "label": {
-          "zh": "核对订单号",
-          "en": "Check the order number"
+          "zh": "先核对订单号",
+          "en": "Check the order number first"
         },
         "effects": [
           {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
             "k": "rating",
-            "d": 3
+            "d": 2
           },
           {
             "k": "flag",
@@ -783,8 +791,8 @@
           }
         ],
         "result": {
-          "zh": "你核对得清清楚楚，店员很佩服。",
-          "en": "You verify every digit. The staff are impressed."
+          "zh": "确认是这一单，店员又翻了一遍，从酱油瓶下找到了。",
+          "en": "It is your order. The staff dig again and find it under the soy sauce."
         }
       }
     ],
@@ -1128,8 +1136,8 @@
       "en": "Broken Seal"
     },
     "text": {
-      "zh": "外卖盒封口贴有个小口，不知道是不是路上被谁碰了。",
-      "en": "The seal on the box has a small tear. No telling who touched it."
+      "zh": "外卖盒封口贴有个小口，像是被袋子角蹭到了。",
+      "en": "The seal on the box has a small tear. It looks like it caught on a bag corner."
     },
     "options": [
       {
@@ -1272,11 +1280,11 @@
         "effects": [
           {
             "k": "rating",
-            "d": 3
+            "d": 2
           },
           {
             "k": "timeMin",
-            "d": -1
+            "d": -2
           }
         ],
         "result": {
