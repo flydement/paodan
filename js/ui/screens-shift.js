@@ -207,7 +207,7 @@ function deliverPanel(u, s, o, x, y, w, h) {
   const allowed = new Set((b && b.deliveries) || ['handover', 'doorstep']);
   const unit = o.unit ? t('card.unit', { floor: o.unit.floor, door: o.unit.door }) : '';
   k.text(fit(`${M.buildingName(o.dropBuildingId)} ${unit}`, w - 4), x + 2, y, { color: c.accent });
-  if (b) k.text(fit(t('bld.info', { floors: b.floors, elev: t('elev.' + (b.elevator ? b.elevator.type : 'none')) }), w - 4), x + 2, y + 14, { color: c.dim });
+  if (b) k.text(fit(t('bld.info', { floors: b.floors, elev: t('elev.' + (b.elevator ? b.elevator.type : 'none')) }) + (b.trouble ? ' | ' + tr(b.trouble) : ''), w - 4), x + 2, y + 14, { color: c.dim });
   const opts = [
     ['bell', 'handover', 'bell', 'KeyD'], ['call', 'handover', 'call', undefined], ['door', 'doorstep', 'none', undefined],
     ['locker', 'locker', 'none', undefined], ['guard', 'guardroom', 'none', undefined],

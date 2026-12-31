@@ -43,7 +43,7 @@
     "rainBonusCents": 200,
     "multiBonusCents": 150,
     "farBonusCents": 200,
-    "distanceCentsPerMin": 75,
+    "distanceCentsPerMin": 77,
     "farTravelMin": 7
   },
   "tip": {

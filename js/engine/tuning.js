@@ -25,7 +25,7 @@ export const DEFAULTS = {
   safety: { start: 100, goodDelta: 0.5, lateDelta: 0, min: 0, max: 100, lowThreshold: 60 },
   merchant: { rushPrepMul: 1.5, rushWaitExtraMin: [2, 5], busyPrepMul: 1.2, busyThreshold: 0.7 },
   regulars: { tipBonusCentsPerPoint: 40, firstMeetAffinity: 1, chapterAffinity: 1, finaleMinAffinity: 2 },
-  spill: { baseChance: 0.08, rainMul: 1.5, roughRouteMul: 1.4, tipLossCents: 100, ratingDelta: -3 },
+  spill: { meanDishRisk: 0.37, baseChance: 0.08, rainMul: 1.5, roughRouteMul: 1.4, tipLossCents: 100, ratingDelta: -3 },
   regular: { tipChancePerUnit: 0.04 },
   eventsEngine: { toneFallback: true, regularWeightMul: 3, poolWeightMul: 3, firstOrderCountdown: true },
   dayEnd: { fullBonusOrders: 10 },

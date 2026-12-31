@@ -94,7 +94,8 @@ export function doAccept(ctx, order) {
   const M = T.merchant; const xw = M.rushWaitExtraMin;
   const mul = st === 'rush' ? M.rushPrepMul : st === 'busy' ? M.busyPrepMul : 1;
   let prep = 0; for (const d of dishes) prep = Math.max(prep, d.prepMin[0] + rng.next() * (d.prepMin[1] - d.prepMin[0]));
-  prep = rnd2(prep * mul + (st === 'rush' ? xw[0] + rng.next() * (xw[1] - xw[0]) : 0));
+  const pm = (merchantOf(ctx, order.merchantId) || {}).persona; // merchant persona.prepMul (mean ~0.98, so balance-neutral)
+  prep = rnd2(prep * mul * (pm && pm.prepMul ? pm.prepMul : 1) + (st === 'rush' ? xw[0] + rng.next() * (xw[1] - xw[0]) : 0));
   order.merchantStatus = st; order.prepMin = prep;
   order.forgot = rng.next() < P.forgetChance * (st === 'rush' ? P.forgetRushMul : 1);
   order.readyMin = order.forgot ? null : rnd2(now + prep);
@@ -278,7 +279,8 @@ export function settle(ctx, o) {
   else if (late && rng.next() < T.review.lateBadChance * (o.reported ? 0.5 : 1)) { delta = T.rating.bad; why = 'late'; }
   else if (carriedMin > cold && rng.next() < T.review.coldBadChance) { delta = T.rating.bad; why = 'cold'; }
   if (delta === 0) { // food spill (rain / rough route make it likelier; a box (heatKeep/capacity) steadies the bag)
-    const sp = T.spill; const pc = sp.baseChance * (weatherOf(ctx).rain ? sp.rainMul : 1) * (o.route === 'alley' ? sp.roughRouteMul : 1) * g.rainSlipMul / (1 + 0.3 * g.heatKeep);
+    const sp = T.spill; const dd = o.dishes.map((id) => ctx.data.dishes.find((x) => x.id === id)).filter(Boolean); const dr = dd.length ? dd.reduce((a, x) => a + (x.spillRisk === undefined ? sp.meanDishRisk : x.spillRisk), 0) / dd.length / sp.meanDishRisk : 1; // per-dish spillRisk, normalised so the season average is unchanged
+    const pc = dr * sp.baseChance * (weatherOf(ctx).rain ? sp.rainMul : 1) * (o.route === 'alley' ? sp.roughRouteMul : 1) * g.rainSlipMul / (1 + 0.3 * g.heatKeep);
     if (rng.next() < pc) { delta = sp.ratingDelta; why = 'spill'; tip = Math.max(0, tip - sp.tipLossCents); }
   }
   if (delta < 0 && forgive > 0 && rng.next() < forgive) { delta = 0; why = null; }
