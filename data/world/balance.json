@@ -1,7 +1,7 @@
 {
   "_note": "Prototype baseline values (review-suggested). To be back-filled by tools/sim.mjs. Engine reads every tunable number from here.",
   "time": {
-    "secPerGameMin": 4,
+    "secPerGameMin": 3.6,
     "stepMs": 100
   },
   "shifts": {
@@ -43,7 +43,7 @@
     "rainBonusCents": 200,
     "multiBonusCents": 150,
     "farBonusCents": 200,
-    "distanceCentsPerMin": 70,
+    "distanceCentsPerMin": 75,
     "farTravelMin": 7
   },
   "tip": {

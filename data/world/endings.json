@@ -28,7 +28,7 @@
   {
     "id": "end_go_home",
     "priority": 70,
-    "when": "money >= 290000 && regularsMet <= 5",
+    "when": "money >= 290000 && rating < 460",
     "title": {
       "zh": "攒钱回老家",
       "en": "Heading Home"

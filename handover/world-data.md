@@ -141,7 +141,7 @@
 |---:|---|---|
 | 90 | end_order_king 月底单王 | `ordersDone >= 175 && ordersLate <= 10 && money >= 250000` |
 | 80 | end_open_shop 盘下一间小店 | `money >= 320000 && regularsMet >= 8` |
-| 70 | end_go_home 攒钱回老家 | `money >= 290000 && regularsMet <= 5` |
+| 70 | end_go_home 攒钱回老家 | `money >= 290000 && rating < 460`（原 regularsMet<=5 不可达，见 integration.md） |
 | 60 | end_stay_on 留下来继续跑 | `money >= 250000 && regularsMet >= 6 && rating >= 460` |
 | 50 | end_on_time 按时还清 | `money >= 250000` |
 | 45 | end_moonlight 月光骑手 | `ordersDone >= 150 && money < 250000 && safety < 90` |
