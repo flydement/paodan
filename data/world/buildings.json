@@ -1,0 +1,32 @@
+[
+  {
+    "id": "bld_laojie_01",
+    "district": "laojie",
+    "street": "st_laojie_01",
+    "type": "qilou",
+    "name": {
+      "zh": "福安楼",
+      "en": "Fu'an Arcade House"
+    },
+    "floors": 6,
+    "elevator": {
+      "type": "none",
+      "waitMin": [
+        0,
+        0
+      ]
+    },
+    "access": "none",
+    "mapPos": {
+      "x": 12,
+      "y": 7
+    },
+    "deliveries": [
+      "handover",
+      "doorstep"
+    ],
+    "floorsVisible": 7,
+    "unitsPerFloor": 4,
+    "dupeDoors": []
+  }
+]

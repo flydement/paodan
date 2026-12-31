@@ -1,0 +1,15 @@
+[
+  {
+    "id": "end_on_time",
+    "priority": 50,
+    "when": "money >= 250000 && day >= 14",
+    "title": {
+      "zh": "按时还清",
+      "en": "Paid in Full"
+    },
+    "text": {
+      "zh": "房租和电池押金，一分不差。",
+      "en": "Rent and battery deposit, to the last yuan."
+    }
+  }
+]

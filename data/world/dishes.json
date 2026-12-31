@@ -1,0 +1,28 @@
+[
+  {
+    "id": "dish_mango_pomelo_sago",
+    "name": {
+      "zh": "杨枝甘露",
+      "en": "Mango Pomelo Sago"
+    },
+    "category": "dessert",
+    "priceCents": 1800,
+    "prepMin": [
+      5,
+      10
+    ]
+  },
+  {
+    "id": "dish_double_skin_milk",
+    "name": {
+      "zh": "双皮奶",
+      "en": "Double-Skin Milk Pudding"
+    },
+    "category": "dessert",
+    "priceCents": 1200,
+    "prepMin": [
+      5,
+      10
+    ]
+  }
+]

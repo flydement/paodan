@@ -1,0 +1,11 @@
+[
+  {
+    "id": "laojie",
+    "name": { "zh": "骑楼老街", "en": "Arcade Old Street" },
+    "desc": { "zh": "巷窄、单行、无电梯老楼，爬楼梯是日常。", "en": "Narrow one-way lanes and walk-up buildings. Stairs are the daily workout." },
+    "vehicles": { "ebike": true, "bike": true },
+    "streets": [
+      { "id": "st_laojie_01", "name": { "zh": "糖水巷", "en": "Sweet Soup Lane" } }
+    ]
+  }
+]

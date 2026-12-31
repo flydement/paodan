@@ -1,0 +1,58 @@
+[
+  {
+    "id": "evt_a_merchant_free_drink",
+    "category": "merchant",
+    "tone": "comedy",
+    "when": "wait && random < 0.1",
+    "weight": 1,
+    "cooldown": 5,
+    "once": false,
+    "title": {
+      "zh": "老板送饮料",
+      "en": "A Free Drink"
+    },
+    "text": {
+      "zh": "老板娘塞给你一杯凉茶：“等久了吧，喝口。”",
+      "en": "The owner hands you a cold tea. \"Long wait, huh? Have a sip.\""
+    },
+    "options": [
+      {
+        "id": "accept",
+        "label": {
+          "zh": "谢谢，收下",
+          "en": "Thanks, accept"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": 8
+          }
+        ],
+        "result": {
+          "zh": "凉茶很苦，心里很甜。",
+          "en": "Bitter tea, sweet moment."
+        }
+      },
+      {
+        "id": "decline",
+        "label": {
+          "zh": "不用了，赶时间",
+          "en": "No thanks, in a rush"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "老板娘点点头：路上慢点。",
+          "en": "She nods. \"Take it easy out there.\""
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  }
+]

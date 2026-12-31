@@ -1,0 +1,68 @@
+[
+  {
+    "id": "evt_a_system_tip_bonus",
+    "category": "system",
+    "tone": "comedy",
+    "when": "settle && rating >= 4.8 && random < 0.1",
+    "weight": 1,
+    "cooldown": 6,
+    "once": false,
+    "title": {
+      "zh": "平台打赏",
+      "en": "Platform Bonus"
+    },
+    "text": {
+      "zh": "手机弹出一条：“口碑优秀，奖励你一杯奶茶钱。”",
+      "en": "A notification: \"Excellent rating! Here's bubble tea money.\""
+    },
+    "options": [
+      {
+        "id": "ok",
+        "label": {
+          "zh": "收下",
+          "en": "Accept"
+        },
+        "effects": [
+          {
+            "k": "money",
+            "d": 800
+          }
+        ],
+        "result": {
+          "zh": "+8 元。",
+          "en": "+8 yuan."
+        }
+      },
+      {
+        "id": "save",
+        "label": {
+          "zh": "收下并截图留念",
+          "en": "Accept and screenshot it"
+        },
+        "effects": [
+          {
+            "k": "money",
+            "d": 800
+          },
+          {
+            "k": "flag",
+            "v": "bonus_screenshot"
+          }
+        ],
+        "result": {
+          "zh": "+8 元，截图已保存。",
+          "en": "+8 yuan. Screenshot saved."
+        }
+      }
+    ],
+    "effects": [
+      {
+        "k": "callback",
+        "name": "chain",
+        "arg": "evt_a_barefoot_open"
+      }
+    ],
+    "interactive": true,
+    "regularId": null
+  }
+]

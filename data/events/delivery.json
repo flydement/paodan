@@ -1,0 +1,88 @@
+[
+  {
+    "id": "evt_a_barefoot_open",
+    "category": "delivery",
+    "tone": "comedy",
+    "when": "deliver && building == 'residence' && random < 0.15",
+    "weight": 1,
+    "cooldown": 3,
+    "once": false,
+    "illustration": "ill_barefoot_open",
+    "title": {
+      "zh": "顾客光脚开门",
+      "en": "Barefoot at the Door"
+    },
+    "text": {
+      "zh": "门开了，一个穿着睡衣的人光着两只脚站在门口，低头找拖鞋。",
+      "en": "The door opens. Someone in pajamas stands barefoot, looking down for their slippers."
+    },
+    "options": [
+      {
+        "id": "ignore",
+        "label": {
+          "zh": "装作没看见",
+          "en": "Pretend not to notice"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 0
+          }
+        ],
+        "result": {
+          "zh": "你把餐递过去，两人都很专业。",
+          "en": "You hand over the food. Both of you stay professional."
+        }
+      },
+      {
+        "id": "warn",
+        "label": {
+          "zh": "提醒一句：地上凉",
+          "en": "Say: the floor is cold"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 5
+          },
+          {
+            "k": "tip",
+            "d": 50
+          }
+        ],
+        "result": {
+          "zh": "对方笑了：谢谢。",
+          "en": "They smile. \"Thanks.\""
+        }
+      },
+      {
+        "id": "kick",
+        "label": {
+          "zh": "帮他把拖鞋踢过去",
+          "en": "Nudge the slippers over"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 5
+          },
+          {
+            "k": "tip",
+            "d": 200
+          },
+          {
+            "k": "flag",
+            "v": "kicked_slippers"
+          }
+        ],
+        "result": {
+          "zh": "拖鞋精准入脚，你默默离开。",
+          "en": "Slippers land perfectly. You exit quietly."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "mch_laojie_01",
+    "district": "laojie",
+    "building": "bld_laojie_01",
+    "name": {
+      "zh": "桂香糖水铺",
+      "en": "Guixiang Dessert Shop"
+    },
+    "cuisine": "dessert",
+    "dishes": [
+      "dish_mango_pomelo_sago",
+      "dish_double_skin_milk"
+    ],
+    "busy": 0.4
+  }
+]

@@ -1,0 +1,86 @@
+{
+  "district": "laojie",
+  "tileSize": 16,
+  "width": 8,
+  "height": 6,
+  "legend": {
+    ".": "ground",
+    "#": "wall",
+    "=": "road",
+    "b": "building",
+    "s": "swapStation"
+  },
+  "tiles": [
+    "########",
+    "#..bb..#",
+    "#======#",
+    "#..b.s.#",
+    "#======#",
+    "########"
+  ],
+  "nodes": [
+    {
+      "id": "n_laojie_gate",
+      "x": 1,
+      "y": 2,
+      "kind": "junction",
+      "parkSpot": true
+    },
+    {
+      "id": "n_laojie_fuan",
+      "x": 3,
+      "y": 1,
+      "kind": "building",
+      "ref": "bld_laojie_01"
+    },
+    {
+      "id": "n_laojie_swap",
+      "x": 5,
+      "y": 3,
+      "kind": "swapStation",
+      "ref": "swap_laojie_01"
+    }
+  ],
+  "edges": [
+    {
+      "a": "n_laojie_gate",
+      "b": "n_laojie_fuan",
+      "len": 3,
+      "modes": [
+        "ebike",
+        "bike",
+        "walk"
+      ],
+      "oneway": false,
+      "tags": []
+    },
+    {
+      "a": "n_laojie_fuan",
+      "b": "n_laojie_swap",
+      "len": 4,
+      "modes": [
+        "bike",
+        "walk"
+      ],
+      "oneway": false,
+      "tags": [
+        "alley"
+      ]
+    },
+    {
+      "a": "n_laojie_gate",
+      "b": "n_laojie_swap",
+      "len": 6,
+      "modes": [
+        "walk"
+      ],
+      "oneway": false,
+      "tags": []
+    }
+  ],
+  "modes": [
+    "ebike",
+    "bike",
+    "walk"
+  ]
+}

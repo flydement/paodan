@@ -1,0 +1,24 @@
+[
+  {
+    "id": "otpl_01",
+    "merchant": "mch_laojie_01",
+    "dishCount": [
+      1,
+      2
+    ],
+    "note": {
+      "zh": "放门口，别敲门，孩子睡了",
+      "en": "Leave it at the door, don't knock, the baby is asleep."
+    },
+    "eventPool": [
+      "evt_a_barefoot_open"
+    ],
+    "peak": "any",
+    "weight": 1,
+    "merchantDistrict": "laojie",
+    "dropDistrict": "same",
+    "baseFeeCents": 650,
+    "estTravelMin": 3.6,
+    "dropBuildingType": "qilou"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "reg_uncle_zhang",
+    "name": {
+      "zh": "保安老张",
+      "en": "Guard Zhang"
+    },
+    "desc": {
+      "zh": "嘴硬心软的保安，总说“登记，登记”。",
+      "en": "A gruff but kind security guard who always says \"sign in, please\"."
+    },
+    "building": "bld_laojie_01",
+    "favoriteDishes": [
+      "dish_double_skin_milk"
+    ],
+    "tipBonus": 1,
+    "ratingForgiveness": 0.5,
+    "chapters": [
+      {
+        "id": "ch1",
+        "minDay": 2,
+        "when": "deliver && random < 0.5",
+        "event": "evt_a_barefoot_open"
+      }
+    ]
+  }
+]

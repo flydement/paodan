@@ -1,0 +1,11 @@
+{
+  "app.title": "跑单",
+  "app.subtitle": "临江市外卖骑手日常",
+  "ui.start": "开始接单",
+  "ui.loading": "加载中…",
+  "ui.error.load": "数据加载失败",
+  "hud.money": "收入",
+  "hud.rating": "口碑",
+  "hud.battery": "电量",
+  "hud.stamina": "体力"
+}

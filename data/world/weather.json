@@ -1,0 +1,13 @@
+[
+  {
+    "id": "wx_sunny",
+    "name": { "zh": "晴", "en": "Sunny" },
+    "speedMul": 1.0,
+    "batteryMul": 1.0,
+    "staminaMul": 1.0,
+    "slipChance": 0,
+    "orderBoost": 1.0,
+    "rain": false,
+    "weight": 5
+  }
+]

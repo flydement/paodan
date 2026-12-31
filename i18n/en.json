@@ -1,0 +1,11 @@
+{
+  "app.title": "Rush Order",
+  "app.subtitle": "A delivery rider's days in Linjiang",
+  "ui.start": "Start Shift",
+  "ui.loading": "Loading...",
+  "ui.error.load": "Failed to load data",
+  "hud.money": "Money",
+  "hud.rating": "Rating",
+  "hud.battery": "Battery",
+  "hud.stamina": "Stamina"
+}

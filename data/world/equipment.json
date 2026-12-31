@@ -1,0 +1,21 @@
+[
+  {
+    "id": "eq_ebike_swap",
+    "slot": "vehicle",
+    "tier": 2,
+    "name": {
+      "zh": "换电款电动车",
+      "en": "Swappable-Battery E-bike"
+    },
+    "desc": {
+      "zh": "续航更长，换电更快。",
+      "en": "Longer range and faster battery swaps."
+    },
+    "requires": null,
+    "stats": {
+      "speedMul": 1.1,
+      "batteryDrainMul": 0.85
+    },
+    "priceCents": 30000
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "evt_b_note_dont_knock",
+    "category": "note",
+    "tone": "choice",
+    "when": "deliver && random < 0.2",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "“别敲门”",
+      "en": "\"Don't Knock\""
+    },
+    "text": {
+      "zh": "备注写着：孩子睡了，别敲门。门铃上还贴着一张手写的“轻”。",
+      "en": "The note says the baby is asleep, don't knock. A handwritten \"gently\" is taped by the bell."
+    },
+    "options": [
+      {
+        "id": "text",
+        "label": {
+          "zh": "发消息，放门口拍照",
+          "en": "Text, leave at door, take photo"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 5
+          },
+          {
+            "k": "flag",
+            "v": "photo_taken"
+          }
+        ],
+        "result": {
+          "zh": "安静地完成了交付。",
+          "en": "A silent handoff."
+        }
+      },
+      {
+        "id": "ring",
+        "label": {
+          "zh": "轻按一下门铃",
+          "en": "Press the bell lightly"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": -5
+          }
+        ],
+        "result": {
+          "zh": "里面传来一声婴儿的哭。",
+          "en": "A baby's cry comes from inside."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  }
+]

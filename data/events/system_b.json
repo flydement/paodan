@@ -1,0 +1,70 @@
+[
+  {
+    "id": "evt_b_swap_queue",
+    "category": "system",
+    "tone": "trouble",
+    "interactive": true,
+    "regularId": null,
+    "when": "travel && battery < 30 && random < 0.3",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "换电柜排队",
+      "en": "Battery Swap Queue"
+    },
+    "text": {
+      "zh": "换电柜前排着三辆车，屏幕上写着“预计等待 4 分钟”。",
+      "en": "Three bikes are queued at the swap station. The screen says \"Estimated wait: 4 min\"."
+    },
+    "options": [
+      {
+        "id": "wait",
+        "label": {
+          "zh": "老实排队",
+          "en": "Wait in line"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": 4
+          },
+          {
+            "k": "battery",
+            "d": 30
+          }
+        ],
+        "result": {
+          "zh": "终于轮到你，电满了。",
+          "en": "Your turn at last. Fully charged."
+        }
+      },
+      {
+        "id": "push",
+        "label": {
+          "zh": "推车去下一个柜",
+          "en": "Walk to the next station"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": 3
+          },
+          {
+            "k": "stamina",
+            "d": -8
+          },
+          {
+            "k": "battery",
+            "d": 30
+          }
+        ],
+        "result": {
+          "zh": "累，但没排队。",
+          "en": "Tiring, but no queue."
+        }
+      }
+    ],
+    "effects": []
+  }
+]

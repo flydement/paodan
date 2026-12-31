@@ -1,0 +1,66 @@
+[
+  {
+    "id": "evt_b_route_sudden_rain",
+    "category": "route",
+    "tone": "trouble",
+    "when": "travel && raining && random < 0.2",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "路口突然下雨",
+      "en": "Sudden Downpour"
+    },
+    "text": {
+      "zh": "雨点砸下来，保温箱盖得严严实实，你的袜子没有。",
+      "en": "Rain hammers down. The delivery box is sealed tight. Your socks are not."
+    },
+    "options": [
+      {
+        "id": "push",
+        "label": {
+          "zh": "硬着头皮冲",
+          "en": "Push through"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": -5
+          },
+          {
+            "k": "timeMin",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "到了，浑身湿透。",
+          "en": "You arrive soaked."
+        }
+      },
+      {
+        "id": "wait",
+        "label": {
+          "zh": "躲一会儿",
+          "en": "Shelter for a bit"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "雨小了，时间也少了。",
+          "en": "The rain eases. So does your time."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  }
+]

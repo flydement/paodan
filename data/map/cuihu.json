@@ -1,0 +1,1 @@
+{ "district": "cuihu", "tileSize": 16, "width": 8, "height": 6, "modes": ["ebike", "bike", "walk"], "legend": { ".": "ground" }, "tiles": ["........", "........", "........", "........", "........", "........"], "nodes": [], "edges": [], "_note": "placeholder; owner world+render replaces" }
