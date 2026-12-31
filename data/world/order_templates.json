@@ -611,7 +611,6 @@
       "includeDupeDoor": false
     },
     "eventPool": [
-      "evt_a_parrot_greets",
       "evt_a_downstairs_call",
       "evt_b_note_call_first",
       "evt_a_soup_spilled",

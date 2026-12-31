@@ -142,7 +142,7 @@
     ],
     "effects": [],
     "interactive": true,
-    "regularId": null
+    "regularId": "reg_auntie_gui"
   },
   {
     "id": "evt_a_smiley_bag",
@@ -321,70 +321,6 @@
         "result": {
           "zh": "你抱着餐，鞠了一躬。",
           "en": "You hug the bag and give a small bow."
-        }
-      }
-    ],
-    "effects": [],
-    "interactive": true,
-    "regularId": null
-  },
-  {
-    "id": "evt_a_stamp_card",
-    "category": "merchant",
-    "tone": "comedy",
-    "when": "pickup && day >= 3 && random < 0.1",
-    "weight": 1,
-    "cooldown": 5,
-    "once": false,
-    "title": {
-      "zh": "集章卡",
-      "en": "The Stamp Card"
-    },
-    "text": {
-      "zh": "店员递来一张小卡：“来取餐五次，送你一杯豆浆。”已经盖了四个章。",
-      "en": "The staff hand you a little card: \"Five pickups, free soy milk.\" Four stamps already."
-    },
-    "options": [
-      {
-        "id": "stamp",
-        "label": {
-          "zh": "盖章，期待下次",
-          "en": "Stamp it, look forward"
-        },
-        "effects": [
-          {
-            "k": "rating",
-            "d": 2
-          },
-          {
-            "k": "stamina",
-            "d": 4
-          }
-        ],
-        "result": {
-          "zh": "店员说：“你是我们最稳的骑手。”",
-          "en": "\"You're our most reliable rider,\" says the staff."
-        }
-      },
-      {
-        "id": "gift",
-        "label": {
-          "zh": "把豆浆让给顾客",
-          "en": "Pass the drink to a customer"
-        },
-        "effects": [
-          {
-            "k": "rating",
-            "d": 4
-          },
-          {
-            "k": "tip",
-            "d": 100
-          }
-        ],
-        "result": {
-          "zh": "你把豆浆递给了下一位顾客。",
-          "en": "You hand the soy milk on to the next customer."
         }
       }
     ],
@@ -1265,70 +1201,6 @@
     "regularId": null
   },
   {
-    "id": "evt_a_neighbor_shop",
-    "category": "merchant",
-    "tone": "choice",
-    "when": "wait && random < 0.08",
-    "weight": 1,
-    "cooldown": 5,
-    "once": false,
-    "title": {
-      "zh": "老板托你捎份汤",
-      "en": "A Favour for the Next Shop"
-    },
-    "text": {
-      "zh": "老板指着隔壁：“顺路给隔壁带一小份汤，他们家老人爱喝。”",
-      "en": "The owner points next door: \"On your way, drop this soup by? Their elder loves it.\""
-    },
-    "options": [
-      {
-        "id": "yes",
-        "label": {
-          "zh": "顺路带过去",
-          "en": "Sure, drop it by"
-        },
-        "effects": [
-          {
-            "k": "stamina",
-            "d": -2
-          },
-          {
-            "k": "rating",
-            "d": 4
-          },
-          {
-            "k": "timeMin",
-            "d": -1
-          }
-        ],
-        "result": {
-          "zh": "隔壁老人乐呵呵地收下，还说“好孩子”。",
-          "en": "The elder receives it happily: \"Good kid.\""
-        }
-      },
-      {
-        "id": "no",
-        "label": {
-          "zh": "说赶时间，请别家的人",
-          "en": "Say you're pressed for time"
-        },
-        "effects": [
-          {
-            "k": "rating",
-            "d": 0
-          }
-        ],
-        "result": {
-          "zh": "老板说：“那我自己去。”",
-          "en": "\"I'll walk it over,\" says the owner."
-        }
-      }
-    ],
-    "effects": [],
-    "interactive": true,
-    "regularId": null
-  },
-  {
     "id": "evt_a_double_ready",
     "category": "merchant",
     "tone": "choice",
@@ -1418,65 +1290,49 @@
     "regularId": null
   },
   {
-    "id": "evt_a_custom_note",
+    "id": "evt_a_reg_gui_1",
     "category": "merchant",
-    "tone": "choice",
-    "when": "wait && random < 0.08",
-    "weight": 1,
-    "cooldown": 4,
-    "once": false,
+    "tone": "comedy",
+    "when": "wait && district == 'laojie' && day >= 2",
+    "weight": 3,
+    "cooldown": 5,
+    "once": true,
     "title": {
-      "zh": "备注：少放辣",
-      "en": "Note: Less Spicy"
+      "zh": "小黑板上的名字",
+      "en": "Your Name on the Blackboard"
     },
     "text": {
-      "zh": "订单备注写着“微辣”，厨师说：“我们家的微辣就是普通辣。”",
-      "en": "The note says \"mild.\" The cook says: \"Our mild is everyone else's medium.\""
+      "zh": "糖水铺的小黑板上，写着你的名字，旁边画了个笑脸。桂姨：“方便记。”",
+      "en": "On the shop's little blackboard, your name, with a smiley beside it. Auntie Gui: \"Easier to remember.\""
     },
     "options": [
       {
-        "id": "mild",
+        "id": "ask",
         "label": {
-          "zh": "让他再少放点辣",
-          "en": "Ask for even less"
+          "zh": "问：为什么是我",
+          "en": "Ask: \"Why me?\""
         },
         "effects": [
-          {
-            "k": "timeMin",
-            "d": -2
-          },
           {
             "k": "rating",
             "d": 3
-          }
-        ],
-        "result": {
-          "zh": "厨师挠头：“那就当‘特微辣’。”",
-          "en": "The cook scratches his head: \"Fine, 'extra mild'.\""
-        }
-      },
-      {
-        "id": "ok",
-        "label": {
-          "zh": "按标准做",
-          "en": "Go with the standard"
-        },
-        "effects": [
+          },
           {
-            "k": "rating",
-            "d": -1
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_auntie_gui"
           }
         ],
         "result": {
-          "zh": "你打包出门，希望顾客喜欢。",
-          "en": "You pack it up, hoping for the best."
+          "zh": "她笑：“因为你每次都说谢谢。”",
+          "en": "\"Because you always say thanks,\" she laughs."
         }
       },
       {
-        "id": "side",
+        "id": "draw",
         "label": {
-          "zh": "把辣酱单独装一小盒",
-          "en": "Pack hot sauce on the side"
+          "zh": "也给她画个笑脸",
+          "en": "Draw her a smiley too"
         },
         "effects": [
           {
@@ -1484,18 +1340,245 @@
             "d": 4
           },
           {
-            "k": "timeMin",
-            "d": -1
+            "k": "stamina",
+            "d": 3
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_auntie_gui"
           }
         ],
         "result": {
-          "zh": "顾客可以自己加，皆大欢喜。",
-          "en": "The customer can add their own. Everyone wins."
+          "zh": "她看了很久，把粉笔收进了围裙。",
+          "en": "She studies it, then tucks the chalk into her apron."
+        }
+      },
+      {
+        "id": "spoon",
+        "label": {
+          "zh": "说：那我多喝一勺",
+          "en": "Say: \"Then I'll take an extra spoon\""
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "stamina",
+            "d": 5
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_auntie_gui"
+          }
+        ],
+        "result": {
+          "zh": "她舀得满满的：“喝吧喝吧。”",
+          "en": "She fills it to the brim: \"Drink, drink.\""
         }
       }
     ],
     "effects": [],
     "interactive": true,
-    "regularId": null
+    "regularId": "reg_auntie_gui"
+  },
+  {
+    "id": "evt_a_reg_gui_2",
+    "category": "merchant",
+    "tone": "choice",
+    "when": "pickup && district == 'laojie' && day >= 7",
+    "weight": 3,
+    "cooldown": 5,
+    "once": true,
+    "title": {
+      "zh": "桂姨的伞",
+      "en": "Auntie Gui's Umbrella"
+    },
+    "text": {
+      "zh": "天阴得厉害，桂姨把伞塞给你，自己去收门口的小板凳：“糖水怕潮，人更怕冷。”",
+      "en": "Heavy clouds. Auntie Gui hands you her umbrella and goes to haul in the stools. \"Sweet soup hates damp. People hate cold more.\""
+    },
+    "options": [
+      {
+        "id": "take",
+        "label": {
+          "zh": "收下，路上小心用",
+          "en": "Take it, use it carefully"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "stamina",
+            "d": 5
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_auntie_gui"
+          }
+        ],
+        "result": {
+          "zh": "伞骨有点旧，却很稳。",
+          "en": "The ribs are old but steady."
+        }
+      },
+      {
+        "id": "help",
+        "label": {
+          "zh": "先帮她搬板凳",
+          "en": "Help carry the stools first"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": -3
+          },
+          {
+            "k": "rating",
+            "d": 5
+          },
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_auntie_gui"
+          }
+        ],
+        "result": {
+          "zh": "板凳进了屋，她硬塞给你一小包姜糖。",
+          "en": "Stools inside, she presses a small bag of ginger candy on you."
+        }
+      },
+      {
+        "id": "refuse",
+        "label": {
+          "zh": "说不用，自己有雨衣",
+          "en": "Decline, you have a raincoat"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 1
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_auntie_gui"
+          }
+        ],
+        "result": {
+          "zh": "她点点头：“那你路上慢点。”",
+          "en": "\"Then go slow,\" she nods."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": "reg_auntie_gui"
+  },
+  {
+    "id": "evt_a_reg_qiang_2",
+    "category": "merchant",
+    "tone": "choice",
+    "when": "wait && district == 'xincun' && day >= 7",
+    "weight": 3,
+    "cooldown": 5,
+    "once": true,
+    "title": {
+      "zh": "备注：今天有点累",
+      "en": "Note: A Bit Tired Today"
+    },
+    "text": {
+      "zh": "等餐时，你看到阿强的备注：“今天有点累。”你不知道该回什么。",
+      "en": "While waiting, you see Aqiang's note: \"A bit tired today.\" You don't know what to reply."
+    },
+    "options": [
+      {
+        "id": "soup",
+        "label": {
+          "zh": "请店里多加一份汤",
+          "en": "Ask the shop for extra soup"
+        },
+        "effects": [
+          {
+            "k": "money",
+            "d": -100
+          },
+          {
+            "k": "rating",
+            "d": 5
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_worker_qiang"
+          }
+        ],
+        "result": {
+          "zh": "阿强收到汤，回了一个“谢”。",
+          "en": "Aqiang gets the soup and replies with one word: \"Thanks.\""
+        }
+      },
+      {
+        "id": "note",
+        "label": {
+          "zh": "在小票上写：加油",
+          "en": "Write \"hang in there\" on the ticket"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 4
+          },
+          {
+            "k": "tip",
+            "d": 100
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_worker_qiang"
+          }
+        ],
+        "result": {
+          "zh": "他把小票折好，放进了口袋。",
+          "en": "He folds the ticket into his pocket."
+        }
+      },
+      {
+        "id": "plain",
+        "label": {
+          "zh": "照常送，什么都不说",
+          "en": "Deliver as usual, say nothing"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 1
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_worker_qiang"
+          }
+        ],
+        "result": {
+          "zh": "他接过饭，朝你点点头。",
+          "en": "He takes the meal and nods at you."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": "reg_worker_qiang"
   }
 ]

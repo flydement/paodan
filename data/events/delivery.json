@@ -235,130 +235,6 @@
     "regularId": null
   },
   {
-    "id": "evt_a_parrot_greets",
-    "category": "delivery",
-    "tone": "comedy",
-    "when": "deliver && random < 0.08",
-    "weight": 1,
-    "cooldown": 5,
-    "once": false,
-    "title": {
-      "zh": "会说话的鹦鹉",
-      "en": "The Doorbell Parrot"
-    },
-    "text": {
-      "zh": "你还没按铃，屋里就传来一声：“来啦来啦！”开门的是一只鹦鹉。",
-      "en": "You haven't even rung yet. From inside: \"Coming, coming!\" The \"doorman\" is a parrot on the shelf."
-    },
-    "options": [
-      {
-        "id": "reply",
-        "label": {
-          "zh": "回它：谢谢你！",
-          "en": "Reply: \"Thanks, buddy!\""
-        },
-        "effects": [
-          {
-            "k": "rating",
-            "d": 2
-          }
-        ],
-        "result": {
-          "zh": "它学你说了一遍，主人在屋里笑出声。",
-          "en": "It repeats you. The owner laughs from the next room."
-        }
-      },
-      {
-        "id": "wait",
-        "label": {
-          "zh": "等主人来开门",
-          "en": "Wait for the owner"
-        },
-        "effects": [
-          {
-            "k": "tip",
-            "d": 50
-          },
-          {
-            "k": "timeMin",
-            "d": -1
-          }
-        ],
-        "result": {
-          "zh": "主人跑出来，塞给你一小把瓜子。",
-          "en": "The owner rushes out and slips you a handful of sunflower seeds."
-        }
-      }
-    ],
-    "effects": [],
-    "interactive": true,
-    "regularId": null
-  },
-  {
-    "id": "evt_a_cat_at_door",
-    "category": "delivery",
-    "tone": "comedy",
-    "when": "deliver && building != 'office' && random < 0.1",
-    "weight": 1,
-    "cooldown": 4,
-    "once": false,
-    "title": {
-      "zh": "猫来应门",
-      "en": "The Cat Answers"
-    },
-    "text": {
-      "zh": "门开了条缝，一只橘猫坐在门口，看看你，又看看你手里的餐。",
-      "en": "The door cracks open. An orange cat sits there, looking at you, then at the bag in your hand."
-    },
-    "options": [
-      {
-        "id": "wait_owner",
-        "label": {
-          "zh": "礼貌地等主人",
-          "en": "Politely wait for the owner"
-        },
-        "effects": [
-          {
-            "k": "rating",
-            "d": 3
-          },
-          {
-            "k": "timeMin",
-            "d": -1
-          }
-        ],
-        "result": {
-          "zh": "主人跑来道歉：“它每天都想先验货。”",
-          "en": "The owner hurries over: \"It inspects every delivery first.\""
-        }
-      },
-      {
-        "id": "pet",
-        "label": {
-          "zh": "隔空夸它一句",
-          "en": "Compliment the cat"
-        },
-        "effects": [
-          {
-            "k": "tip",
-            "d": 50
-          },
-          {
-            "k": "rating",
-            "d": 1
-          }
-        ],
-        "result": {
-          "zh": "猫眯了眯眼，像在说：准了。",
-          "en": "The cat narrows its eyes. Approved."
-        }
-      }
-    ],
-    "effects": [],
-    "interactive": true,
-    "regularId": null
-  },
-  {
     "id": "evt_a_video_call",
     "category": "delivery",
     "tone": "comedy",
@@ -595,70 +471,6 @@
         "result": {
           "zh": "路上你咬了一口，居然很香。",
           "en": "You take a bite on the road. Surprisingly good."
-        }
-      }
-    ],
-    "effects": [],
-    "interactive": true,
-    "regularId": null
-  },
-  {
-    "id": "evt_a_rain_towel",
-    "category": "delivery",
-    "tone": "comedy",
-    "when": "deliver && raining && random < 0.2",
-    "weight": 1,
-    "cooldown": 3,
-    "once": false,
-    "title": {
-      "zh": "递来一条毛巾",
-      "en": "A Towel in the Rain"
-    },
-    "text": {
-      "zh": "顾客看你一身水，转身拿了条干毛巾：“先擦擦，别感冒。”",
-      "en": "Seeing you drenched, the customer fetches a dry towel. \"Dry off first. Don't catch a cold.\""
-    },
-    "options": [
-      {
-        "id": "use",
-        "label": {
-          "zh": "道谢，擦一下脸",
-          "en": "Thank them and wipe your face"
-        },
-        "effects": [
-          {
-            "k": "stamina",
-            "d": 6
-          },
-          {
-            "k": "rating",
-            "d": 3
-          }
-        ],
-        "result": {
-          "zh": "毛巾有股阳光味，你精神了点。",
-          "en": "The towel smells of sunshine. You perk up."
-        }
-      },
-      {
-        "id": "decline",
-        "label": {
-          "zh": "笑着说不用，怕弄湿",
-          "en": "Decline, you'd get it wet"
-        },
-        "effects": [
-          {
-            "k": "tip",
-            "d": 100
-          },
-          {
-            "k": "rating",
-            "d": 2
-          }
-        ],
-        "result": {
-          "zh": "对方硬塞了一瓶热姜茶。",
-          "en": "They press a hot ginger tea into your hands anyway."
         }
       }
     ],
@@ -1239,176 +1051,6 @@
     "regularId": null
   },
   {
-    "id": "evt_a_locker_full",
-    "category": "delivery",
-    "tone": "trouble",
-    "when": "deliver && method == 'locker' && random < 0.25",
-    "weight": 1,
-    "cooldown": 3,
-    "once": false,
-    "title": {
-      "zh": "智能柜满了",
-      "en": "The Locker Is Full"
-    },
-    "text": {
-      "zh": "取餐柜的格子全满了，屏幕上一排红字，像在笑你。",
-      "en": "Every compartment in the locker is taken. A row of red text seems to smirk."
-    },
-    "options": [
-      {
-        "id": "wait",
-        "label": {
-          "zh": "等人取走一格",
-          "en": "Wait for a free slot"
-        },
-        "effects": [
-          {
-            "k": "timeMin",
-            "d": -3
-          },
-          {
-            "k": "rating",
-            "d": 1
-          }
-        ],
-        "result": {
-          "zh": "有人取走一格，你赶紧塞进去。",
-          "en": "Someone empties a slot. You slide yours in fast."
-        }
-      },
-      {
-        "id": "call",
-        "label": {
-          "zh": "打电话让顾客下楼取",
-          "en": "Call the customer down"
-        },
-        "effects": [
-          {
-            "k": "timeMin",
-            "d": -2
-          },
-          {
-            "k": "rating",
-            "d": 2
-          }
-        ],
-        "result": {
-          "zh": "顾客说：“我这就下来，辛苦！”",
-          "en": "\"Coming down now, thanks!\""
-        }
-      },
-      {
-        "id": "guardroom",
-        "label": {
-          "zh": "交给保安室，拍照留证",
-          "en": "Leave with the guard, take a photo"
-        },
-        "effects": [
-          {
-            "k": "rating",
-            "d": 1
-          },
-          {
-            "k": "flag",
-            "v": "guard_proof"
-          }
-        ],
-        "result": {
-          "zh": "保安点点头：“放这吧，登记一下。”",
-          "en": "The guard nods: \"Put it here. Sign please.\""
-        }
-      }
-    ],
-    "effects": [],
-    "interactive": true,
-    "regularId": null
-  },
-  {
-    "id": "evt_a_mall_lost",
-    "category": "delivery",
-    "tone": "trouble",
-    "when": "deliver && building == 'mall' && random < 0.15",
-    "weight": 1,
-    "cooldown": 4,
-    "once": false,
-    "title": {
-      "zh": "商场迷宫",
-      "en": "Lost in the Mall"
-    },
-    "text": {
-      "zh": "商场四层的出口指示牌互相“打架”，你绕了两圈，又回到那家玩具店。",
-      "en": "Exit signs in the mall contradict each other. You circle back to the same toy shop twice."
-    },
-    "options": [
-      {
-        "id": "map",
-        "label": {
-          "zh": "看导览图",
-          "en": "Check the directory"
-        },
-        "effects": [
-          {
-            "k": "timeMin",
-            "d": -2
-          },
-          {
-            "k": "rating",
-            "d": 1
-          }
-        ],
-        "result": {
-          "zh": "导览图上的红点说：你在这里。你想：废话。",
-          "en": "The red dot says \"You are here.\" You think: yes, thanks."
-        }
-      },
-      {
-        "id": "ask",
-        "label": {
-          "zh": "问店员",
-          "en": "Ask a clerk"
-        },
-        "effects": [
-          {
-            "k": "timeMin",
-            "d": -1
-          },
-          {
-            "k": "rating",
-            "d": 2
-          }
-        ],
-        "result": {
-          "zh": "店员伸手指路，顺口说：“加油。”",
-          "en": "A clerk points the way: \"Hang in there!\""
-        }
-      },
-      {
-        "id": "stairs",
-        "label": {
-          "zh": "走楼梯，别等电梯",
-          "en": "Skip the lift, take stairs"
-        },
-        "effects": [
-          {
-            "k": "stamina",
-            "d": -6
-          },
-          {
-            "k": "timeMin",
-            "d": 1
-          }
-        ],
-        "result": {
-          "zh": "楼梯口比想象的近，你喘着气到了。",
-          "en": "The stairwell is closer than you thought. You arrive puffing."
-        }
-      }
-    ],
-    "effects": [],
-    "interactive": true,
-    "regularId": null
-  },
-  {
     "id": "evt_a_tea_tower",
     "category": "delivery",
     "tone": "trouble",
@@ -1639,70 +1281,6 @@
         "result": {
           "zh": "前台一个电话，顾客立刻下来了。",
           "en": "One call from the desk and the customer is right down."
-        }
-      }
-    ],
-    "effects": [],
-    "interactive": true,
-    "regularId": null
-  },
-  {
-    "id": "evt_a_tower_mixup",
-    "category": "delivery",
-    "tone": "trouble",
-    "when": "deliver && building == 'residence' && district == 'cuihu' && random < 0.12",
-    "weight": 1,
-    "cooldown": 4,
-    "once": false,
-    "title": {
-      "zh": "A 栋 B 栋",
-      "en": "Tower A or Tower B"
-    },
-    "text": {
-      "zh": "订单只写了“翠湖苑 8 号楼”，可小区有 A 栋也有 B 栋，两边都有 8 楼。",
-      "en": "The order just says \"Cuihu Court, Tower 8.\" There's an A and a B, and both have floor 8."
-    },
-    "options": [
-      {
-        "id": "call",
-        "label": {
-          "zh": "打电话问一句",
-          "en": "Phone to check"
-        },
-        "effects": [
-          {
-            "k": "timeMin",
-            "d": -1
-          },
-          {
-            "k": "rating",
-            "d": 2
-          }
-        ],
-        "result": {
-          "zh": "“B 栋！”顾客说，“我马上下来接你。”",
-          "en": "\"Tower B!\" says the customer. \"I'll come meet you.\""
-        }
-      },
-      {
-        "id": "guess_a",
-        "label": {
-          "zh": "先去 A 栋碰碰运气",
-          "en": "Try Tower A first"
-        },
-        "effects": [
-          {
-            "k": "timeMin",
-            "d": -3
-          },
-          {
-            "k": "stamina",
-            "d": -4
-          }
-        ],
-        "result": {
-          "zh": "A 栋没人，你又折回 B 栋，爬得有点喘。",
-          "en": "Nobody in A. You double back to B, a bit winded."
         }
       }
     ],
@@ -2115,70 +1693,6 @@
     "regularId": null
   },
   {
-    "id": "evt_a_take_trash",
-    "category": "delivery",
-    "tone": "choice",
-    "when": "deliver && building == 'residence' && random < 0.08",
-    "weight": 1,
-    "cooldown": 5,
-    "once": false,
-    "title": {
-      "zh": "顺手带个垃圾",
-      "en": "Mind the Trash?"
-    },
-    "text": {
-      "zh": "顾客接过餐，不好意思地问：“你下楼……能顺便把这袋垃圾带下去吗？”",
-      "en": "The customer takes the food, shyly asks: \"Heading down? Could you take this trash bag along?\""
-    },
-    "options": [
-      {
-        "id": "help",
-        "label": {
-          "zh": "好的，帮你扔",
-          "en": "Sure, I'll toss it"
-        },
-        "effects": [
-          {
-            "k": "stamina",
-            "d": -2
-          },
-          {
-            "k": "rating",
-            "d": 5
-          },
-          {
-            "k": "tip",
-            "d": 100
-          }
-        ],
-        "result": {
-          "zh": "垃圾桶在楼下拐角，你扔完他发来一个谢字。",
-          "en": "The bin is around the corner. You toss it and get a thank-you text."
-        }
-      },
-      {
-        "id": "polite_no",
-        "label": {
-          "zh": "抱歉，赶时间",
-          "en": "Sorry, short on time"
-        },
-        "effects": [
-          {
-            "k": "rating",
-            "d": 0
-          }
-        ],
-        "result": {
-          "zh": "对方说：“没事没事。”",
-          "en": "\"No worries at all,\" they say."
-        }
-      }
-    ],
-    "effects": [],
-    "interactive": true,
-    "regularId": null
-  },
-  {
     "id": "evt_a_downstairs_call",
     "category": "delivery",
     "tone": "choice",
@@ -2332,91 +1846,6 @@
     "regularId": null
   },
   {
-    "id": "evt_a_neighbor_offer",
-    "category": "delivery",
-    "tone": "choice",
-    "when": "deliver && building == 'residence' && random < 0.1",
-    "weight": 1,
-    "cooldown": 4,
-    "once": false,
-    "title": {
-      "zh": "邻居愿意代收",
-      "en": "The Helpful Neighbor"
-    },
-    "text": {
-      "zh": "顾客不在家，隔壁大姐探出头：“我帮你收吧，我认识她。”",
-      "en": "The customer isn't home. The next-door neighbor leans out: \"I'll hold it, I know her.\""
-    },
-    "options": [
-      {
-        "id": "ok",
-        "label": {
-          "zh": "请大姐代收，拍照",
-          "en": "Let her hold it, take a photo"
-        },
-        "effects": [
-          {
-            "k": "rating",
-            "d": 1
-          },
-          {
-            "k": "flag",
-            "v": "photo_proof"
-          }
-        ],
-        "result": {
-          "zh": "大姐拍胸口：“放心，我家冰箱借她用。”",
-          "en": "\"Leave it to me,\" she says, patting her chest."
-        }
-      },
-      {
-        "id": "call",
-        "label": {
-          "zh": "先打电话确认",
-          "en": "Call to confirm first"
-        },
-        "effects": [
-          {
-            "k": "timeMin",
-            "d": -2
-          },
-          {
-            "k": "rating",
-            "d": 3
-          }
-        ],
-        "result": {
-          "zh": "顾客在电话里说：“可以可以，那是我邻居。”",
-          "en": "On the phone: \"Sure, that's my neighbor.\""
-        }
-      },
-      {
-        "id": "decline",
-        "label": {
-          "zh": "谢谢，我等顾客",
-          "en": "Thanks, I'll wait"
-        },
-        "effects": [
-          {
-            "k": "timeMin",
-            "d": -3
-          },
-          {
-            "k": "rating",
-            "d": 2
-          }
-        ],
-        "result": {
-          "zh": "你多等了会儿，顾客急匆匆赶回。",
-          "en": "You wait a bit. The customer hurries back."
-        }
-      }
-    ],
-    "effects": [],
-    "interactive": true,
-    "regularId": null
-  },
-  {
     "id": "evt_a_elder_phone",
     "category": "delivery",
     "tone": "choice",
@@ -2502,69 +1931,423 @@
     "regularId": null
   },
   {
-    "id": "evt_a_gate_confirm",
+    "id": "evt_a_reg_zhang_1",
     "category": "delivery",
-    "tone": "choice",
-    "when": "deliver && building == 'residence' && dinner && random < 0.12",
-    "weight": 1,
-    "cooldown": 4,
-    "once": false,
+    "tone": "trouble",
+    "when": "deliver && district == 'cuihu' && building == 'residence' && day >= 2",
+    "weight": 3,
+    "cooldown": 5,
+    "once": true,
     "title": {
-      "zh": "门岗要业主确认",
-      "en": "Gate Needs a Yes"
+      "zh": "老张的登记本",
+      "en": "Zhang's Sign-in Book"
     },
     "text": {
-      "zh": "小区门岗拦住你：“要业主确认才能放行。”电话打过去，一直占线。",
-      "en": "The gatehouse stops you: \"Owner must approve entry.\" The call goes to a busy tone."
+      "zh": "老张把本子推过来：“名字，电话，哪栋楼。”你昨天刚填过。他说：“昨天是昨天。”",
+      "en": "Zhang slides the book over: \"Name, phone, which block.\" You signed yesterday. \"Yesterday was yesterday,\" he says."
+    },
+    "options": [
+      {
+        "id": "sign",
+        "label": {
+          "zh": "再认真填一遍",
+          "en": "Fill it out again"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_uncle_zhang"
+          }
+        ],
+        "result": {
+          "zh": "他点点头，把本子合上，像盖了个章。",
+          "en": "He nods and shuts the book like stamping it."
+        }
+      },
+      {
+        "id": "greet",
+        "label": {
+          "zh": "笑着说：张叔好",
+          "en": "Grin: \"Morning, Uncle Zhang\""
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 3
+          },
+          {
+            "k": "stamina",
+            "d": 3
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_uncle_zhang"
+          }
+        ],
+        "result": {
+          "zh": "他板着脸说“嗯”，嘴角却动了一下。",
+          "en": "\"Hm,\" he says, stone-faced. His mouth twitches."
+        }
+      },
+      {
+        "id": "show",
+        "label": {
+          "zh": "把订单给他看，走快点",
+          "en": "Show him the order, move along"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": 1
+          },
+          {
+            "k": "rating",
+            "d": 1
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_uncle_zhang"
+          }
+        ],
+        "result": {
+          "zh": "他看了一眼：“行，快去。”",
+          "en": "He glances: \"Fine. Go on.\""
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": "reg_uncle_zhang"
+  },
+  {
+    "id": "evt_a_reg_zhang_2",
+    "category": "delivery",
+    "tone": "choice",
+    "when": "deliver && district == 'cuihu' && building == 'residence' && day >= 8",
+    "weight": 3,
+    "cooldown": 5,
+    "once": true,
+    "title": {
+      "zh": "老张的温水",
+      "en": "Zhang's Warm Water"
+    },
+    "text": {
+      "zh": "送完单，老张往你手里塞一瓶温水：“夏天别光顾着赶路。”他看着你的车筐。",
+      "en": "After a drop, Zhang presses a bottle of warm water on you. \"Don't just watch the clock in summer.\" He eyes your basket."
+    },
+    "options": [
+      {
+        "id": "take",
+        "label": {
+          "zh": "收下，喝一口",
+          "en": "Take it and drink"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": 10
+          },
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_uncle_zhang"
+          }
+        ],
+        "result": {
+          "zh": "水是温的，他假装在看别处。",
+          "en": "The water is warm. He pretends to look elsewhere."
+        }
+      },
+      {
+        "id": "trade",
+        "label": {
+          "zh": "回他一块薄荷糖",
+          "en": "Trade him a mint"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 4
+          },
+          {
+            "k": "tip",
+            "d": 100
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_uncle_zhang"
+          }
+        ],
+        "result": {
+          "zh": "他收下糖：“别误了事。”",
+          "en": "He pockets the mint: \"Don't be late.\""
+        }
+      },
+      {
+        "id": "later",
+        "label": {
+          "zh": "说下次再喝，赶时间",
+          "en": "Say next time, you're pressed"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": 1
+          },
+          {
+            "k": "rating",
+            "d": 0
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_uncle_zhang"
+          }
+        ],
+        "result": {
+          "zh": "他把水放回岗亭：“给你留着。”",
+          "en": "He sets it back in the booth: \"I'll keep it for you.\""
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": "reg_uncle_zhang"
+  },
+  {
+    "id": "evt_a_reg_chen_1",
+    "category": "delivery",
+    "tone": "comedy",
+    "when": "deliver && district == 'cuihu' && building == 'residence' && day >= 3",
+    "weight": 3,
+    "cooldown": 5,
+    "once": true,
+    "title": {
+      "zh": "门口的小纸条",
+      "en": "A Note at the Door"
+    },
+    "text": {
+      "zh": "陈姐门口多了张小纸条：“谢谢你轻轻的。”后面画了一只熊猫。",
+      "en": "Chen's door has a small note: \"Thanks for being quiet.\" A panda is drawn underneath."
+    },
+    "options": [
+      {
+        "id": "photo",
+        "label": {
+          "zh": "悄悄拍张照",
+          "en": "Quietly snap a photo"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "tip",
+            "d": 100
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_mama_chen"
+          }
+        ],
+        "result": {
+          "zh": "熊猫圆滚滚的，你拍完踮脚走了。",
+          "en": "A round little panda. You photograph it and tiptoe off."
+        }
+      },
+      {
+        "id": "reply",
+        "label": {
+          "zh": "在背面也画个熊猫",
+          "en": "Draw a panda on the back"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 4
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_mama_chen"
+          }
+        ],
+        "result": {
+          "zh": "你画得有点歪，但很用心。",
+          "en": "A bit wobbly, but drawn with care."
+        }
+      },
+      {
+        "id": "leave",
+        "label": {
+          "zh": "放好餐，轻轻离开",
+          "en": "Leave the food, slip away"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 1
+          },
+          {
+            "k": "stamina",
+            "d": 2
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_mama_chen"
+          }
+        ],
+        "result": {
+          "zh": "门后传来一声很小的“咔哒”，像在说收到。",
+          "en": "A tiny click behind the door, like \"received.\""
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": "reg_mama_chen"
+  },
+  {
+    "id": "evt_a_reg_chen_2",
+    "category": "delivery",
+    "tone": "choice",
+    "when": "deliver && district == 'cuihu' && building == 'residence' && day >= 9",
+    "weight": 3,
+    "cooldown": 5,
+    "once": true,
+    "title": {
+      "zh": "孩子做的饼干",
+      "en": "Cookies from the Little One"
+    },
+    "text": {
+      "zh": "门口放着小袋子，两块手工饼干，纸条：“孩子做的，别嫌丑。”",
+      "en": "A small bag by the door with two homemade cookies and a note: \"Made by the little one. Don't mind how they look.\""
+    },
+    "options": [
+      {
+        "id": "eat",
+        "label": {
+          "zh": "当场吃一块，拍照回复",
+          "en": "Eat one, send a thumbs up"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 5
+          },
+          {
+            "k": "stamina",
+            "d": 5
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_mama_chen"
+          }
+        ],
+        "result": {
+          "zh": "饼干歪歪扭扭，甜得刚好。",
+          "en": "Lopsided, sweet just right."
+        }
+      },
+      {
+        "id": "save",
+        "label": {
+          "zh": "收好，路上慢慢吃",
+          "en": "Pocket both for later"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 3
+          },
+          {
+            "k": "stamina",
+            "d": 3
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_mama_chen"
+          }
+        ],
+        "result": {
+          "zh": "你把袋子放进外套，像藏了个小宝贝。",
+          "en": "You tuck the bag into your jacket like a small treasure."
+        }
+      },
+      {
+        "id": "thanks",
+        "label": {
+          "zh": "给孩子留言说谢谢",
+          "en": "Leave a thank-you for the kid"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 4
+          },
+          {
+            "k": "tip",
+            "d": 100
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_mama_chen"
+          }
+        ],
+        "result": {
+          "zh": "后来门上的纸条换成了一颗星星。",
+          "en": "Later, the note on the door becomes a star."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": "reg_mama_chen"
+  },
+  {
+    "id": "evt_a_reg_he_1",
+    "category": "delivery",
+    "tone": "choice",
+    "when": "deliver && district == 'laojie' && building == 'qilou' && day >= 2",
+    "weight": 3,
+    "cooldown": 5,
+    "once": true,
+    "title": {
+      "zh": "何婆婆数零钱",
+      "en": "Granny He Counts Coins"
+    },
+    "text": {
+      "zh": "你敲了三下。何婆婆用旧手帕包着零钱，一枚一枚数给你。",
+      "en": "You knock three times. Granny He unwraps coins from an old handkerchief and counts them out one by one."
     },
     "options": [
       {
         "id": "wait",
         "label": {
-          "zh": "在门口等回电",
-          "en": "Wait for a callback"
-        },
-        "effects": [
-          {
-            "k": "timeMin",
-            "d": -3
-          },
-          {
-            "k": "rating",
-            "d": 1
-          }
-        ],
-        "result": {
-          "zh": "业主回电：“放他进来吧！”",
-          "en": "The owner calls back: \"Let them in!\""
-        }
-      },
-      {
-        "id": "guardroom",
-        "label": {
-          "zh": "交给门岗代转",
-          "en": "Leave it with the gate"
-        },
-        "effects": [
-          {
-            "k": "rating",
-            "d": 1
-          },
-          {
-            "k": "flag",
-            "v": "guard_proof"
-          }
-        ],
-        "result": {
-          "zh": "门岗登记好：“我让他来取。”",
-          "en": "The guard logs it: \"I'll tell them to pick up.\""
-        }
-      },
-      {
-        "id": "text",
-        "label": {
-          "zh": "发消息催一下",
-          "en": "Send a nudge by text"
+          "zh": "耐心等她数完",
+          "en": "Wait while she counts"
         },
         "effects": [
           {
@@ -2573,17 +2356,482 @@
           },
           {
             "k": "rating",
-            "d": 2
+            "d": 4
+          },
+          {
+            "k": "tip",
+            "d": 100
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_granny_he"
           }
         ],
         "result": {
-          "zh": "一分钟后，业主发了个“好”。",
-          "en": "A minute later: a single \"OK.\""
+          "zh": "她数得很认真，最后多放了一枚。",
+          "en": "She counts carefully, then adds one extra."
+        }
+      },
+      {
+        "id": "app",
+        "label": {
+          "zh": "说已经付过了，不用找",
+          "en": "Say it's already paid"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_granny_he"
+          }
+        ],
+        "result": {
+          "zh": "她“哦”了一声，又把手帕包好。",
+          "en": "\"Oh,\" she says, folding the handkerchief back."
+        }
+      },
+      {
+        "id": "help",
+        "label": {
+          "zh": "帮她一起数",
+          "en": "Count along with her"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "rating",
+            "d": 3
+          },
+          {
+            "k": "stamina",
+            "d": 2
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_granny_he"
+          }
+        ],
+        "result": {
+          "zh": "两人数到第三遍才对上数。",
+          "en": "Third count, you finally match."
         }
       }
     ],
     "effects": [],
     "interactive": true,
-    "regularId": null
+    "regularId": "reg_granny_he"
+  },
+  {
+    "id": "evt_a_reg_he_2",
+    "category": "delivery",
+    "tone": "comedy",
+    "when": "deliver && district == 'laojie' && building == 'qilou' && day >= 6",
+    "weight": 3,
+    "cooldown": 5,
+    "once": true,
+    "title": {
+      "zh": "婆婆的小本子",
+      "en": "The Little Notebook"
+    },
+    "text": {
+      "zh": "婆婆问你的名字，认真记进小本子。她说孙子在外地，你和他差不多高。",
+      "en": "Granny asks your name and writes it carefully in a notebook. Her grandson is far away, and you're about his height."
+    },
+    "options": [
+      {
+        "id": "name",
+        "label": {
+          "zh": "报上名字，让她写",
+          "en": "Give your name"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 4
+          },
+          {
+            "k": "tip",
+            "d": 100
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_granny_he"
+          }
+        ],
+        "result": {
+          "zh": "她写完又读了一遍，像在背课文。",
+          "en": "She reads it back like reciting a lesson."
+        }
+      },
+      {
+        "id": "smile",
+        "label": {
+          "zh": "说：下次我还来",
+          "en": "Say: \"I'll be back\""
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 3
+          },
+          {
+            "k": "stamina",
+            "d": 3
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_granny_he"
+          }
+        ],
+        "result": {
+          "zh": "她点点头：“我记着呢。”",
+          "en": "\"I'll remember,\" she nods."
+        }
+      },
+      {
+        "id": "tall",
+        "label": {
+          "zh": "笑说：我也许比他高点",
+          "en": "Joke: \"Maybe a bit taller\""
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 3
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_granny_he"
+          }
+        ],
+        "result": {
+          "zh": "她笑出了声：“那他得吃饭了。”",
+          "en": "She laughs: \"Then he must eat more.\""
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": "reg_granny_he"
+  },
+  {
+    "id": "evt_a_reg_zhou_1",
+    "category": "delivery",
+    "tone": "comedy",
+    "when": "deliver && district == 'jinrong' && building == 'office' && day >= 2",
+    "weight": 3,
+    "cooldown": 5,
+    "once": true,
+    "title": {
+      "zh": "小周的电梯攻略",
+      "en": "Zhou's Lift Tips"
+    },
+    "text": {
+      "zh": "前台小周低声说：“B 梯人少，我帮你按。”她盯着监控，一脸“我只是顺手”。",
+      "en": "Reception Zhou whispers: \"Lift B is emptier. I'll press it.\" Eyes on the cameras, face saying \"just habit.\""
+    },
+    "options": [
+      {
+        "id": "thanks",
+        "label": {
+          "zh": "点头道谢，走 B 梯",
+          "en": "Thank her, take Lift B"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": 1
+          },
+          {
+            "k": "rating",
+            "d": 3
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_front_zhou"
+          }
+        ],
+        "result": {
+          "zh": "门一开，里面果然空空的。",
+          "en": "The doors open. Empty, just as she said."
+        }
+      },
+      {
+        "id": "watch",
+        "label": {
+          "zh": "问：你是不是在看监控",
+          "en": "Ask: \"Are you watching the cameras?\""
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 3
+          },
+          {
+            "k": "tip",
+            "d": 100
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_front_zhou"
+          }
+        ],
+        "result": {
+          "zh": "她把屏幕转过去：“工作需要嘛。”",
+          "en": "She angles the screen away: \"Work stuff.\""
+        }
+      },
+      {
+        "id": "plant",
+        "label": {
+          "zh": "夸她桌上的小绿植",
+          "en": "Compliment her plants"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 4
+          },
+          {
+            "k": "stamina",
+            "d": 3
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_front_zhou"
+          }
+        ],
+        "result": {
+          "zh": "她眼睛亮了：“这盆是多肉，叫小胖。”",
+          "en": "Her eyes brighten: \"This one's a succulent. Fatty.\""
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": "reg_front_zhou"
+  },
+  {
+    "id": "evt_a_reg_zhou_2",
+    "category": "delivery",
+    "tone": "trouble",
+    "when": "deliver && district == 'jinrong' && building == 'office' && day >= 8",
+    "weight": 3,
+    "cooldown": 5,
+    "once": true,
+    "title": {
+      "zh": "电梯坏了",
+      "en": "Lift Out of Order"
+    },
+    "text": {
+      "zh": "电梯停了。小周拿起对讲机：“22 楼的，外卖到了，请下来取！”你们在大厅等。",
+      "en": "The lifts are down. Zhou grabs her radio: \"22nd floor, your food is here, please come down!\" You wait in the lobby."
+    },
+    "options": [
+      {
+        "id": "wait",
+        "label": {
+          "zh": "和她聊聊天，等一等",
+          "en": "Chat while you wait"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -3
+          },
+          {
+            "k": "rating",
+            "d": 4
+          },
+          {
+            "k": "stamina",
+            "d": 4
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_front_zhou"
+          }
+        ],
+        "result": {
+          "zh": "十分钟后顾客下来，你们聊得正开心。",
+          "en": "Ten minutes later the customer arrives, and you two are mid-laugh."
+        }
+      },
+      {
+        "id": "stairs",
+        "label": {
+          "zh": "自己爬楼梯上去",
+          "en": "Take the stairs yourself"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": -12
+          },
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_front_zhou"
+          }
+        ],
+        "result": {
+          "zh": "爬到二十二楼，腿软，但你按时到了。",
+          "en": "Twenty-two floors. Wobbly legs, but on time."
+        }
+      },
+      {
+        "id": "radio",
+        "label": {
+          "zh": "请她再喊一遍",
+          "en": "Ask her to radio again"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_front_zhou"
+          }
+        ],
+        "result": {
+          "zh": "对讲机响了第二声，楼上有人跑起来。",
+          "en": "A second call, and footsteps start upstairs."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": "reg_front_zhou"
+  },
+  {
+    "id": "evt_a_reg_qiang_1",
+    "category": "delivery",
+    "tone": "comedy",
+    "when": "deliver && district == 'xincun' && building == 'village' && day >= 2",
+    "weight": 3,
+    "cooldown": 5,
+    "once": true,
+    "title": {
+      "zh": "十二点十分",
+      "en": "Ten Past Twelve"
+    },
+    "text": {
+      "zh": "阿强已经站在楼下，看看表又看看你：“今天早了一分钟。”他很满意。",
+      "en": "Aqiang is already waiting downstairs. He checks his watch, then you: \"One minute early today.\" He's pleased."
+    },
+    "options": [
+      {
+        "id": "proud",
+        "label": {
+          "zh": "说：准时是我的强项",
+          "en": "Say: \"Punctual is my thing\""
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 3
+          },
+          {
+            "k": "tip",
+            "d": 100
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_worker_qiang"
+          }
+        ],
+        "result": {
+          "zh": "他竖起大拇指：“明天还这样。”",
+          "en": "He gives a thumbs up: \"Same tomorrow.\""
+        }
+      },
+      {
+        "id": "joke",
+        "label": {
+          "zh": "说：你比我的导航还准",
+          "en": "Say: \"You're more exact than my GPS\""
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 4
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_worker_qiang"
+          }
+        ],
+        "result": {
+          "zh": "他笑得肩膀直抖。",
+          "en": "His shoulders shake with laughter."
+        }
+      },
+      {
+        "id": "bag",
+        "label": {
+          "zh": "提醒他：青菜多加了",
+          "en": "Tell him: extra greens, as ordered"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "stamina",
+            "d": 2
+          },
+          {
+            "k": "callback",
+            "name": "regularAdvance",
+            "arg": "reg_worker_qiang"
+          }
+        ],
+        "result": {
+          "zh": "他接过袋子，说：“好，吃饭。”",
+          "en": "He takes the bag: \"Good. Lunch.\""
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": "reg_worker_qiang"
   }
 ]

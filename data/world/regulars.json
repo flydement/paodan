@@ -20,13 +20,13 @@
         "id": "ch1",
         "minDay": 2,
         "when": "deliver && district=='cuihu' && building=='residence' && random < 0.4",
-        "event": "evt_a_guard_register"
+        "event": "evt_a_reg_zhang_1"
       },
       {
         "id": "ch2",
         "minDay": 8,
         "when": "deliver && district=='cuihu' && building=='residence' && random < 0.4",
-        "event": "evt_a_gate_confirm"
+        "event": "evt_a_reg_zhang_2"
       }
     ],
     "bio": [
@@ -87,13 +87,13 @@
         "id": "ch1",
         "minDay": 2,
         "when": "wait && district=='laojie' && random < 0.4",
-        "event": "evt_a_owner_remembers"
+        "event": "evt_a_reg_gui_1"
       },
       {
         "id": "ch2",
         "minDay": 7,
         "when": "pickup && district=='laojie' && random < 0.4",
-        "event": "evt_a_stamp_card"
+        "event": "evt_a_reg_gui_2"
       }
     ],
     "bio": [
@@ -221,13 +221,13 @@
         "id": "ch1",
         "minDay": 3,
         "when": "deliver && district=='cuihu' && building=='residence' && random < 0.4",
-        "event": "evt_b_note_quiet_doorstep"
+        "event": "evt_a_reg_chen_1"
       },
       {
         "id": "ch2",
         "minDay": 9,
         "when": "deliver && district=='cuihu' && building=='residence' && random < 0.4",
-        "event": "evt_b_note_birthday"
+        "event": "evt_a_reg_chen_2"
       }
     ],
     "bio": [
@@ -288,13 +288,13 @@
         "id": "ch1",
         "minDay": 2,
         "when": "deliver && district=='laojie' && building=='qilou' && random < 0.4",
-        "event": "evt_a_grandma_slow"
+        "event": "evt_a_reg_he_1"
       },
       {
         "id": "ch2",
         "minDay": 6,
         "when": "deliver && district=='laojie' && building=='qilou' && random < 0.4",
-        "event": "evt_a_elder_phone"
+        "event": "evt_a_reg_he_2"
       }
     ],
     "bio": [
@@ -355,13 +355,13 @@
         "id": "ch1",
         "minDay": 2,
         "when": "deliver && district=='jinrong' && building=='office' && random < 0.4",
-        "event": "evt_a_reception_block"
+        "event": "evt_a_reg_zhou_1"
       },
       {
         "id": "ch2",
         "minDay": 8,
         "when": "deliver && district=='jinrong' && building=='office' && random < 0.4",
-        "event": "evt_a_tea_tower"
+        "event": "evt_a_reg_zhou_2"
       }
     ],
     "bio": [
@@ -488,13 +488,13 @@
         "id": "ch1",
         "minDay": 2,
         "when": "deliver && district=='xincun' && building=='village' && random < 0.4",
-        "event": "evt_a_cookie_gift"
+        "event": "evt_a_reg_qiang_1"
       },
       {
         "id": "ch2",
         "minDay": 7,
         "when": "wait && district=='xincun' && random < 0.4",
-        "event": "evt_a_custom_note"
+        "event": "evt_a_reg_qiang_2"
       }
     ],
     "bio": [
