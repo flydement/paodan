@@ -544,8 +544,8 @@
     "district": "xincun",
     "building": "bld_xincun_01",
     "name": {
-      "zh": "阿强猪脚饭",
-      "en": "Aqiang's Pork Knuckle Rice"
+      "zh": "阿旺猪脚饭",
+      "en": "Awang's Pork Knuckle Rice"
     },
     "cuisine": "porkrice",
     "dishes": [
@@ -565,8 +565,8 @@
       "mood": "cheery"
     },
     "boss": {
-      "zh": "阿强大锅卤好，一勺下去就装盒",
-      "en": "Aqiang's big pot is braised ahead, so it's scoop and box"
+      "zh": "阿旺大锅卤好，一勺下去就装盒",
+      "en": "Awang's big pot is braised ahead, so it's scoop and box"
     }
   },
   {

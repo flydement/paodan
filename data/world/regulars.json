@@ -114,14 +114,14 @@
       {
         "stage": "after_ch2",
         "text": {
-          "zh": "下雨那天她把伞塞给你，自己淋着去收门口的小板凳。她说糖水怕潮，人更怕冷。",
-          "en": "On a rainy day she hands you her umbrella and goes out to carry in the stools. \"Sweet soup hates damp. People hate the cold even more,\" she says."
+          "zh": "下雨那天她把一件旧雨披塞给你，自己淋着去收门口的小板凳。她说糖水怕潮，人更怕冷。",
+          "en": "On a rainy day she hands you an old poncho and goes out to carry in the stools. \"Sweet soup hates damp. People hate the cold even more,\" she says."
         }
       },
       {
         "stage": "finale",
         "text": {
-          "zh": "赛季快结束时，黑板上多了一行字：“骑手小哥，免费一碗。”她没说什么，只是把碗往你面前推了推。",
+          "zh": "赛季快结束时，黑板上多了一行字：“骑手专座，免费一碗。”她没说什么，只是把碗往你面前推了推。",
           "en": "Near the end of the season there is a new line on the blackboard: \"Rider's bowl, on the house.\" She says nothing, and just nudges the bowl toward you."
         }
       }
@@ -167,8 +167,8 @@
       {
         "stage": "intro",
         "text": {
-          "zh": "小林在 15 楼，外卖单上永远只写“放前台”。你第一次见他，他戴着耳机，对你比了个大拇指，没说话。",
-          "en": "Lin works on the 15th floor, and his orders always say \"leave at the desk\". The first time you meet he wears headphones and just gives you a thumbs-up."
+          "zh": "小林在 15 楼，外卖单上永远写“别敲门，在开会”。你第一次见他，他戴着耳机，对你比了个大拇指，没说话。",
+          "en": "Lin works on the 15th floor, and his orders always say \"don't knock, I'm in a meeting.\" The first time you meet he wears headphones and just gives you a thumbs-up."
         }
       },
       {
@@ -188,8 +188,8 @@
       {
         "stage": "finale",
         "text": {
-          "zh": "赛季末他在备注写：“拿到 offer 了，请你喝咖啡。”咖啡是他自己下楼递给你的，还是冰的，因为你说你赶时间。",
-          "en": "At the season's end his note says \"Got the offer, coffee's on me.\" He walks it down himself. It's iced, since you said you were in a hurry."
+          "zh": "赛季末他在备注写：“拿到 offer 了，请你喝咖啡。”咖啡是他自己下楼递给你的，还是冰的，因为他算好了你一路骑来会热。",
+          "en": "At the season's end his note says \"Got the offer, coffee's on me.\" He walks it down himself. It's iced, because he figured you'd be hot from the ride."
         }
       }
     ],
@@ -207,7 +207,7 @@
     },
     "desc": {
       "zh": "带娃也不忘点甜品的妈妈，总说“放门口，孩子睡了”。",
-      "en": "A mom who never forgets dessert, even with a toddler. Her note is \"leave it at the door, the baby's asleep.\""
+      "en": "A mom who never forgets dessert, even with a little one. Her note is \"leave it at the door, the little one's asleep.\""
     },
     "building": "bld_cuihu_03",
     "favoriteDishes": [
@@ -235,21 +235,21 @@
         "stage": "intro",
         "text": {
           "zh": "陈姐家在 6 楼，备注是“请轻点，孩子睡了”。你放轻脚步，把蛋糕放在门口，没敲门。",
-          "en": "Chen lives on the sixth floor. Her note says \"please be quiet, baby asleep.\" You tiptoe up, leave the cake by the door and don't knock."
+          "en": "Chen lives on the sixth floor. Her note says \"please be quiet, little one asleep.\" You tiptoe up, leave the cake by the door and don't knock."
         }
       },
       {
         "stage": "after_ch1",
         "text": {
-          "zh": "第二次她在门口放了一张小纸条：“谢谢你轻轻的。”后面画了一只熊猫。",
+          "zh": "第二次她在门口放了一张小纸条：“谢谢你，放得轻轻的。”后面画了一只熊猫。",
           "en": "The second time there is a little note at her door: \"Thanks for being quiet.\" A panda is drawn at the bottom."
         }
       },
       {
         "stage": "after_ch2",
         "text": {
-          "zh": "她半夜出来取单，身上套着娃的小外套。她说今天是自己的生日，蛋糕是给自己买的，叮嘱你不要告诉别人。",
-          "en": "She comes out to get the order wearing her toddler's tiny jacket. Today is her birthday and the cake is for herself. \"Don't tell anyone,\" she says."
+          "zh": "她傍晚出来取单，身上套着娃的小外套。她说今天是自己的生日，蛋糕是给自己买的，笑着让你保密。",
+          "en": "She comes out for the order in the early evening, wearing her little one's jacket. It's her birthday, and the cake is for herself. She grins and asks you to keep it quiet."
         }
       },
       {
@@ -671,7 +671,7 @@
     "id": "reg_vendor_hao",
     "name": {
       "zh": "夜市摊主阿豪",
-      "en": "Aohao the Stall Owner"
+      "en": "Ahao the Stall Owner"
     },
     "desc": {
       "zh": "夜市里卖关东煮的摊主，嗓门很亮，认人很准。",
@@ -703,7 +703,7 @@
         "stage": "intro",
         "text": {
           "zh": "阿豪的摊子在红灯笼后面，旁边是烤冷面。你每次进夜市，他都会喊一声：“骑手来啦，让一让！”",
-          "en": "Aohao's stall sits behind the red lantern, next to the grilled noodles. Each time you arrive he calls, \"Rider coming through, make way!\""
+          "en": "Ahao's stall sits behind the red lantern, next to the grilled noodles. Each time you arrive he calls, \"Rider coming through, make way!\""
         }
       },
       {
@@ -769,29 +769,29 @@
       {
         "stage": "intro",
         "text": {
-          "zh": "王老师住荷塘小筑 8 楼，电梯慢，他的备注是一首四句小诗：“电梯慢慢，莫急莫慌，饭在锅边，人在门旁。”",
-          "en": "Teacher Wang lives on the 8th floor of Lotus Pond Lodge. The lift is slow, and his note is a short poem: \"The lift is slow, no need to rush, the meal is warm, I'm at the door.\""
+          "zh": "王老师住荷塘小筑 8 楼，电梯慢，她的备注是一首四句小诗：“电梯慢慢，莫急莫慌，饭在锅边，人在门旁。”",
+          "en": "Teacher Wang lives on the 8th floor of Lotus Pond Lodge. The elevator is slow, and her note is a short poem: \"The elevator is slow, no need to rush, the meal is warm, I'm at the door.\""
         }
       },
       {
         "stage": "after_ch1",
         "text": {
-          "zh": "你回他一句“收到”。第二天备注是：“收到二字，四声皆平，甚好。”你看了半天，才明白是夸你。",
-          "en": "You reply \"got it\". Next day his note says, \"'Got it' has a gentle tone. Very good.\" It takes you a while to realize it's praise."
+          "zh": "你回她一句“收到”。第二天备注是：“收到”二字，一高一低，干脆，甚好。你看了半天，才明白是夸你。",
+          "en": "You reply \"got it\". Next day her note says, \"'Got it' is two beats, one high, one low. Crisp. Very good.\" It takes you a while to realize it's praise."
         }
       },
       {
         "stage": "after_ch2",
         "text": {
-          "zh": "他给你读了一首自己写的诗，题目是《送餐人》。你听得不太懂，但他读得很认真，你也就认真听了。",
-          "en": "He reads you a poem he wrote called \"The Delivery Rider\". You don't quite follow it, but he reads with such care that you listen with care too."
+          "zh": "她给你读了一首自己写的诗，题目是《送餐人》。你听得不太懂，但她读得很认真，你也就认真听了。",
+          "en": "She reads you a poem she wrote called \"The Delivery Rider\". You don't quite follow it, but she reads with such care that you listen with care too."
         }
       },
       {
         "stage": "finale",
         "text": {
-          "zh": "赛季末他把那首诗抄在一张红纸上给你：“贴在车箱里，路上念着玩。”你折了两折，放进了保温箱的角落。",
-          "en": "At the end of the season he copies the poem on red paper for you. \"Stick it in your box and read it on the road.\" You fold it twice and tuck it into a corner."
+          "zh": "赛季末她把那首诗抄在一张红纸上给你：“贴在保温箱里，歇脚时念着玩。”你折了两折，放进了保温箱的角落。",
+          "en": "At the end of the season she copies the poem on red paper for you. \"Stick it in your box and read it when you rest.\" You fold it twice and tuck it into a corner."
         }
       }
     ],

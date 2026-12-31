@@ -405,7 +405,7 @@
       "en": "The Owner's Granddaughter"
     },
     "text": {
-      "zh": "柜台后探出个小女孩：“哥哥，你的头盔好帅，能摸一下吗？”",
+      "zh": "柜台后探出个小女孩：“你的头盔好帅，能摸一下吗？”",
       "en": "A little girl peeks over the counter: \"Your helmet is so cool. Can I touch it?\""
     },
     "options": [
@@ -514,13 +514,13 @@
       {
         "id": "offer_mine",
         "label": {
-          "zh": "把自己的筷子借给他",
-          "en": "Lend your own chopsticks"
+          "zh": "把备用的一次性筷子给他",
+          "en": "Hand over your spare, unopened pair"
         },
         "effects": [
           {
             "k": "rating",
-            "d": 5
+            "d": 3
           },
           {
             "k": "flag",
@@ -528,8 +528,8 @@
           }
         ],
         "result": {
-          "zh": "你用纸巾包好递过去，顾客感动。",
-          "en": "You wrap them in a napkin. The customer is touched."
+          "zh": "你从保温箱角落摸出一双没拆封的，顾客笑了。",
+          "en": "You dig a sealed pair out of the corner of your box. The customer smiles."
         }
       }
     ],
@@ -1398,15 +1398,15 @@
       "en": "Auntie Gui's Umbrella"
     },
     "text": {
-      "zh": "天阴得厉害，桂姨把伞塞给你，自己去收门口的小板凳：“糖水怕潮，人更怕冷。”",
-      "en": "Heavy clouds. Auntie Gui hands you her umbrella and goes to haul in the stools. \"Sweet soup hates damp. People hate cold more.\""
+      "zh": "天阴得厉害，桂姨把一件旧雨披塞给你，自己去收门口的小板凳：“糖水怕潮，人更怕冷。”",
+      "en": "Heavy clouds. Auntie Gui hands you an old poncho and goes to haul in the stools. \"Sweet soup hates damp. People hate cold more.\""
     },
     "options": [
       {
         "id": "take",
         "label": {
-          "zh": "收下，路上小心用",
-          "en": "Take it, use it carefully"
+          "zh": "收下，穿好再走",
+          "en": "Take it and put it on"
         },
         "effects": [
           {
@@ -1424,8 +1424,8 @@
           }
         ],
         "result": {
-          "zh": "伞骨有点旧，却很稳。",
-          "en": "The ribs are old but steady."
+          "zh": "雨披有点旧，却很挡风。",
+          "en": "The poncho is old, but it blocks the wind."
         }
       },
       {

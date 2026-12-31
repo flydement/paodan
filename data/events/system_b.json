@@ -29,15 +29,11 @@
           {
             "k": "stamina",
             "d": -6
-          },
-          {
-            "k": "tip",
-            "d": 100
           }
         ],
         "result": {
-          "zh": "雨中的订单，顾客多给了一点小费。",
-          "en": "Rain orders get a slightly bigger tip."
+          "zh": "你把保温箱捂得严严实实，一路走得很慢。",
+          "en": "You keep the box sealed tight and take it slow all the way."
         }
       },
       {
@@ -54,11 +50,15 @@
           {
             "k": "rating",
             "d": 1
+          },
+          {
+            "k": "tip",
+            "d": 50
           }
         ],
         "result": {
-          "zh": "走得慢但安全，心里踏实。",
-          "en": "Slower, safer, calmer."
+          "zh": "走得慢但安全，顾客说：“不急，路滑。”",
+          "en": "Slower, but safe. The customer says: \"No rush. The road's slick.\""
         }
       }
     ]
@@ -96,12 +96,16 @@
           },
           {
             "k": "rating",
-            "d": 1
+            "d": 2
+          },
+          {
+            "k": "tip",
+            "d": 100
           }
         ],
         "result": {
-          "zh": "今天少跑一点，平安回家。",
-          "en": "A shorter day, a safer one."
+          "zh": "今天少跑一点，顾客说“路上小心”。",
+          "en": "A shorter day. A customer says \"stay safe out there.\""
         }
       },
       {
@@ -116,13 +120,13 @@
             "d": -8
           },
           {
-            "k": "tip",
-            "d": 200
+            "k": "timeMin",
+            "d": -1
           }
         ],
         "result": {
-          "zh": "风很大，好在有人说“辛苦了”。",
-          "en": "Strong winds, but someone says \"thanks for the hard work\"."
+          "zh": "风很大，你一路压着速度，到家时腿还在抖。",
+          "en": "The wind is fierce. You crawl along carefully, and your legs still shake at home."
         }
       }
     ]

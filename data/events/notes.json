@@ -804,8 +804,8 @@
       "en": "Mi's Address"
     },
     "text": {
-      "zh": "小米写“新村4栋”，实际是“新村A栋”。你对着4栋的门牌发呆，像在玩拼图。",
-      "en": "Mi wrote \"Block 4\", but it is Block A. You stare at a \"4\" like a puzzle piece."
+      "zh": "小米写“新民楼 301”，其实是“401”。你在三楼敲了一圈门，像在玩拼图。",
+      "en": "Mi wrote Xinmin House 301, but it's 401. You knock on every door on the third floor, like solving a puzzle."
     },
     "effects": [],
     "options": [
@@ -838,8 +838,8 @@
       {
         "id": "note",
         "label": {
-          "zh": "记下“A栋”再送",
-          "en": "Note \"Block A\" and go"
+          "zh": "记下“401”再送",
+          "en": "Note \"401\" and go"
         },
         "effects": [
           {

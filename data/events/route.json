@@ -1562,16 +1562,16 @@
       "en": "A Stranger's Umbrella"
     },
     "text": {
-      "zh": "屋檐下的大姐见你淋雨，把伞递过来：“先用着。”",
-      "en": "A woman under an eave sees you in the rain and offers her umbrella."
+      "zh": "屋檐下的大姐见你淋雨，招手：“进来躲一会儿。”",
+      "en": "A woman under an eave sees you in the rain and waves you over: \"Come in out of the rain.\""
     },
     "effects": [],
     "options": [
       {
         "id": "thanks",
         "label": {
-          "zh": "道谢，不拿了",
-          "en": "Thank her, but decline"
+          "zh": "道谢，不进去了",
+          "en": "Thank her, but keep going"
         },
         "effects": [
           {
@@ -1587,8 +1587,8 @@
       {
         "id": "take",
         "label": {
-          "zh": "借用到下个路口",
-          "en": "Borrow it to the corner"
+          "zh": "进去躲两分钟",
+          "en": "Step in for two minutes"
         },
         "effects": [
           {
@@ -1601,8 +1601,8 @@
           }
         ],
         "result": {
-          "zh": "你把伞放回她门口，留了张便条。",
-          "en": "You leave it at her door with a thank-you note."
+          "zh": "雨小了，你点头道谢再出发。",
+          "en": "The rain eases. You nod your thanks and head off."
         }
       }
     ]
@@ -1767,11 +1767,11 @@
     "once": true,
     "title": {
       "zh": "阿豪喊你名字",
-      "en": "Aohao Shouts Your Name"
+      "en": "Ahao Shouts Your Name"
     },
     "text": {
       "zh": "夜市里，阿豪隔着人群喊：“那个骑手！上次来过的！”半条街的人回头看你。",
-      "en": "Across the night market, Aohao yells: \"Hey rider, you were here before!\" Half the street turns."
+      "en": "Across the night market, Ahao yells: \"Hey rider, you were here before!\" Half the street turns."
     },
     "effects": [],
     "options": [
@@ -1845,7 +1845,7 @@
     },
     "text": {
       "zh": "夜市人多得像一锅粥，阿豪的摊位前排了长队，你的餐就在摊后。",
-      "en": "The market is packed like a pot of porridge. A long line stands before Aohao's stall."
+      "en": "The market is packed like a pot of porridge. A long line stands before Ahao's stall."
     },
     "effects": [],
     "options": [
@@ -1872,7 +1872,7 @@
         ],
         "result": {
           "zh": "阿豪看到你，大喊：“快，这单先给！”",
-          "en": "Aohao spots you: \"Quick, this one first!\""
+          "en": "Ahao spots you: \"Quick, this one first!\""
         }
       },
       {
@@ -1918,8 +1918,8 @@
       "en": "Teacher Wang's Poem"
     },
     "text": {
-      "zh": "备注：“春风不识路，劳烦小哥来。饭热人也暖，慢些莫摔台。”你读了三遍。",
-      "en": "The note is a poem: \"Spring wind lost the road, rider kind comes along. Warm meal, warm heart, mind your step.\""
+      "zh": "备注：“春风不识路，有劳骑手来。饭热人也暖，慢步上楼台。”你读了三遍。",
+      "en": "The note is a poem: \"Spring wind has lost its way; kind rider, please come. Warm meal, warm heart, take the stairs slow.\" You read it three times."
     },
     "effects": [],
     "options": [
@@ -1941,8 +1941,8 @@
           }
         ],
         "result": {
-          "zh": "她回：“押韵！”",
-          "en": "She replies: \"It rhymes!\""
+          "zh": "她回：“收到，也押了韵。”",
+          "en": "She replies: \"Got it, and it rhymed too.\""
         }
       },
       {
@@ -1968,7 +1968,7 @@
         ],
         "result": {
           "zh": "她开门说：“嗓子不错。”",
-          "en": "She opens the door: \"nice voice\"."
+          "en": "She opens the door: \"Nice voice.\""
         }
       }
     ]
@@ -2019,7 +2019,7 @@
           }
         ],
         "result": {
-          "zh": "她笑了：“有进步的小伙子。”",
+          "zh": "她笑了：“有进步的读者。”",
           "en": "She smiles: \"A promising reader.\""
         }
       },

@@ -256,12 +256,12 @@
     "slot": "other",
     "tier": 2,
     "name": {
-      "zh": "蓝牙耳机",
-      "en": "Bluetooth Earbuds"
+      "zh": "单耳蓝牙耳机",
+      "en": "One-Ear Earpiece"
     },
     "desc": {
-      "zh": "一边骑一边接电话，语气更和气。",
-      "en": "Take calls on the go and sound friendlier."
+      "zh": "停车时接电话更方便，骑行时请留意周围的声音。",
+      "en": "Easier calls when you're parked. Keep your ears open while riding."
     },
     "priceCents": 6000,
     "requires": null,

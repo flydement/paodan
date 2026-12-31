@@ -247,8 +247,8 @@
       "en": "On Video Call"
     },
     "text": {
-      "zh": "顾客一手举着手机视频，对面一群人喊：“谢谢小哥！”",
-      "en": "The customer opens the door mid video call. A crowd on the screen waves: \"Thanks, delivery buddy!\""
+      "zh": "顾客一手举着手机视频，对面一群人喊：“谢谢骑手！”",
+      "en": "The customer opens the door mid video call. A crowd on the screen waves: \"Thanks, rider!\""
     },
     "options": [
       {
@@ -786,8 +786,8 @@
           }
         ],
         "result": {
-          "zh": "你自掏腰包补单，顾客说：“狗比你饿。”",
-          "en": "You cover a replacement. \"The dog was hungrier,\" says the customer."
+          "zh": "你自掏腰包补单，顾客笑着说：“没事，狗今天加餐了。”",
+          "en": "You cover a replacement. The customer laughs: \"It's fine. The dog got a bonus meal.\""
         }
       },
       {
@@ -1594,8 +1594,8 @@
           }
         ],
         "result": {
-          "zh": "阿姨说：“小伙子不容易，喝口水。”",
-          "en": "\"Not easy, this job,\" she says. \"Have some water.\""
+          "zh": "阿姨说：“这活儿不容易，喝口水。”",
+          "en": "\"It's hard work,\" she says. \"Have some water.\""
         }
       }
     ],
@@ -1858,8 +1858,8 @@
       "en": "Help with the App"
     },
     "text": {
-      "zh": "老人拿着手机，戳了半天也没点到“确认收货”。他问：“小伙子，你帮我点一下？”",
-      "en": "The elder pokes his phone but can't hit \"confirm receipt.\" \"Young one, could you tap it for me?\""
+      "zh": "老人拿着手机，找了半天也没找到“确认收货”。他问：“师傅，你帮我点一下？”",
+      "en": "The older man scrolls around but can't find \"confirm receipt.\" \"Could you tap it for me, dear?\""
     },
     "options": [
       {
@@ -1883,8 +1883,8 @@
           }
         ],
         "result": {
-          "zh": "他点对了，高兴得像考了满分。",
-          "en": "He gets it right, delighted as a top scorer."
+          "zh": "他点对了，笑着说：“比上次快多了。”",
+          "en": "He taps it and beams: \"Faster than last time!\""
         }
       },
       {
@@ -2143,7 +2143,7 @@
       "en": "A Note at the Door"
     },
     "text": {
-      "zh": "陈姐门口多了张小纸条：“谢谢你轻轻的。”后面画了一只熊猫。",
+      "zh": "陈姐门口多了张小纸条：“谢谢你，放得轻轻的。”后面画了一只熊猫。",
       "en": "Chen's door has a small note: \"Thanks for being quiet.\" A panda is drawn underneath."
     },
     "options": [
