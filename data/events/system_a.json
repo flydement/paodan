@@ -3,7 +3,7 @@
     "id": "evt_a_system_tip_bonus",
     "category": "system",
     "tone": "comedy",
-    "when": "settle && rating >= 4.8 && random < 0.1",
+    "when": "settle && rating >= 480 && random < 0.1",
     "weight": 1,
     "cooldown": 6,
     "once": false,
@@ -24,44 +24,674 @@
         },
         "effects": [
           {
-            "k": "money",
-            "d": 800
+            "k": "tip",
+            "d": 200
+          },
+          {
+            "k": "rating",
+            "d": 1
           }
         ],
         "result": {
-          "zh": "+8 元。",
-          "en": "+8 yuan."
+          "zh": "奶茶钱到账，今天的口碑没白攒。",
+          "en": "Bubble tea money lands. The rating paid off."
         }
       },
       {
-        "id": "save",
+        "id": "share",
         "label": {
-          "zh": "收下并截图留念",
-          "en": "Accept and screenshot it"
+          "zh": "留一半请店家喝",
+          "en": "Share half with the shop"
         },
         "effects": [
           {
-            "k": "money",
-            "d": 800
+            "k": "tip",
+            "d": 100
           },
           {
-            "k": "flag",
-            "v": "bonus_screenshot"
+            "k": "rating",
+            "d": 4
           }
         ],
         "result": {
-          "zh": "+8 元，截图已保存。",
-          "en": "+8 yuan. Screenshot saved."
+          "zh": "店家回了一个大大的笑脸。",
+          "en": "The shop replies with a big smiley."
         }
       }
     ],
-    "effects": [
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_system_order_king",
+    "category": "system",
+    "tone": "comedy",
+    "when": "settle && ordersToday >= 5 && random < 0.15",
+    "weight": 1,
+    "cooldown": 5,
+    "once": false,
+    "title": {
+      "zh": "单王榜",
+      "en": "Leaderboard Moment"
+    },
+    "text": {
+      "zh": "今日单王榜出炉，你的名字挤在第 47 位，旁边有个爱心表情。",
+      "en": "Today's leaderboard is out. You're number 47, with a little heart emoji beside it."
+    },
+    "options": [
       {
-        "k": "callback",
-        "name": "chain",
-        "arg": "evt_a_barefoot_open"
+        "id": "cheer",
+        "label": {
+          "zh": "给自己点个赞",
+          "en": "Give yourself a like"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 1
+          },
+          {
+            "k": "stamina",
+            "d": 3
+          }
+        ],
+        "result": {
+          "zh": "手机震了一下：谢谢你的赞。",
+          "en": "The phone buzzes: \"Thanks for the like.\""
+        }
+      },
+      {
+        "id": "screenshot",
+        "label": {
+          "zh": "截图发给朋友",
+          "en": "Screenshot for a friend"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "tip",
+            "d": 100
+          }
+        ],
+        "result": {
+          "zh": "朋友回：“你怎么这么拼！”",
+          "en": "A friend replies: \"You're so determined!\""
+        }
       }
     ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_system_smile_badge",
+    "category": "system",
+    "tone": "comedy",
+    "when": "settle && day >= 2 && random < 0.1",
+    "weight": 1,
+    "cooldown": 5,
+    "once": false,
+    "title": {
+      "zh": "微笑勋章",
+      "en": "Smile Badge"
+    },
+    "text": {
+      "zh": "平台发来一枚“微笑勋章”：本周收到的“谢谢”特别多。",
+      "en": "The platform sends a \"Smile Badge\": you got lots of thank-yous this week."
+    },
+    "options": [
+      {
+        "id": "wear",
+        "label": {
+          "zh": "挂在头像上",
+          "en": "Put it on your profile"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          }
+        ],
+        "result": {
+          "zh": "你的头像多了一枚小小的黄色笑脸。",
+          "en": "A tiny yellow smiley appears by your name."
+        }
+      },
+      {
+        "id": "thanks",
+        "label": {
+          "zh": "回复：也谢谢大家",
+          "en": "Reply: thanks to everyone"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 3
+          },
+          {
+            "k": "tip",
+            "d": 50
+          }
+        ],
+        "result": {
+          "zh": "平台回了一个抱抱表情。",
+          "en": "The platform sends a hug emoji."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_system_praise_review",
+    "category": "system",
+    "tone": "comedy",
+    "when": "settle && rating >= 450 && random < 0.12",
+    "weight": 1,
+    "cooldown": 5,
+    "once": false,
+    "title": {
+      "zh": "好评里的小字",
+      "en": "A Kind Note in the Review"
+    },
+    "text": {
+      "zh": "好评里写着：“骑手的电动车好帅，像一匹小马。”",
+      "en": "A review reads: \"The rider's e-bike looks cool, like a small pony.\""
+    },
+    "options": [
+      {
+        "id": "smile",
+        "label": {
+          "zh": "笑着收下",
+          "en": "Accept with a grin"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "tip",
+            "d": 100
+          }
+        ],
+        "result": {
+          "zh": "你拍了拍车座：听见没，夸你呢。",
+          "en": "You pat the seat. \"Hear that? They like you.\""
+        }
+      },
+      {
+        "id": "reply",
+        "label": {
+          "zh": "回复：谢谢，小马也想谢谢你",
+          "en": "Reply: the pony says thanks"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 3
+          }
+        ],
+        "result": {
+          "zh": "顾客回了一串笑脸。",
+          "en": "The customer replies with a string of smileys."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_system_bad_review_late",
+    "category": "system",
+    "tone": "trouble",
+    "when": "settle && late && random < 0.4",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "超时差评",
+      "en": "A Late Review"
+    },
+    "text": {
+      "zh": "手机提示：有顾客因为“送达较慢”给了差评，可以看看是否申诉。",
+      "en": "A notification: a customer left a review citing \"slow delivery.\" You may check if an appeal fits."
+    },
+    "options": [
+      {
+        "id": "review",
+        "label": {
+          "zh": "看看评价详情",
+          "en": "Open the review details"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": -2
+          }
+        ],
+        "result": {
+          "zh": "你读了评价，决定下次提前出发。",
+          "en": "You read the review and plan to leave earlier next time."
+        }
+      },
+      {
+        "id": "appeal",
+        "label": {
+          "zh": "整理证据，准备申诉",
+          "en": "Gather evidence for an appeal"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": -1
+          },
+          {
+            "k": "stamina",
+            "d": -2
+          },
+          {
+            "k": "flag",
+            "v": "appeal_prepared"
+          }
+        ],
+        "result": {
+          "zh": "证据备好，日结时可以申诉。",
+          "en": "Evidence ready. You can appeal at end of day."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_system_bad_review_unfair",
+    "category": "system",
+    "tone": "trouble",
+    "when": "settle && !late && random < 0.08",
+    "weight": 1,
+    "cooldown": 5,
+    "once": false,
+    "title": {
+      "zh": "无理的差评",
+      "en": "An Unfair Review"
+    },
+    "text": {
+      "zh": "一个差评写着：“我没点这家的。”可订单明明是对的。",
+      "en": "A bad review reads: \"I didn't order from this shop.\" But the order was correct."
+    },
+    "options": [
+      {
+        "id": "appeal",
+        "label": {
+          "zh": "提交申诉",
+          "en": "File an appeal"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": -1
+          },
+          {
+            "k": "flag",
+            "v": "appeal_prepared"
+          }
+        ],
+        "result": {
+          "zh": "申诉已提交，等平台判断。",
+          "en": "Appeal submitted. Waiting on the platform."
+        }
+      },
+      {
+        "id": "accept",
+        "label": {
+          "zh": "吸取教训，下次核单",
+          "en": "Accept it, check next time"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": -3
+          },
+          {
+            "k": "flag",
+            "v": "checked_order"
+          }
+        ],
+        "result": {
+          "zh": "你告诉自己：下次多核一遍。",
+          "en": "You tell yourself: check twice next time."
+        }
+      },
+      {
+        "id": "reply",
+        "label": {
+          "zh": "礼貌回复一句",
+          "en": "Reply politely"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "回复后，顾客默默删了评价。",
+          "en": "After your reply, the customer quietly removes it."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_system_app_lag",
+    "category": "system",
+    "tone": "trouble",
+    "when": "accept && random < 0.08",
+    "weight": 1,
+    "cooldown": 5,
+    "once": false,
+    "title": {
+      "zh": "手机卡了一下",
+      "en": "App Hiccup"
+    },
+    "text": {
+      "zh": "接单界面转圈圈，转了好几圈，订单还在倒计时。",
+      "en": "The accept screen spins and spins while the order countdown ticks."
+    },
+    "options": [
+      {
+        "id": "retry",
+        "label": {
+          "zh": "重新打开应用",
+          "en": "Restart the app"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "battery",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "重启后订单还在，时间少了一点。",
+          "en": "Order still there after restart, minus some time."
+        }
+      },
+      {
+        "id": "wait",
+        "label": {
+          "zh": "等它转完",
+          "en": "Wait it out"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          }
+        ],
+        "result": {
+          "zh": "终于转好，你松了口气。",
+          "en": "It finally loads. You exhale."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_system_appeal_offer",
+    "category": "system",
+    "tone": "choice",
+    "when": "settle && rating <= 450 && random < 0.15",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "可以申诉吗",
+      "en": "To Appeal or Not"
+    },
+    "text": {
+      "zh": "平台提醒：你有一条差评可申诉。证据越多，成功率越高。",
+      "en": "The platform notes: one bad review is appealable. More evidence means better odds."
+    },
+    "options": [
+      {
+        "id": "appeal",
+        "label": {
+          "zh": "现在就申诉",
+          "en": "Appeal now"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": -3
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "申诉提交，结果稍后公布。",
+          "en": "Appeal sent. The result comes later."
+        }
+      },
+      {
+        "id": "collect",
+        "label": {
+          "zh": "补充证据，日结再申",
+          "en": "Collect more evidence, appeal later"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "flag",
+            "v": "appeal_prepared"
+          }
+        ],
+        "result": {
+          "zh": "你整理了照片和记录。",
+          "en": "You collect photos and records."
+        }
+      },
+      {
+        "id": "skip",
+        "label": {
+          "zh": "算了，继续跑",
+          "en": "Let it go, keep riding"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": 2
+          }
+        ],
+        "result": {
+          "zh": "你深吸一口气，下一单更好。",
+          "en": "A deep breath. The next one will be better."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_system_safety_quiz",
+    "category": "system",
+    "tone": "choice",
+    "when": "settle && random < 0.08",
+    "weight": 1,
+    "cooldown": 5,
+    "once": false,
+    "title": {
+      "zh": "安全小测验",
+      "en": "Safety Quiz"
+    },
+    "text": {
+      "zh": "平台弹出一道小测验：“电动车骑行时，下面哪个更安全？”",
+      "en": "The platform pops a quiz: \"Which is safer while riding an e-bike?\""
+    },
+    "options": [
+      {
+        "id": "helmet",
+        "label": {
+          "zh": "戴好头盔，遵守信号灯",
+          "en": "Wear a helmet, obey signals"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 3
+          },
+          {
+            "k": "tip",
+            "d": 100
+          }
+        ],
+        "result": {
+          "zh": "回答正确，平台送你一张换电券。",
+          "en": "Correct! The platform sends a battery swap coupon."
+        }
+      },
+      {
+        "id": "hurry",
+        "label": {
+          "zh": "赶时间可以抢一抢",
+          "en": "Rush when pressed"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "答错了，屏幕上出现了一个小红叉。",
+          "en": "Wrong. A small red cross appears on screen."
+        }
+      },
+      {
+        "id": "skip",
+        "label": {
+          "zh": "稍后再答",
+          "en": "Answer later"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 0
+          }
+        ],
+        "result": {
+          "zh": "你关掉弹窗，决定回头再看看。",
+          "en": "You close the pop-up to try again later."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_system_rest_reminder",
+    "category": "system",
+    "tone": "choice",
+    "when": "settle && stamina <= 40 && random < 0.3",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "休息提醒",
+      "en": "Take a Break"
+    },
+    "text": {
+      "zh": "平台提示：您已连续跑单较久，建议休息一会儿。",
+      "en": "A notice: you've been riding a while. A short rest is recommended."
+    },
+    "options": [
+      {
+        "id": "rest",
+        "label": {
+          "zh": "歇五分钟，喝口水",
+          "en": "Rest five minutes, sip some water"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": 12
+          },
+          {
+            "k": "timeMin",
+            "d": -3
+          }
+        ],
+        "result": {
+          "zh": "你在路边喝了口水，肩膀松了。",
+          "en": "A drink by the roadside, and your shoulders loosen."
+        }
+      },
+      {
+        "id": "stretch",
+        "label": {
+          "zh": "原地拉伸一下",
+          "en": "Stretch on the spot"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": 6
+          },
+          {
+            "k": "timeMin",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "伸展了几下，精神一点。",
+          "en": "A quick stretch brings you back."
+        }
+      },
+      {
+        "id": "go",
+        "label": {
+          "zh": "再坚持一单",
+          "en": "Push one more order"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": -5
+          },
+          {
+            "k": "rating",
+            "d": 0
+          }
+        ],
+        "result": {
+          "zh": "你深吸一口气，继续往前。",
+          "en": "A deep breath and you move on."
+        }
+      }
+    ],
+    "effects": [],
     "interactive": true,
     "regularId": null
   }

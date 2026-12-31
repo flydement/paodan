@@ -26,28 +26,1471 @@
           {
             "k": "stamina",
             "d": 8
+          },
+          {
+            "k": "rating",
+            "d": 2
           }
         ],
         "result": {
-          "zh": "凉茶很苦，心里很甜。",
-          "en": "Bitter tea, sweet moment."
+          "zh": "凉茶有点苦，回甘很好。",
+          "en": "A little bitter, with a sweet finish."
         }
       },
       {
         "id": "decline",
         "label": {
-          "zh": "不用了，赶时间",
-          "en": "No thanks, in a rush"
+          "zh": "笑着婉拒",
+          "en": "Smile and decline"
         },
         "effects": [
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "老板娘说：“下次一定要喝。”",
+          "en": "\"Next time you must,\" says the owner."
+        }
+      },
+      {
+        "id": "pay",
+        "label": {
+          "zh": "给她买单",
+          "en": "Pay for it"
+        },
+        "effects": [
+          {
+            "k": "money",
+            "d": -100
+          },
+          {
+            "k": "rating",
+            "d": 3
+          }
+        ],
+        "result": {
+          "zh": "老板娘瞪你一眼，又塞回来一包瓜子。",
+          "en": "She glares fondly, then hands back a pack of sunflower seeds."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_owner_remembers",
+    "category": "merchant",
+    "tone": "comedy",
+    "when": "wait && day >= 2 && random < 0.12",
+    "weight": 1,
+    "cooldown": 5,
+    "once": false,
+    "title": {
+      "zh": "老板娘记得你",
+      "en": "The Owner Remembers You"
+    },
+    "text": {
+      "zh": "糖水铺老板娘看到你就笑：“又是你！上次那碗芝麻糊好吃吧？”",
+      "en": "The dessert shop owner beams: \"You again! Did you like the sesame soup last time?\""
+    },
+    "options": [
+      {
+        "id": "yes",
+        "label": {
+          "zh": "点头：特别好",
+          "en": "Nod: \"It was great\""
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 3
+          },
+          {
+            "k": "stamina",
+            "d": 3
+          }
+        ],
+        "result": {
+          "zh": "她多舀了半勺，说“补补力气”。",
+          "en": "She ladles a bit extra: \"Gotta keep your strength up.\""
+        }
+      },
+      {
+        "id": "thanks",
+        "label": {
+          "zh": "道谢，说下次再来",
+          "en": "Thank her, say next time"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "tip",
+            "d": 100
+          }
+        ],
+        "result": {
+          "zh": "她摆摆手：“慢慢跑，别急。”",
+          "en": "\"Take it easy out there,\" she waves."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_smiley_bag",
+    "category": "merchant",
+    "tone": "comedy",
+    "when": "pickup && random < 0.1",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "袋子上的笑脸",
+      "en": "A Smiley Bag"
+    },
+    "text": {
+      "zh": "打包袋上用马克笔画了个笑脸，旁边写着：“慢慢吃，别烫！”",
+      "en": "A marker smiley on the bag, with: \"Eat slowly, it's hot!\""
+    },
+    "options": [
+      {
+        "id": "smile",
+        "label": {
+          "zh": "拍一张留着",
+          "en": "Take a photo to keep"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          }
+        ],
+        "result": {
+          "zh": "笑脸跟着你走了一路。",
+          "en": "The smiley rides along with you all the way."
+        }
+      },
+      {
+        "id": "show",
+        "label": {
+          "zh": "递给顾客时指一指",
+          "en": "Point it out to the customer"
+        },
+        "effects": [
+          {
+            "k": "tip",
+            "d": 100
+          },
+          {
+            "k": "rating",
+            "d": 2
+          }
+        ],
+        "result": {
+          "zh": "顾客一看，也笑了。",
+          "en": "The customer sees it and smiles too."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_shop_radio",
+    "category": "merchant",
+    "tone": "comedy",
+    "when": "wait && random < 0.1",
+    "weight": 1,
+    "cooldown": 5,
+    "once": false,
+    "title": {
+      "zh": "店里放老歌",
+      "en": "Oldies in the Shop"
+    },
+    "text": {
+      "zh": "店里收音机放着老歌，厨师、服务员和你不约而同跟着哼了一句。",
+      "en": "An old song plays on the radio. The cook, the server, and you all hum the same line at once."
+    },
+    "options": [
+      {
+        "id": "hum",
+        "label": {
+          "zh": "跟着哼完副歌",
+          "en": "Hum the chorus"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": 6
+          },
+          {
+            "k": "rating",
+            "d": 2
+          }
+        ],
+        "result": {
+          "zh": "全店的人都笑了，餐也到了。",
+          "en": "Everyone laughs. And the food is ready."
+        }
+      },
+      {
+        "id": "tap",
+        "label": {
+          "zh": "点头打拍子",
+          "en": "Tap the beat on the counter"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": 4
+          },
+          {
+            "k": "tip",
+            "d": 50
+          }
+        ],
+        "result": {
+          "zh": "收银小妹冲你比了个赞。",
+          "en": "The cashier gives you a thumbs up."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_chef_shout",
+    "category": "merchant",
+    "tone": "comedy",
+    "when": "pickup && random < 0.1",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "大厨的喊话",
+      "en": "The Cook Calls Out"
+    },
+    "text": {
+      "zh": "后厨大喊：“三号桌的好——哦不对，骑手的好了！”整个店都笑了。",
+      "en": "The cook yells: \"Table three's ready... no wait, the courier's!\" The whole shop chuckles."
+    },
+    "options": [
+      {
+        "id": "reply",
+        "label": {
+          "zh": "喊回去：来啦！",
+          "en": "Shout back: \"On it!\""
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          },
           {
             "k": "timeMin",
             "d": 1
           }
         ],
         "result": {
-          "zh": "老板娘点点头：路上慢点。",
-          "en": "She nods. \"Take it easy out there.\""
+          "zh": "满店掌声，你像上台领奖。",
+          "en": "The shop applauds like you've won something."
+        }
+      },
+      {
+        "id": "quiet",
+        "label": {
+          "zh": "笑着领走",
+          "en": "Grin and take it"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "你抱着餐，鞠了一躬。",
+          "en": "You hug the bag and give a small bow."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_stamp_card",
+    "category": "merchant",
+    "tone": "comedy",
+    "when": "pickup && day >= 3 && random < 0.1",
+    "weight": 1,
+    "cooldown": 5,
+    "once": false,
+    "title": {
+      "zh": "集章卡",
+      "en": "The Stamp Card"
+    },
+    "text": {
+      "zh": "店员递来一张小卡：“来取餐五次，送你一杯豆浆。”已经盖了四个章。",
+      "en": "The staff hand you a little card: \"Five pickups, free soy milk.\" Four stamps already."
+    },
+    "options": [
+      {
+        "id": "stamp",
+        "label": {
+          "zh": "盖章，期待下次",
+          "en": "Stamp it, look forward"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "stamina",
+            "d": 4
+          }
+        ],
+        "result": {
+          "zh": "店员说：“你是我们最稳的骑手。”",
+          "en": "\"You're our most reliable rider,\" says the staff."
+        }
+      },
+      {
+        "id": "gift",
+        "label": {
+          "zh": "把豆浆让给顾客",
+          "en": "Pass the drink to a customer"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 4
+          },
+          {
+            "k": "tip",
+            "d": 100
+          }
+        ],
+        "result": {
+          "zh": "你把豆浆递给了下一位顾客。",
+          "en": "You hand the soy milk on to the next customer."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_rain_awning",
+    "category": "merchant",
+    "tone": "comedy",
+    "when": "wait && raining && random < 0.2",
+    "weight": 1,
+    "cooldown": 3,
+    "once": false,
+    "title": {
+      "zh": "让出的雨棚",
+      "en": "A Spot Under the Awning"
+    },
+    "text": {
+      "zh": "店门口的雨棚下挤满了人，大家默默往里让出一小块地给你。",
+      "en": "The awning outside is packed. Everyone quietly shuffles to make room for you."
+    },
+    "options": [
+      {
+        "id": "thanks",
+        "label": {
+          "zh": "点头道谢",
+          "en": "Nod your thanks"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "stamina",
+            "d": 5
+          }
+        ],
+        "result": {
+          "zh": "一位阿姨递来一张纸巾。",
+          "en": "An auntie hands you a tissue."
+        }
+      },
+      {
+        "id": "squeeze",
+        "label": {
+          "zh": "挤进去，护好餐",
+          "en": "Squeeze in, shield the food"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 1
+          },
+          {
+            "k": "tip",
+            "d": 50
+          }
+        ],
+        "result": {
+          "zh": "你护着餐，没淋一点雨。",
+          "en": "You shield the food. Not a drop gets in."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_owner_kid",
+    "category": "merchant",
+    "tone": "comedy",
+    "when": "pickup && random < 0.08",
+    "weight": 1,
+    "cooldown": 5,
+    "once": false,
+    "title": {
+      "zh": "老板的小孙女",
+      "en": "The Owner's Granddaughter"
+    },
+    "text": {
+      "zh": "柜台后探出个小女孩：“哥哥，你的头盔好帅，能摸一下吗？”",
+      "en": "A little girl peeks over the counter: \"Your helmet is so cool. Can I touch it?\""
+    },
+    "options": [
+      {
+        "id": "ok",
+        "label": {
+          "zh": "蹲下，让她摸一摸",
+          "en": "Crouch down, let her touch it"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 3
+          },
+          {
+            "k": "stamina",
+            "d": 3
+          }
+        ],
+        "result": {
+          "zh": "她摸完，认真地说：“给你一颗糖。”",
+          "en": "She pats it and says solemnly: \"Here's a candy.\""
+        }
+      },
+      {
+        "id": "safety",
+        "label": {
+          "zh": "告诉她：戴头盔最安全",
+          "en": "Tell her helmets keep you safe"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 4
+          }
+        ],
+        "result": {
+          "zh": "小女孩点头：“我也要戴。”",
+          "en": "\"I'll wear one too,\" she nods."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_forgot_chopsticks",
+    "category": "merchant",
+    "tone": "trouble",
+    "when": "deliver && random < 0.12",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "忘放筷子",
+      "en": "No Chopsticks"
+    },
+    "text": {
+      "zh": "顾客打开袋子一看：“……筷子呢？”餐具袋里空空的。",
+      "en": "The customer opens the bag: \"...Where are the chopsticks?\" The cutlery pouch is empty."
+    },
+    "options": [
+      {
+        "id": "apologize",
+        "label": {
+          "zh": "诚恳道歉，问店里补",
+          "en": "Apologize, ask the shop to resend"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -3
+          },
+          {
+            "k": "rating",
+            "d": 2
+          }
+        ],
+        "result": {
+          "zh": "店里立刻补送，顾客说：“没事，我先喝汤。”",
+          "en": "The shop sends some. \"No worries, I'll start with soup,\" says the customer."
+        }
+      },
+      {
+        "id": "buy",
+        "label": {
+          "zh": "自己买一双送来",
+          "en": "Buy a pair nearby"
+        },
+        "effects": [
+          {
+            "k": "money",
+            "d": -100
+          },
+          {
+            "k": "rating",
+            "d": 4
+          }
+        ],
+        "result": {
+          "zh": "你从便利店带回一双，顾客笑了。",
+          "en": "You bring a pair from a corner shop. The customer smiles."
+        }
+      },
+      {
+        "id": "offer_mine",
+        "label": {
+          "zh": "把自己的筷子借给他",
+          "en": "Lend your own chopsticks"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 5
+          },
+          {
+            "k": "flag",
+            "v": "lent_chopsticks"
+          }
+        ],
+        "result": {
+          "zh": "你用纸巾包好递过去，顾客感动。",
+          "en": "You wrap them in a napkin. The customer is touched."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_wrong_dish",
+    "category": "merchant",
+    "tone": "trouble",
+    "when": "deliver && random < 0.1",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "做错餐了",
+      "en": "Wrong Dish"
+    },
+    "text": {
+      "zh": "顾客指着盒子：“我点的是不辣，这个红通通的……”",
+      "en": "The customer points: \"I ordered mild. This one is bright red...\""
+    },
+    "options": [
+      {
+        "id": "swap",
+        "label": {
+          "zh": "联系店家重做",
+          "en": "Ask the shop to remake it"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -5
+          },
+          {
+            "k": "rating",
+            "d": 2
+          }
+        ],
+        "result": {
+          "zh": "店里道歉重做，顾客说：“多谢。”",
+          "en": "The shop apologizes and remakes it. \"Thanks,\" says the customer."
+        }
+      },
+      {
+        "id": "photo",
+        "label": {
+          "zh": "拍照留证，客服申诉",
+          "en": "Photo it, file an appeal"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": -1
+          },
+          {
+            "k": "flag",
+            "v": "photo_proof"
+          }
+        ],
+        "result": {
+          "zh": "你拍了照，证据链有了。",
+          "en": "You photograph it. The evidence is on file."
+        }
+      },
+      {
+        "id": "share",
+        "label": {
+          "zh": "请顾客先吃，差价补回",
+          "en": "Let them eat, refund the gap"
+        },
+        "effects": [
+          {
+            "k": "money",
+            "d": -200
+          },
+          {
+            "k": "rating",
+            "d": 3
+          }
+        ],
+        "result": {
+          "zh": "顾客吃得开心，没追究。",
+          "en": "The customer enjoys it and lets it go."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_rush_queue",
+    "category": "merchant",
+    "tone": "trouble",
+    "when": "wait && merchantStatus == 'rush' && random < 0.3",
+    "weight": 1,
+    "cooldown": 3,
+    "once": false,
+    "title": {
+      "zh": "爆单了",
+      "en": "Order Rush"
+    },
+    "text": {
+      "zh": "店里单子像雪片一样飞，打印机吐出长长一条纸。你的号在最后。",
+      "en": "Tickets keep printing in a long strip. Your number is near the end."
+    },
+    "options": [
+      {
+        "id": "wait",
+        "label": {
+          "zh": "耐心等",
+          "en": "Wait patiently"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -3
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "你等了七八分钟，餐终于到手。",
+          "en": "You wait seven or eight minutes and get it."
+        }
+      },
+      {
+        "id": "report",
+        "label": {
+          "zh": "在系统里报备出餐慢",
+          "en": "Report slow prep in the app"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": 2
+          },
+          {
+            "k": "flag",
+            "v": "reported_slow"
+          }
+        ],
+        "result": {
+          "zh": "系统给你延了几分钟时限。",
+          "en": "The system adds a few minutes to your deadline."
+        }
+      },
+      {
+        "id": "help",
+        "label": {
+          "zh": "帮忙叫号，顺便催一下",
+          "en": "Help call numbers, nudge politely"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "timeMin",
+            "d": -2
+          }
+        ],
+        "result": {
+          "zh": "收银说：“马上，马上。”",
+          "en": "\"Soon, soon!\" says the cashier."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_order_lost",
+    "category": "merchant",
+    "tone": "trouble",
+    "when": "pickup && random < 0.1",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "单子找不着了",
+      "en": "Lost Ticket"
+    },
+    "text": {
+      "zh": "店员翻了三遍：“你的单子……刚才还在这儿呢。”",
+      "en": "The staff flip through the pile three times: \"Your ticket... it was just here.\""
+    },
+    "options": [
+      {
+        "id": "wait",
+        "label": {
+          "zh": "请他们再找找",
+          "en": "Ask them to look again"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -3
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "最后在酱油瓶下找到，大家松了口气。",
+          "en": "Found under a soy sauce bottle. Everyone exhales."
+        }
+      },
+      {
+        "id": "phone",
+        "label": {
+          "zh": "给顾客打个电话说明",
+          "en": "Call the customer to explain"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "rating",
+            "d": 2
+          }
+        ],
+        "result": {
+          "zh": "顾客说：“没事，慢慢来。”",
+          "en": "\"No rush,\" says the customer."
+        }
+      },
+      {
+        "id": "check",
+        "label": {
+          "zh": "核对订单号",
+          "en": "Check the order number"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 3
+          },
+          {
+            "k": "flag",
+            "v": "checked_order"
+          }
+        ],
+        "result": {
+          "zh": "你核对得清清楚楚，店员很佩服。",
+          "en": "You verify every digit. The staff are impressed."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_bag_torn",
+    "category": "merchant",
+    "tone": "trouble",
+    "when": "pickup && raining && random < 0.2",
+    "weight": 1,
+    "cooldown": 3,
+    "once": false,
+    "title": {
+      "zh": "袋子破了",
+      "en": "The Bag Tears"
+    },
+    "text": {
+      "zh": "提袋的把手突然断了，餐盒滑到你手里，差点掉地上。",
+      "en": "The bag handle snaps. The box slips into your hands, nearly falling."
+    },
+    "options": [
+      {
+        "id": "tape",
+        "label": {
+          "zh": "向店里要胶带包好",
+          "en": "Ask for tape and fix it"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "rating",
+            "d": 2
+          }
+        ],
+        "result": {
+          "zh": "店员递来胶带，一圈圈缠好。",
+          "en": "The staff hand you tape. Wrapped, round and round."
+        }
+      },
+      {
+        "id": "new_bag",
+        "label": {
+          "zh": "请店里换个新袋",
+          "en": "Ask for a fresh bag"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "rating",
+            "d": 3
+          }
+        ],
+        "result": {
+          "zh": "店员换了个双层袋，说：“这个结实。”",
+          "en": "A double bag appears: \"This one's sturdy.\""
+        }
+      },
+      {
+        "id": "box",
+        "label": {
+          "zh": "抱着走，自己小心",
+          "en": "Carry it in your arms"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": -5
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "你把餐盒抱在胸前，小心走完全程。",
+          "en": "You hold the box to your chest the whole way."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_label_mismatch",
+    "category": "merchant",
+    "tone": "trouble",
+    "when": "pickup && random < 0.1",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "小票贴错了",
+      "en": "Mislabeled Ticket"
+    },
+    "text": {
+      "zh": "两份餐的小票贴反了：一份写着“少糖”，一份写着“多糖”。",
+      "en": "Two tickets are swapped. One says \"less sugar,\" the other \"extra sugar.\""
+    },
+    "options": [
+      {
+        "id": "check",
+        "label": {
+          "zh": "打开核对，换回来",
+          "en": "Check and swap them"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 3
+          },
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "flag",
+            "v": "checked_order"
+          }
+        ],
+        "result": {
+          "zh": "你把小票换回来，店员连声说谢谢。",
+          "en": "You swap them back. The staff thank you twice."
+        }
+      },
+      {
+        "id": "trust",
+        "label": {
+          "zh": "赶时间，直接走",
+          "en": "No time, just go"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": -2
+          },
+          {
+            "k": "timeMin",
+            "d": 2
+          }
+        ],
+        "result": {
+          "zh": "路上你开始后悔，但也没办法。",
+          "en": "On the road you wonder about it, but it's too late now."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_slow_prep",
+    "category": "merchant",
+    "tone": "choice",
+    "when": "wait && merchantStatus == 'busy' && random < 0.3",
+    "weight": 1,
+    "cooldown": 3,
+    "once": false,
+    "title": {
+      "zh": "出餐慢",
+      "en": "Slow Kitchen"
+    },
+    "text": {
+      "zh": "你的餐还在锅里，系统弹出“剩余 8 分钟”，但时间已经紧了。",
+      "en": "Your meal is still in the wok. The app says \"8 min left,\" but your clock is tight."
+    },
+    "options": [
+      {
+        "id": "urge",
+        "label": {
+          "zh": "礼貌催一下",
+          "en": "Politely nudge"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "师傅说：“好嘞，加个火！”",
+          "en": "\"Alright, turning up the heat!\" says the cook."
+        }
+      },
+      {
+        "id": "report",
+        "label": {
+          "zh": "报备出餐慢",
+          "en": "Report slow prep"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": 3
+          },
+          {
+            "k": "flag",
+            "v": "reported_slow"
+          }
+        ],
+        "result": {
+          "zh": "报备成功，时限延长了一点。",
+          "en": "Reported. Your deadline gets a bit longer."
+        }
+      },
+      {
+        "id": "leave",
+        "label": {
+          "zh": "先去送别单，再回来",
+          "en": "Leave and return later"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "rating",
+            "d": 2
+          }
+        ],
+        "result": {
+          "zh": "你把它留在后面，先去办别的。",
+          "en": "You leave it for now and handle something else."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_sold_out",
+    "category": "merchant",
+    "tone": "choice",
+    "when": "wait && random < 0.1",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "这道菜卖完了",
+      "en": "Sold Out"
+    },
+    "text": {
+      "zh": "店员抱歉地说：“你点的这个刚卖完了，可以换一个类似的吗？”",
+      "en": "The staff apologize: \"That dish just sold out. Can we swap for something similar?\""
+    },
+    "options": [
+      {
+        "id": "call",
+        "label": {
+          "zh": "打电话问顾客",
+          "en": "Call the customer to ask"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "rating",
+            "d": 3
+          }
+        ],
+        "result": {
+          "zh": "顾客说：“换那个吧。”",
+          "en": "\"Swap it,\" says the customer."
+        }
+      },
+      {
+        "id": "swap",
+        "label": {
+          "zh": "直接换类似的",
+          "en": "Swap for a similar one"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 0
+          },
+          {
+            "k": "tip",
+            "d": 0
+          }
+        ],
+        "result": {
+          "zh": "你拍了一张照，顾客回了个“行”。",
+          "en": "You send a photo. The reply: \"OK.\""
+        }
+      },
+      {
+        "id": "cancel",
+        "label": {
+          "zh": "取消这单",
+          "en": "Cancel the order"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": -2
+          },
+          {
+            "k": "timeMin",
+            "d": 0
+          }
+        ],
+        "result": {
+          "zh": "单子取消，你也松了口气。",
+          "en": "The order is cancelled. A bit of a relief."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_seal_broken",
+    "category": "merchant",
+    "tone": "choice",
+    "when": "pickup && random < 0.1",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "封口贴破了",
+      "en": "Broken Seal"
+    },
+    "text": {
+      "zh": "外卖盒封口贴有个小口，不知道是不是路上被谁碰了。",
+      "en": "The seal on the box has a small tear. No telling who touched it."
+    },
+    "options": [
+      {
+        "id": "tell",
+        "label": {
+          "zh": "请店里重新封好",
+          "en": "Ask the shop to reseal"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -1
+          },
+          {
+            "k": "rating",
+            "d": 3
+          }
+        ],
+        "result": {
+          "zh": "店员重新贴了两层，还多放了个小贴纸。",
+          "en": "They reseal it with two layers and a small sticker."
+        }
+      },
+      {
+        "id": "photo",
+        "label": {
+          "zh": "拍照证明是取餐时就这样",
+          "en": "Photo it as found at pickup"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 1
+          },
+          {
+            "k": "flag",
+            "v": "photo_proof"
+          }
+        ],
+        "result": {
+          "zh": "拍照记录好，万一有争议可申诉。",
+          "en": "Photo logged. You can appeal if there's a dispute."
+        }
+      },
+      {
+        "id": "go",
+        "label": {
+          "zh": "赶时间，不管了",
+          "en": "Skip it and go"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": -1
+          },
+          {
+            "k": "timeMin",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "你把口子压紧，匆匆上路。",
+          "en": "You press the seal flat and hurry off."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_neighbor_shop",
+    "category": "merchant",
+    "tone": "choice",
+    "when": "wait && random < 0.08",
+    "weight": 1,
+    "cooldown": 5,
+    "once": false,
+    "title": {
+      "zh": "老板托你捎份汤",
+      "en": "A Favour for the Next Shop"
+    },
+    "text": {
+      "zh": "老板指着隔壁：“顺路给隔壁带一小份汤，他们家老人爱喝。”",
+      "en": "The owner points next door: \"On your way, drop this soup by? Their elder loves it.\""
+    },
+    "options": [
+      {
+        "id": "yes",
+        "label": {
+          "zh": "顺路带过去",
+          "en": "Sure, drop it by"
+        },
+        "effects": [
+          {
+            "k": "stamina",
+            "d": -2
+          },
+          {
+            "k": "rating",
+            "d": 4
+          },
+          {
+            "k": "timeMin",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "隔壁老人乐呵呵地收下，还说“好孩子”。",
+          "en": "The elder receives it happily: \"Good kid.\""
+        }
+      },
+      {
+        "id": "no",
+        "label": {
+          "zh": "说赶时间，请别家的人",
+          "en": "Say you're pressed for time"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 0
+          }
+        ],
+        "result": {
+          "zh": "老板说：“那我自己去。”",
+          "en": "\"I'll walk it over,\" says the owner."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_double_ready",
+    "category": "merchant",
+    "tone": "choice",
+    "when": "pickup && carrying >= 1 && random < 0.15",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "两单同时好",
+      "en": "Two Orders Ready"
+    },
+    "text": {
+      "zh": "两家的餐同时出锅，一个远，一个近，时限都在走。",
+      "en": "Two kitchens finish at the same time. One far, one near, both clocks ticking."
+    },
+    "options": [
+      {
+        "id": "near",
+        "label": {
+          "zh": "先送近的",
+          "en": "Do the near one first"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 2
+          },
+          {
+            "k": "timeMin",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "近的先送，稳稳准时。",
+          "en": "Near one first, and right on time."
+        }
+      },
+      {
+        "id": "far",
+        "label": {
+          "zh": "先送远的",
+          "en": "Do the far one first"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "stamina",
+            "d": -3
+          },
+          {
+            "k": "rating",
+            "d": 1
+          }
+        ],
+        "result": {
+          "zh": "你多绕了点路，但两单都送到了。",
+          "en": "A longer loop, but both orders arrive."
+        }
+      },
+      {
+        "id": "call",
+        "label": {
+          "zh": "联系顾客说明情况",
+          "en": "Message customers about it"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 3
+          },
+          {
+            "k": "timeMin",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "顾客都说没关系，不着急。",
+          "en": "Both customers say it's fine, no rush."
+        }
+      }
+    ],
+    "effects": [],
+    "interactive": true,
+    "regularId": null
+  },
+  {
+    "id": "evt_a_custom_note",
+    "category": "merchant",
+    "tone": "choice",
+    "when": "wait && random < 0.08",
+    "weight": 1,
+    "cooldown": 4,
+    "once": false,
+    "title": {
+      "zh": "备注：少放辣",
+      "en": "Note: Less Spicy"
+    },
+    "text": {
+      "zh": "订单备注写着“微辣”，厨师说：“我们家的微辣就是普通辣。”",
+      "en": "The note says \"mild.\" The cook says: \"Our mild is everyone else's medium.\""
+    },
+    "options": [
+      {
+        "id": "mild",
+        "label": {
+          "zh": "让他再少放点辣",
+          "en": "Ask for even less"
+        },
+        "effects": [
+          {
+            "k": "timeMin",
+            "d": -2
+          },
+          {
+            "k": "rating",
+            "d": 3
+          }
+        ],
+        "result": {
+          "zh": "厨师挠头：“那就当‘特微辣’。”",
+          "en": "The cook scratches his head: \"Fine, 'extra mild'.\""
+        }
+      },
+      {
+        "id": "ok",
+        "label": {
+          "zh": "按标准做",
+          "en": "Go with the standard"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "你打包出门，希望顾客喜欢。",
+          "en": "You pack it up, hoping for the best."
+        }
+      },
+      {
+        "id": "side",
+        "label": {
+          "zh": "把辣酱单独装一小盒",
+          "en": "Pack hot sauce on the side"
+        },
+        "effects": [
+          {
+            "k": "rating",
+            "d": 4
+          },
+          {
+            "k": "timeMin",
+            "d": -1
+          }
+        ],
+        "result": {
+          "zh": "顾客可以自己加，皆大欢喜。",
+          "en": "The customer can add their own. Everyone wins."
         }
       }
     ],
