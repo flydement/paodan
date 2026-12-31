@@ -33,7 +33,7 @@
       "en": "Longer range and quicker battery swaps."
     },
     "priceCents": 28000,
-    "requires": "eq_ebike_rental",
+    "requires": null,
     "stats": {
       "speedMul": 1.1,
       "batteryDrainMul": 0.85
@@ -119,7 +119,7 @@
       "en": "Thicker lining. Meals arrive warmer."
     },
     "priceCents": 6000,
-    "requires": "eq_box_basic",
+    "requires": null,
     "stats": {
       "heatKeep": 1.3,
       "capacity": 3,

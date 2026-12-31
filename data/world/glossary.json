@@ -1,0 +1,237 @@
+[
+  {
+    "zh": "跑单",
+    "en": "running orders / delivering",
+    "note": "游戏名可保留拼音 Paodan；正文用 delivering"
+  },
+  {
+    "zh": "骑手",
+    "en": "rider",
+    "note": "不用 courier / driver"
+  },
+  {
+    "zh": "接单",
+    "en": "accept an order",
+    "note": "accept / take"
+  },
+  {
+    "zh": "派单",
+    "en": "order offers",
+    "note": "offers 指待接订单"
+  },
+  {
+    "zh": "顺路单",
+    "en": "stacked order",
+    "note": "同时持多单顺路送"
+  },
+  {
+    "zh": "到店",
+    "en": "arrive at the shop",
+    "note": "shop 指商家"
+  },
+  {
+    "zh": "等餐",
+    "en": "wait for the food",
+    "note": "口语：waiting on the food"
+  },
+  {
+    "zh": "核单",
+    "en": "check the ticket",
+    "note": "ticket = 小票"
+  },
+  {
+    "zh": "出餐",
+    "en": "food ready / prep",
+    "note": "prep time = 出餐时间"
+  },
+  {
+    "zh": "催单",
+    "en": "nudge the kitchen",
+    "note": "礼貌催促，不是 rush"
+  },
+  {
+    "zh": "交付",
+    "en": "hand over",
+    "note": "handover / doorstep / locker / guardroom"
+  },
+  {
+    "zh": "放门口",
+    "en": "leave at the door",
+    "note": "doorstep"
+  },
+  {
+    "zh": "外卖柜",
+    "en": "parcel locker",
+    "note": "locker"
+  },
+  {
+    "zh": "保安室",
+    "en": "guardroom",
+    "note": "guardroom"
+  },
+  {
+    "zh": "片区",
+    "en": "district",
+    "note": "每个片区一个 district"
+  },
+  {
+    "zh": "骑楼",
+    "en": "arcade house (qilou)",
+    "note": "首次出现写 arcade house，之后可用 qilou"
+  },
+  {
+    "zh": "握手楼",
+    "en": "handshake building",
+    "note": "楼距近到能握手的城中村楼，首次出现加注释"
+  },
+  {
+    "zh": "城中村",
+    "en": "urban village / the village",
+    "note": "文案里用 the village"
+  },
+  {
+    "zh": "写字楼",
+    "en": "office tower",
+    "note": "office"
+  },
+  {
+    "zh": "小区",
+    "en": "housing estate / compound",
+    "note": "estate"
+  },
+  {
+    "zh": "口碑",
+    "en": "rating",
+    "note": "4.00–5.00，显示两位小数"
+  },
+  {
+    "zh": "差评",
+    "en": "bad review",
+    "note": "不写 negative feedback"
+  },
+  {
+    "zh": "好评",
+    "en": "good review",
+    "note": "review"
+  },
+  {
+    "zh": "申诉",
+    "en": "appeal",
+    "note": "appeal"
+  },
+  {
+    "zh": "小费",
+    "en": "tip",
+    "note": "tip"
+  },
+  {
+    "zh": "超时",
+    "en": "late",
+    "note": "late，不写 overdue"
+  },
+  {
+    "zh": "换电",
+    "en": "battery swap",
+    "note": "swap station = 换电柜"
+  },
+  {
+    "zh": "换电柜",
+    "en": "swap station",
+    "note": "swap station"
+  },
+  {
+    "zh": "保温箱",
+    "en": "delivery box",
+    "note": "insulated box = 保温箱"
+  },
+  {
+    "zh": "安全分",
+    "en": "safety score",
+    "note": "safety"
+  },
+  {
+    "zh": "活地图",
+    "en": "local map / know the streets",
+    "note": "shortcut hints 属于该能力"
+  },
+  {
+    "zh": "常客",
+    "en": "regular",
+    "note": "regulars"
+  },
+  {
+    "zh": "单王",
+    "en": "order king",
+    "note": "月底单王 = Order King of the Month"
+  },
+  {
+    "zh": "房租和电池押金",
+    "en": "rent and battery deposit",
+    "note": "赛季目标：¥2,500 = 2,500 yuan"
+  },
+  {
+    "zh": "糖水",
+    "en": "sweet soup (tong sui)",
+    "note": "首次出现 sweet soup"
+  },
+  {
+    "zh": "肠粉",
+    "en": "rice rolls (cheong fun)",
+    "note": "rice rolls"
+  },
+  {
+    "zh": "烧腊",
+    "en": "roast meats (siu mei)",
+    "note": "roast meats"
+  },
+  {
+    "zh": "老火汤",
+    "en": "slow-simmered soup",
+    "note": "slow-simmered"
+  },
+  {
+    "zh": "猪脚饭",
+    "en": "pork knuckle rice",
+    "note": "pork knuckle rice"
+  },
+  {
+    "zh": "麻辣烫",
+    "en": "mala tang",
+    "note": "保留 mala tang"
+  },
+  {
+    "zh": "鸡公煲",
+    "en": "rooster pot",
+    "note": "rooster pot"
+  },
+  {
+    "zh": "烤冷面",
+    "en": "grilled cold noodles",
+    "note": "grilled cold noodles"
+  },
+  {
+    "zh": "关东煮",
+    "en": "oden",
+    "note": "oden"
+  },
+  {
+    "zh": "双皮奶",
+    "en": "double-skin milk pudding",
+    "note": "dessert"
+  },
+  {
+    "zh": "杨枝甘露",
+    "en": "mango pomelo sago",
+    "note": "dessert"
+  },
+  {
+    "zh": "元 / ¥",
+    "en": "yuan / ¥",
+    "note": "用 ¥ 加数字，例如 ¥11"
+  },
+  {
+    "zh": "宿管阿姨",
+    "en": "dorm aunt",
+    "note": "aunt 是亲切称呼，不指亲属"
+  }
+]
