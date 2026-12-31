@@ -1,0 +1,19 @@
+<!doctype html><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style>
+<canvas id="c"></canvas>
+<script type="module">
+import { createRenderer } from '/js/render/renderer.js';
+const q = new URLSearchParams(location.search);
+const j = (u) => fetch(u).then((r) => r.json());
+const files = ['laojie', 'jinrong', 'cuihu', 'xincun', 'daxue'];
+const [palettes, buildings, weather, ...maps] = await Promise.all([j('/data/map/palettes.json'), j('/data/world/buildings.json'), j('/data/world/weather.json'), ...files.map((d) => j(`/data/map/${d}.json`))]);
+const s = { stateVersion: 1, phase: 'shift', clock: { minute: +(q.get('min') || 700) }, weather: q.get('wx') || 'wx_sunny',
+  rider: { gender: q.get('g') || 'f', vehicle: q.get('veh') || 'ebike', parked: null, location: q.get('b') ? { kind: 'building', id: q.get('b'), floor: +(q.get('floor') || 1) } : { kind: 'world', node: q.get('node') || 'n_laojie_gate' }, travel: null },
+  orders: { offers: [], active: [], history: [] } };
+const c = document.getElementById('c'); const r = createRenderer(c, { palettes, maps, data: { buildings, weather } });
+const scale = +(q.get('s') || 4); c.style.width = 480 * scale + 'px'; c.style.height = 270 * scale + 'px';
+let n = 0; const t0 = 1000; r.render(s, t0 + (+(q.get('t') || 0)));
+const pal = r.render(s, t0 + (+(q.get('t') || 0)));
+// pixel audit: unique colours <= 24, alpha all 255
+const d = r.ctx.getImageData(0, 0, 480, 270).data; const u = new Set(); let badA = 0; for (let i = 0; i < d.length; i += 4) { u.add((d[i] << 16) | (d[i + 1] << 8) | d[i + 2]); if (d[i + 3] !== 255) badA++; }
+document.title = `audit colors=${u.size} badAlpha=${badA} pal=${pal.length}`; window.__audit = { colors: u.size, badAlpha: badA };
+</script>
